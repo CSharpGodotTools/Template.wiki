@@ -141,3 +141,9 @@ By understanding these differences, you can write more predictable and maintaina
 **Description**: Overusing static members can lead to tightly coupled, hard-to-test code. Static members are shared across all instances and can introduce hidden dependencies.
 
 **Solution**: Use dependency injection to inject instances of classes, making the code more modular and testable. This approach promotes better separation of concerns and allows for easier unit testing.
+
+7. Null Reference Exceptions
+
+Description: Failing to check for null before accessing an object's members can lead to NullReferenceException. This is particularly common when dealing with reference types.
+
+Solution: Always check for null before accessing members. This can be done using conditional statements or the null-conditional operator (?.) in C#.
