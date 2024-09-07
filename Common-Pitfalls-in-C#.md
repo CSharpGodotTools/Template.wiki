@@ -147,3 +147,15 @@ By understanding these differences, you can write more predictable and maintaina
 Description: Failing to check for null before accessing an object's members can lead to NullReferenceException. This is particularly common when dealing with reference types.
 
 Solution: Always check for null before accessing members. This can be done using conditional statements or the null-conditional operator (?.) in C#.
+
+8. Ignoring Exception Handling
+
+    Description: Failing to handle exceptions properly can lead to unhandled exceptions, which can crash the application or leave it in an inconsistent state.
+
+    Solution: Always use try-catch blocks to handle exceptions gracefully. Log the exceptions and provide meaningful error messages to the user.
+
+9. Overusing Reflection
+
+    Description: Overusing reflection can lead to performance issues and make the code harder to maintain. Reflection is powerful but can be slow and can obscure the intent of the code.
+
+    Solution: Use reflection sparingly and only when necessary. Prefer compile-time checks and strongly-typed code over reflection-based solutions.
