@@ -7,7 +7,7 @@ When using lambda expressions, a common mistake is **not capturing the intended 
 ### Example
 
 ```csharp
-var actions = new List<Action>();
+Action actions = new List<Action>();
 
 for (int i = 0; i < 5; i++)
 {
