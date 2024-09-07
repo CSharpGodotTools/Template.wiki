@@ -1,6 +1,4 @@
-# Common Pitfalls in C#
-
-## Not Capturing a Variable in a Lambda Expression
+# Not Capturing a Variable in a Lambda Expression
 
 When using lambda expressions, a common mistake is **not capturing the intended variable** within the lambda's scope. This can lead to unexpected behavior, especially when dealing with asynchronous operations or loops.
 
@@ -68,7 +66,7 @@ for (int i = 0; i < 5; i++)
 
 Always ensure that the variable you intend to capture is **explicitly copied** within the scope of the lambda to avoid unintended side effects.
 
-## Misunderstanding Value Types and Reference Types
+# Misunderstanding Value Types and Reference Types
 
 A common pitfall is **thinking that a value type is a reference type or vice versa**. This can lead to unexpected behavior, especially when dealing with mutable value types or immutable reference types.
 
