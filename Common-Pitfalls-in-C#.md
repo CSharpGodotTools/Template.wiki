@@ -123,3 +123,21 @@ Console.WriteLine(obj2.Value); // Output: 20
 - Always be aware of whether you are dealing with a value type or a reference type to avoid unintended side effects.
 
 By understanding these differences, you can write more predictable and maintainable code in C#.
+
+### 4. Improper Use of `foreach` with Mutable Collections
+
+**Description**: Modifying a collection while iterating over it using `foreach` can lead to `InvalidOperationException`. This happens because the collection's internal state is being altered during iteration.
+
+**Solution**: Use a `for` loop if you need to modify the collection during iteration. Adjust the index after removal to ensure all elements are processed correctly.
+
+### 5. Ignoring Thread Safety
+
+**Description**: Failing to consider thread safety when writing multi-threaded code can lead to race conditions, data corruption, and other concurrency issues.
+
+**Solution**: Use synchronization mechanisms like `lock` to ensure thread safety. Ensure that shared resources are accessed in a thread-safe manner to avoid race conditions.
+
+### 6. Overusing Static Members
+
+**Description**: Overusing static members can lead to tightly coupled, hard-to-test code. Static members are shared across all instances and can introduce hidden dependencies.
+
+**Solution**: Use dependency injection to inject instances of classes, making the code more modular and testable. This approach promotes better separation of concerns and allows for easier unit testing.
