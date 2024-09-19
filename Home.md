@@ -9,5 +9,5 @@
 #### [[Managing Static with Services|services]]
 #### [[Console Commands|console-commands]]
 #### [[State Manager|state-manager]]
-#### [[Extensions|extensions]]
+#### [[Useful Extensions|extensions]]
 #### [[A Half Working Mod Loader|mod-loader]]
