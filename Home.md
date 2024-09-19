@@ -1,12 +1,12 @@
 Welcome to the wiki!
 
-[[3D FPS|3D-FPS]]
+
 
 1. [Prerequisites](#prerequisites)
 2. [Setup Guide](#setup-guide)
 3. [Scenes](#scenes)
-    - [3D FPS](#3d-fps)
-    - [2D Top Down](#2d-top-down)
+    - [[3D FPS|3D-FPS]]
+    - [[2D Top Down|2D-Top-Down]]
 4. [Features](#features)
     - [Multiplayer](#multiplayer)
     - [In-Game Debugging](#in-game-debugging)
