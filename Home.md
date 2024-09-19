@@ -1,9 +1,9 @@
 Welcome to the wiki!
 
-1. [Scenes](#scenes)
+1. Scenes
     - [[3D FPS|3D-FPS]]
     - [[2D Top Down|2D-Top-Down]]
-2. [Features](#features)
+2. Features
     - [[Multiplayer|multiplayer]]
     - [[In-Game Debugging|In‐Game-Debugging]]
     - [[Menu UI|menu-ui]]
