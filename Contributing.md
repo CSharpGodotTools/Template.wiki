@@ -1,4 +1,4 @@
-TODO: Show contributors how to setup VS2022 and VSCode.
+TODO: Show contributors how to setup and use VS2022, VSCode and GitHub Desktop App
 
 ### 🛠️ Development Guidelines
 
