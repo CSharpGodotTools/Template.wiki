@@ -4,7 +4,7 @@
 #### [[Multiplayer|multiplayer]]
 #### [[In-Game Debugging|In‐Game-Debugging]]
 #### [[Pre-Setup Menu UI|menu-ui]]
-#### [[Simplified Tweens|simplified-tweens]]
+#### [[Simplified Tween Logic|simplified-tweens]]
 #### [[Fetching Resources|fetching-resources]]
 #### [[Services|services]]
 #### [[Console Commands|console-commands]]
