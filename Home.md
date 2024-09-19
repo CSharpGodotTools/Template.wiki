@@ -11,4 +11,3 @@
 #### [[State Manager|state-manager]]
 #### [[Extensions|extensions]]
 #### [[Mod Loader|mod-loader]]
-#### [[Tips|tips]]
