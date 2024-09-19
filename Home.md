@@ -1,6 +1,6 @@
 Welcome to the wiki!
 
-[[Prerequisites|prerequisites]]
+[[Setup Guide|setup-guide]]
 
 1. [Prerequisites](#prerequisites)
 2. [Setup Guide](#setup-guide)
