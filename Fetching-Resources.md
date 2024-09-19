@@ -1,0 +1,22 @@
+The source generator dynamically generates enums for various resource file paths. These enums are updated upon each project build. This enables efficient and type-safe access to resources within your codebase. Below is a structured overview of the file paths and their corresponding enums:
+
+- **Prefab Resources**:
+  - **Search Path**: `**\Prefabs\**\*.tscn`
+  - **Associated Enum**: `Prefab`
+
+- **Scene Resources**:
+  - **Search Path**: `Scenes\**\*.tscn`
+  - **Associated Enum**: `Scene`
+
+**Example Usage**
+
+```cs
+// Switching to a specific scene
+Game.SwitchScene(Scene.UICredits);
+Game.SwitchScene(Prefab.UIOptions);
+
+// Loading a prefab
+Game.LoadPrefab<Player>(Prefab.Player);
+```
+
+This approach not only enhances readability but also ensures that resource paths are managed consistently and efficiently throughout the project.
