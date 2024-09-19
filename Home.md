@@ -5,7 +5,6 @@
 #### [[In-Game Debugging|In‐Game-Debugging]]
 #### [[Menu UI|menu-ui]]
 #### [[Simplified Tweens|simplified-tweens]]
-#### [[Thread Safe Logger|thread-safe-logger]]
 #### [[Fetching Resources|fetching-resources]]
 #### [[Services|services]]
 #### [[Console Commands|console-commands]]
