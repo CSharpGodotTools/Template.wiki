@@ -1,3 +1,5 @@
+TODO: Show contributors how to setup VS2022 and VSCode.
+
 ### 🛠️ Development Guidelines
 
 - **Coding Standards**: Follow the existing coding style and conventions used in the project. Refer to the [Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document) document if unsure.
