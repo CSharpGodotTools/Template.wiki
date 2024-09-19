@@ -5,7 +5,7 @@ Welcome to the wiki!
     - [[2D Top Down|2D-Top-Down]]
 2. [Features](#features)
     - [[Multiplayer|multiplayer]]
-    - [[In-Game Debugging|in-game-debugging]]
+    - [[In-Game Debugging|In‐Game-Debugging]]
     - [[Menu UI|menu-ui]]
     - [[Simplified Tweens|simplified-tweens]]
     - [[Thread Safe Logger|thread-safe-logger]]
@@ -16,5 +16,5 @@ Welcome to the wiki!
     - [[Extensions|extensions]]
     - [[Mod Loader|mod-loader]]
 3. [[Tips|tips]]
-4. [[FAQ|faq]
+4. [[FAQ|faq]]
 5. [[Contributing|contributing]]
