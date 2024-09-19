@@ -3,7 +3,7 @@
 #### [[2D Top Down Scene|2D-Top-Down]]
 #### [[Multiplayer|multiplayer]]
 #### [[In-Game Debugging|In‐Game-Debugging]]
-#### [[Menu UI|menu-ui]]
+#### [[Pre-Setup Menu UI|menu-ui]]
 #### [[Simplified Tweens|simplified-tweens]]
 #### [[Fetching Resources|fetching-resources]]
 #### [[Services|services]]
