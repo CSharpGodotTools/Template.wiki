@@ -1,4 +1,4 @@
-If you encounter any issues during the setup, please refer to the [FAQ](#faq) before creating a new issue.
+If you encounter any issues during the setup, please refer to the [[FAQ|faq]] before creating a new issue.
 
 ### 🔧 Configuring your project
 
