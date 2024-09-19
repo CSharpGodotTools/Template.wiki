@@ -1,8 +1,6 @@
-## Scenes
-#### [[3D FPS|3D-FPS]]
-#### [[2D Top Down|2D-Top-Down]]
-
 ## Features
+#### [[3D FPS Scene|3D-FPS]]
+#### [[2D Top Down Scene|2D-Top-Down]]
 #### [[Multiplayer|multiplayer]]
 #### [[In-Game Debugging|In‐Game-Debugging]]
 #### [[Menu UI|menu-ui]]
@@ -15,6 +13,3 @@
 #### [[Extensions|extensions]]
 #### [[Mod Loader|mod-loader]]
 #### [[Tips|tips]]
-
-## [[FAQ|faq]]
-## [[Contributing|contributing]]
