@@ -18,4 +18,3 @@ Welcome to the wiki!
 3. [Tips](#tips)
 4. [FAQ](#faq)
 5. [Contributing](#contributing)
-6. [Credits](#credits)
