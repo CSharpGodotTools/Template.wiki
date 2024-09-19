@@ -6,7 +6,7 @@
 #### [[Pre-Setup Menu UI|menu-ui]]
 #### [[Simplified Tween Logic|simplified-tweens]]
 #### [[Fetching Resources|fetching-resources]]
-#### [[Services|services]]
+#### [[Managing Static with Services|services]]
 #### [[Console Commands|console-commands]]
 #### [[State Manager|state-manager]]
 #### [[Extensions|extensions]]
