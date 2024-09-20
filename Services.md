@@ -5,20 +5,14 @@ Manually resetting each static property to address these issues is cumbersome an
 In the `_Ready()` method of any node, you can register the node with `Global.Services` by using `Global.Services.Add(this)`. Scripts that do not exist within the game tree are not supported.
 
 ```cs
+[Service] // Pass in true to Service attribute if you want the service to be persistent
 public partial class UIVignette : ColorRect
 {
-    public override void _Ready()
-    {
-        // Set 'persistent' to true if this script is an autoload
-        // Scripts that do not extend from Node are persistent by default
+    // Non-persistent services are removed just before a scene change
+    // Example of a persistent service: AudioManager, which should exist
+    // throughout the game's duration
 
-        // Non-persistent services are removed just before a scene change
-        // Example of a persistent service: AudioManager, which should exist
-        // throughout the game's duration
-
-        // This UIVignette is part of the scene, so it should not be persistent
-        Global.Services.Add(this, persistent: false);
-    }
+    // This UIVignette is part of the scene, so it should not be persistent
 
     public void LightPulse() { ... }
 }
