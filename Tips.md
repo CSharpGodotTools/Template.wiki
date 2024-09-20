@@ -1,4 +1,3 @@
-## Tips
 > [!TIP]
 > To run code just before the game exits, you can subscribe to the `OnQuit` event.
 > ```cs
@@ -9,3 +8,9 @@
 >     await Task.FromResult(1);
 > }
 > ```
+
+> [!TIP]
+> You can specify any of the following command line arguments when running multiple instances.  
+> `top_left`, `top_right`, `bottom_left`, `bottom_right`, `middle_left`, `middle_right`, `middle_top`, `middle_bottom`
+> 
+> These arguments will automatically position and resize the game window instances for you.
