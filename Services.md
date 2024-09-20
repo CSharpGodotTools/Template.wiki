@@ -2,7 +2,7 @@ Using the static keyword in `GameServer.cs` for all attributes may initially see
 
 Manually resetting each static property to address these issues is cumbersome and error-prone. This demonstrates the need for careful consideration when using static properties, as they can simplify initial development but complicate maintenance and scalability.
 
-In the `_Ready()` method of any node, you can register the node with `Global.Services` by using `Global.Services.Add(this)` (or `Global.Services.Add<Type>` if the script does not extend from Node).
+In the `_Ready()` method of any node, you can register the node with `Global.Services` by using `Global.Services.Add(this)`. Scripts that do not exist within the game tree (non-Godot types) are not supported.
 
 ```cs
 public partial class UIVignette : ColorRect
