@@ -4,7 +4,7 @@
 - [Godot C#](https://godotengine.org/download)
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
-### Setting Up Visual Studio 2022
+### Visual Studio 2022
 1. Install [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
 2. Install the [Godot Support Extension](https://github.com/godotengine/godot-csharp-visualstudio/releases)
 3. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
@@ -18,7 +18,7 @@
 5. Set the working directory to '.' without the ''
 6. Click the green arrow "Profile 1" to launch the game with debugging enabled
 
-### Setting Up Visual Studio Code
+### Visual Studio Code
 1. Install [Visual Studio Code](https://code.visualstudio.com/)
 2. In VSCode, under Extensions search and install the following
     - C# by Microsoft
