@@ -1,4 +1,4 @@
-## Setting Up Development Environment
+## Setting up an IDE
 
 ### Prerequisites
 - [Godot C#](https://godotengine.org/download)
