@@ -44,6 +44,8 @@ MISSING INFO: Need to add steps to setup debugging in VSCode. If you know how to
 
 - **Assets**: All contributed assets should be under the CC0 license.
 
+If you have any questions you can contact me over Discord, my username is `valky5`
+
 ## 📚 Resources
 
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
@@ -51,11 +53,7 @@ MISSING INFO: Need to add steps to setup debugging in VSCode. If you know how to
 - [Microsoft Learn - C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
 - [[Common Pitfalls in C# Programming|Common-Pitfalls-in-C#-Programming]]
 
-## 🗣️ Communication
-
-- Open an issue on the [Issues](https://github.com/ValksGodotTools/Template/issues) page if you find a bug or have a feature request
-- If you have any questions you can contact me over Discord, my username is `valky5`
-
+## Issue Links
 [![GitHub issues good first issue count](https://img.shields.io/github/issues-raw/ValksGodotTools/Template/good%20first%20issue?style=flat&labelColor=1a1a1a&color=0099ff&label=Good%20First%20Issues)](https://github.com/ValksGodotTools/Template/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) 
 [![GitHub issues by-label](https://img.shields.io/github/issues/ValksGodotTools/Template/topic%3A%20topdown?style=flat&labelColor=1a1a1a&color=0099ff&label=Topic%3A%20Topdown)](https://github.com/ValksGodotTools/Template/issues?q=is%3Aissue+is%3Aopen+label%3A%22topic%3A%20topdown%22) 
 [![GitHub issues by-label](https://img.shields.io/github/issues/ValksGodotTools/Template/topic%3A%20platformer?style=flat&labelColor=1a1a1a&color=0099ff&label=Topic%3A%20Platformer)](https://github.com/ValksGodotTools/Template/issues?q=is%3Aissue+is%3Aopen+label%3A%22topic%3A%20platformer%22) 
