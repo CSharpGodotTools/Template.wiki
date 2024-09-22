@@ -3,6 +3,7 @@
 #### [[2D Top Down Scene|2D-Top-Down]]
 #### [[Multiplayer|multiplayer]]
 #### [[In-Game Debugging|In‐Game-Debugging]]
+#### [[Draggable Nodes|draggable-nodes]]
 #### [[Pre-Setup Menu UI|menu-ui]]
 #### [[Simplified Tween Logic|simplified-tweens]]
 #### [[Fetching Resources|fetching-resources]]
