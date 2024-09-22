@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> `Game.LoadPrefab<T>` has been replaced with `[OnInstantiate]` (https://github.com/Cat-Lips/GodotSharp.SourceGenerators?tab=readme-ov-file#oninstantiate)
+
 The source generator dynamically generates enums for various resource file paths. These enums are updated upon each project build. This enables efficient and type-safe access to resources within your codebase. Below is a structured overview of the file paths and their corresponding enums:
 
 - **Prefab Resources**:
