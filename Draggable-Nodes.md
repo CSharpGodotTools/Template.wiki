@@ -15,11 +15,11 @@ public partial class DraggableNode : Node2D
 
     private void OnDragReleased(Node node)
     {
-        // Check if the released node is of type Player
-        if (node is Player player)
+        // Check if the released node is of type DraggableNode
+        if (node is DraggableNode draggableNode)
         {
-            // Do something with player
-            player.QueueFree();
+            // Do something with DraggableNode
+            draggableNode.QueueFree();
         }
     }
 
