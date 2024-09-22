@@ -3,7 +3,6 @@ Simply add the `[Draggable]` attribute to any Node2D or Control node and it will
 ```cs
 using Godot;
 
-// Apply the [Draggable] attribute to make this node draggable
 [Draggable(DragType.Hold, DragConstraints.Vertical)]
 public partial class DraggableNode : Node2D
 {
