@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This page may not be up-to-date, please refer to the [README.md](https://github.com/ValksGodotTools/Template/blob/main/README.md) for the feature list.
+
 ## Features
 #### [[3D FPS Scene|3D-FPS]]
 #### [[2D Top Down Scene|2D-Top-Down]]
