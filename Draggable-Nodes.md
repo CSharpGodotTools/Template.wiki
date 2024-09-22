@@ -15,9 +15,11 @@ public partial class DraggableNode : Node2D
 
     private void OnDragReleased(Node node)
     {
-        // Check if the released node is of type DraggableNode
-        if (node is DraggableNode draggableNode)
+        // Get the draggable node
+        if (node.GetInstanceId() == GetInstanceId())
         {
+            DraggableNode draggableNode = (DraggableNode)node;
+
             // Do something with DraggableNode
             draggableNode.QueueFree();
         }
