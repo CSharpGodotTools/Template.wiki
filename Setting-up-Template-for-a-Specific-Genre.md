@@ -21,9 +21,3 @@ Fill in the required fields and click `Apply`. This will close the game.
 1. Do not save anything if prompted, close the Godot editor entirely
 2. Reopen the project and run the new main scene by pressing `F5`
 3. If you chose the 3D FPS genre then the 3D FPS scene will load!
-
-### 🧪 Unit Tests (Optional)
-
-Set the `GODOT_BIN` variable in `GodotProject/.runsettings` to the path of your Godot executable.
-
-See `res://Scripts/Tests` for example tests.
