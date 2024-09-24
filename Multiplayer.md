@@ -80,19 +80,13 @@ public class SPacketPlayerJoinLeave : ServerPacket
 #### 📦 Sending a Packet from the Client
 ```cs
 // Player.cs
-Net.Client.Send(new CPacketPosition
-{
-    Position = Position
-});
+Net.Client.Send(new CPacketPosition { Position = Position });
 ```
 
 #### 🎁 Sending a Packet from the Server
 ```cs
 // GameServer.cs
-Send(new SPacketPlayerPositions
-{
-    Positions = Positions
-}, peerId);
+Send(new SPacketPlayerPositions { Positions = Positions }, peerId);
 ```
 
 #### ⛔ Net Exclude Attribute
