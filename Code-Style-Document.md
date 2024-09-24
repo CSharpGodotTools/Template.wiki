@@ -8,7 +8,7 @@
 #### Naming
 - **PascalCase:** Types, methods, properties, constants, events.
 - **camelCase:** Private fields, local variables, method args.
-- **Prefixes:** `On` for events and `Set` for set methods and `Get` for get methods
+- **Prefixes:** `On` for events, `Set` for set methods, `Get` for get methods
 
 #### Language Features
 - **Static Functions:** Use when possible.
