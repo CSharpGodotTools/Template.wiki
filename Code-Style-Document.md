@@ -14,7 +14,7 @@
 - **Static Functions:** Use when possible.
 - **CallDeferred():** Avoid if alternatives exist.
 - **var Keyword:** Do not use ever.
-- **C# Delegate Events:** Prefer over Godot signals.
+- **C# Delegate Events:** Always use over Godot signals.
 - **Explicit Private Modifiers:** Always specify `private`.
 
 #### Commit Practices
