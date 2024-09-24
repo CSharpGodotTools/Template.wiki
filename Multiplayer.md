@@ -79,8 +79,7 @@ public class SPacketPlayerJoinLeave : ServerPacket
 
 #### 📦 Sending a Packet from the Client
 ```cs
-// Player.cs
-Game.Net.Client.Send(new CPacketPosition
+Client.Send(new CPacketPosition
 {
     Position = Position
 });
@@ -88,16 +87,10 @@ Game.Net.Client.Send(new CPacketPosition
 
 #### 🎁 Sending a Packet from the Server
 ```cs
-// This is a snippet of code I copied from my codebase
-// This Send function is surrounded by a loop
-// The pair.key is the id of the player
-// GetOtherPlayers(pair.key) would get all players except pair.key player
-// Passing in Peers[pair.key] would send this information to the pair.key player
-
 Send(new SPacketPlayerPositions
 {
-    Positions = GetOtherPlayers(pair.Key).ToDictionary(x => x.Key, x => x.Value.Position)
-}, Peers[pair.Key]);
+    Positions = Positions
+}, peerId);
 ```
 
 #### ⛔ Net Exclude Attribute
