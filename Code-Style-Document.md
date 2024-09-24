@@ -115,7 +115,7 @@ public partial class Main : Node
 ```csharp
 public class MyClass
 {
-    private int myPrivateField;
+    private int _myPrivateField;
 
     private void PrivateMethod()
     {
