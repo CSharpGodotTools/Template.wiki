@@ -1,114 +1,50 @@
-## 1. General Formatting
+### C# Coding Guidelines
 
-### 1.1 Indentation 🧱
-- **Use 4 spaces** for indentation instead of tabs.
+#### Formatting
+- **Indentation:** 4 spaces.
+- **Curly Braces:** Always expand.
+- **Using Directives:** Above namespace.
 
-### 1.2 Curly Braces 🪢
-- **Always expand curly braces** for blocks of code.
+#### Naming
+- **PascalCase:** Types, methods, properties, constants, events.
+- **camelCase:** Private fields, local variables, method args.
 
-```csharp
-if (condition)
-{
-    // Code here
-}
-```
+#### Language Features
+- **Static Functions:** Use when possible.
+- **CallDeferred():** Avoid if alternatives exist.
+- **var Keyword:** Use only for long type names.
+- **C# Delegate Events:** Prefer over Godot signals.
+- **Explicit Private Modifiers:** Always specify `private`.
 
-### 1.3 Using Directives 📦
-- **Place `using` directives above the file-scoped namespace declaration**.
+#### Commit Practices
+- **Commit Separation:** Separate large indentation changes.
 
-```csharp
-using System.IO;
-using System.Reflection;
+---
 
-namespace MyNamespace;
-```
-
-## 2. Naming Conventions
-
-### 2.1 PascalCase 🅿️
-- **Use PascalCase** for namespaces, type names, and member-level identifiers (methods, properties, constants, events).
+### Example
 
 ```csharp
+using System;
+
 namespace MyNamespace;
 
 public class MyClass
 {
     public const int MyConstant = 10;
-    public event EventHandler MyEvent;
-    public void MyMethod() { }
-    public int MyProperty { get; set; }
-}
-```
+    public event Action<int> MyEvent;
 
-### 2.2 camelCase 🐪
-- **Use camelCase** for private fields, local variables, and method arguments.
-
-```csharp
-void MyMethod(int myArgument)
-{
-    int myLocalVariable = myArgument + 10;
-}
-```
-
-## 3. Language Features
-
-### 3.1 Static Functions 🛡️
-- **Mark functions static when possible**.
-
-```csharp
-public static class MathUtils
-{
-    public static int Add(int a, int b)
+    public void MyMethod(int myArgument)
     {
-        return a + b;
+        int myLocalVariable = myArgument + 10;
+        MyEvent?.Invoke(myLocalVariable);
     }
-}
-```
 
-### 3.2 CallDeferred() ⏳
-- **Only use `CallDeferred()` if there is no alternative**.
-
-### 3.3 var Keyword 🔍
-- **Use explicit types everywhere** except when the type name is extremely long.
-
-### 3.4 C# Delegate Events 🎟️
-- **Always use C# delegate events** over Godot signals.
-
-```csharp
-public partial class Player : Node
-{
-    public event Action<int> OnHealthChanged;
-
-    public void ChangeHealth(int newHealth) => OnHealthChanged?.Invoke(newHealth);
-}
-
-public partial class Main : Node
-{
-    public override void _Ready()
-    {
-        Player player = GetNode<Player>("Player");
-        player.OnHealthChanged += newHealth => GD.Print($"Health: {newHealth}");
-        player.ChangeHealth(100);
-    }
-}
-```
-
-### 3.5 Explicit Private Modifiers 🔒
-- **Always specify the `private` access modifier for fields and methods**.
-
-```csharp
-public class MyClass
-{
     private int _myPrivateField;
 
-    private void PrivateMethod()
-    {
-        
-    }
+    private void PrivateMethod() { }
 }
 ```
 
-## 4. Commit Practices
-
-### 4.1 Commit Separation 🧩
-- **Separate very large indentation commits** from more sophisticated commits.
+### Commit Example
+- **Commit 1:** Indentation changes.
+- **Commit 2:** Functional updates.
