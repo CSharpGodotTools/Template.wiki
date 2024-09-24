@@ -79,7 +79,8 @@ public class SPacketPlayerJoinLeave : ServerPacket
 
 #### 📦 Sending a Packet from the Client
 ```cs
-Client.Send(new CPacketPosition
+// Player.cs
+Net.Client.Send(new CPacketPosition
 {
     Position = Position
 });
@@ -87,6 +88,7 @@ Client.Send(new CPacketPosition
 
 #### 🎁 Sending a Packet from the Server
 ```cs
+// GameServer.cs
 Send(new SPacketPlayerPositions
 {
     Positions = Positions
