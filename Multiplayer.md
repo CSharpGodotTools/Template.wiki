@@ -1,15 +1,12 @@
 The 2D Top Down genre includes a **client-authoritative** multiplayer setup, demonstrating how player positions update on each other's screens. This netcode is the culmination of numerous iterations on multiplayer projects. I've lost count of how many times I've done this.
 
 > [!NOTE]
-> `ValksGodotTools/Template` ensures that only the bare minimum data is transmitted, without any unnecessary details like function names. Each packet comes with a small overhead—either 1 or 2 bytes, depending on reliability configured—and a compact one-byte opcode to identify its purpose. Everything else in the packet is strictly the data we need to send.
+> Each packet comes with a small overhead—either 1 or 2 bytes, depending on reliability configured—and a one-byte opcode to identify its purpose. Everything else in the packet is strictly the data we need to send.
 
 https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561
 
 #### 🌱 First Look at a Client Packet
 Below is an example of a client packet. The client uses this packet to inform the server of its position. The `Handle(...)` method is executed on the server thread, so only elements accessible on that thread should be accessed.
-
-> [!IMPORTANT]
-> Do not directly access properties or methods across threads unless they are explicity marked as thread safe. Not following thread safety will result in random crashes with no errors logged to the console.
 
 ```cs
 public class CPacketPosition : ClientPacket
@@ -58,10 +55,6 @@ public class CPacketJoin : ClientPacket
 ```
 
 #### 🔍 Handling Conditional Logic
-Do not use the NetSend attribute if you need to use conditional logic.
-
-> [!IMPORTANT]
-> A common oversight is using one data type for writing and another for reading. For example, if you have an integer `playerCount` and you write it with `writer.Write(playerCount)`, but then read it as a byte with `playerCount = reader.ReadByte()`, the data will be malformed because `playerCount` wasn't converted to a byte prior to writing. To avoid this, ensure you cast your data to the correct type before writing, even if it feels redundant.
 
 ```cs
 public class SPacketPlayerJoinLeave : ServerPacket
@@ -71,6 +64,7 @@ public class SPacketPlayerJoinLeave : ServerPacket
     public Vector2 Position { get; set; }
     public bool Joined { get; set; }
 
+    // Since we need to use if conditions we actually have to type out the Write and Read functions
     public override void Write(PacketWriter writer)
     {
         writer.Write((uint)Id);
@@ -114,6 +108,12 @@ Game.Net.Client.Send(new CPacketPosition
 
 #### 🎁 Sending a Packet from the Server
 ```cs
+// This is a snippet of code I copied from my codebase
+// This Send function is surrounded by a loop
+// The pair.key is the id of the player
+// GetOtherPlayers(pair.key) would get all players except pair.key player
+// Passing in Peers[pair.key] would send this information to the pair.key player
+
 Send(new SPacketPlayerPositions
 {
     Positions = GetOtherPlayers(pair.Key).ToDictionary(x => x.Key, x => x.Value.Position)
@@ -132,3 +132,10 @@ public class PlayerData
     public Vector2 PrevPosition { get; set; }
 }
 ```
+
+#### Side Notes
+> [!IMPORTANT]
+> Do not directly access properties or methods across threads unless they are explicity marked as thread safe. Not following thread safety will result in random crashes with no errors logged to the console.
+
+> [!IMPORTANT]
+> A common oversight is using one data type for writing and another for reading. For example, if you have an integer `playerCount` and you write it with `writer.Write(playerCount)`, but then read it as a byte with `playerCount = reader.ReadByte()`, the data will be malformed because `playerCount` wasn't converted to a byte prior to writing. To avoid this, ensure you cast your data to the correct type before writing, even if it feels redundant.
