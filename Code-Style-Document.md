@@ -1,5 +1,15 @@
 ### C# Coding Guidelines
 
+#### General Guidelines
+- Avoid duplicate code.
+- Avoid over engineering code.
+- Classes / functions should have one responsibility.
+- Separation concerns. Divide the program into distinct sections, each addressing a separate concern.
+- Hide the internal state and functionality of an object and only allow access through a public set of functions
+- Try to make the code modular
+- Composition over Inheritance
+- Abstraction
+
 #### Formatting
 - **Indentation:** 4 spaces.
 - **Curly Braces:** Always expand.
