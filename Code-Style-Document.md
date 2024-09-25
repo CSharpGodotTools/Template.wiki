@@ -1,12 +1,12 @@
 ### C# Coding Guidelines
 
 #### General Guidelines
-- Follow SRP and DRY principles
-- Separation of Concerns
+- Adhere to SRP, DRY and SoC principles
 - Avoid over engineering code
-- Use Encapsulation
+- Use Encapsulation to hide what others should not see
 - Prefer Composition over Inheritance
-- Think Abstraction
+- Use Abstraction
+- Create Context classes for methods with more than 2 parameters
 
 #### Formatting
 - **Indentation:** 4 spaces.
