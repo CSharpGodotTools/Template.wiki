@@ -8,7 +8,7 @@
 
 #### General Guidelines
 - Create Context classes for methods with more than 2 parameters
-- [Composition Over Inheritance](https://en.wikipedia.org/wiki/Composition_over_inheritance)
+- Favor Composition Over Inheritance
 - [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 - [Todo: Add more here]
 
