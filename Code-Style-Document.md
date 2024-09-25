@@ -24,6 +24,6 @@
 #### Language Features
 - **Static Functions:** Use when possible.
 - **CallDeferred():** Avoid if alternatives exist.
-- **var Keyword:** Do not use ever.
+- **var Keyword:** Never use.
 - **C# Delegate Events:** Always use over Godot signals.
 - **Explicit Private Modifiers:** Always specify `private`.
