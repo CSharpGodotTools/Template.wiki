@@ -24,6 +24,3 @@
 - **var Keyword:** Do not use ever.
 - **C# Delegate Events:** Always use over Godot signals.
 - **Explicit Private Modifiers:** Always specify `private`.
-
-#### Commit Practices
-- **Commit Separation:** Separate large indentation changes.
