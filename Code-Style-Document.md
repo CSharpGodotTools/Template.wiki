@@ -7,7 +7,7 @@ Please familiarize yourself with these principles.
 
 ### General Guidelines
 - Create Context classes for methods with more than 2 parameters
-- Favor Composition Over Inheritance
+- Favor [Composition](https://en.wikipedia.org/wiki/Object_composition) Over [Inheritance](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming))
 - Hide what others should not see with [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 
 ### Formatting
