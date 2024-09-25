@@ -1,28 +1,28 @@
-### C# Coding Guidelines
+## C# Coding Guidelines
 
-#### Principles
+### Principles
 Please familiarize yourself with these principles.
 - [Single Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
 - [Don't Repeat Yourself (DRY)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
 - [You Aren't Gonna Need It (YAGNI)](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)
 - [Separation of Concerns (SoC)](https://en.wikipedia.org/wiki/Separation_of_concerns)
 
-#### General Guidelines
+### General Guidelines
 - Create Context classes for methods with more than 2 parameters
 - Favor Composition Over Inheritance
 - Hide what others should not see with [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 
-#### Formatting
+### Formatting
 - **Indentation:** 4 spaces.
 - **Curly Braces:** Always expand.
 - **Using Directives:** Above namespace.
 
-#### Naming
+### Naming
 - **PascalCase:** Types, methods, properties, constants, events.
 - **camelCase:** Private fields, local variables, method args.
 - **Prefixes:** `On` for events, `Set` for set methods, `Get` for get methods
 
-#### Language Features
+### Language Features
 - **Static Functions:** Use when possible.
 - **CallDeferred():** Avoid if alternatives exist.
 - **var Keyword:** Never use.
