@@ -1,7 +1,7 @@
 ### C# Coding Guidelines
 
 #### General Guidelines
-- Adhere to SRP, DRY and SoC principles
+- Adhere to the [Single Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle), [Don't Repeat Yourself (DRY)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself), and [Separation of Concerns (SoC)](https://en.wikipedia.org/wiki/Separation_of_concerns) principles.
 - Avoid over engineering code
 - Use Encapsulation to hide what others should not see
 - Prefer Composition over Inheritance
