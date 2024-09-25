@@ -1,5 +1,3 @@
-## C# Coding Guidelines
-
 ### Principles
 Please familiarize yourself with these principles.
 - [Single Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
