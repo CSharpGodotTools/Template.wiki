@@ -7,10 +7,10 @@
 - [Separation of Concerns (SoC)](https://en.wikipedia.org/wiki/Separation_of_concerns)
 
 #### General Guidelines
-- Use Encapsulation to hide what others should not see
-- Prefer Composition over Inheritance
-- Use Abstraction
 - Create Context classes for methods with more than 2 parameters
+- [Composition Over Inheritance](https://en.wikipedia.org/wiki/Composition_over_inheritance)
+- [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
+- [Todo: Add more here]
 
 #### Formatting
 - **Indentation:** 4 spaces.
