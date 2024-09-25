@@ -9,7 +9,7 @@
 #### General Guidelines
 - Create Context classes for methods with more than 2 parameters
 - Favor Composition Over Inheritance
-- [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
+- Hide what others should not see with [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 - [Todo: Add more here]
 
 #### Formatting
