@@ -9,9 +9,13 @@ https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561
 Below is an example of a client packet. The client uses this packet to inform the server of its position. To actually do something with `Position` on the server, override the `Handle` method from `ClientPacket`.
 
 ```cs
-public class CPacketPosition : ClientPacket
+public class CPacketPlayerInfo : ClientPacket
 {
+    // NetSend attribute param indicates the order of which this gets sent
     [NetSend(1)]
+    public string Username { get; set; }
+
+    [NetSend(2)]
     public Vector2 Position { get; set; }
 }
 ```
@@ -23,19 +27,6 @@ public class SPacketPlayerPositions : ServerPacket
 {
     [NetSend(1)]
     public Dictionary<uint, Vector2> Positions { get; set; }
-}
-```
-
-#### 🌷 Net Send Attribute
-This client packet sends the username then the position in this order.
-```cs
-public class CPacketJoin : ClientPacket
-{
-    [NetSend(1)]
-    public string Username { get; set; }
-
-    [NetSend(2)]
-    public Vector2 Position { get; set; }
 }
 ```
 
@@ -80,7 +71,7 @@ public class SPacketPlayerJoinLeave : ServerPacket
 #### 📦 Sending a Packet from the Client
 ```cs
 // Player.cs
-Net.Client.Send(new CPacketPosition { Position = Position });
+Net.Client.Send(new CPacketPlayerInfo { Username = playerUsername, Position = playerPosition });
 ```
 
 #### 🎁 Sending a Packet from the Server
