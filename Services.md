@@ -1,6 +1,6 @@
 Service attribute is only valid on scripts that extend from Node.
 
-## Example
+### Example 1
 ```cs
 [Service(ServiceLifeTime.Scene)] // This service will get cleaned up on scene change
 public partial class Vignette : ColorRect
@@ -9,6 +9,7 @@ public partial class Vignette : ColorRect
 }
 ```
 
+### Example 2
 ```cs
 Vignette vignette = Services.Get<Vignette>();
 vignette.LightPulse();
