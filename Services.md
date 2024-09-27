@@ -21,6 +21,7 @@ public partial class AudioManager : Node
 {
     public void PlayMusic(AudioStream song) {...}
 }
+```
 
 ```cs
 AudioManager audioManager = Services.Get<AudioManager>();
