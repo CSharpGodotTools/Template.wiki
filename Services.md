@@ -4,13 +4,13 @@ Manually resetting each static property to address these issues is cumbersome an
 
 ```cs
 [Service(ServiceLifeTime.Scene)] // or use ServiceLifeTime.Application
-public partial class UIVignette : ColorRect
+public partial class Vignette : ColorRect
 {
     public void LightPulse() { ... }
 }
 ```
 
 ```cs
-UIVignette vignette = Services.Get<UIVignette>();
+Vignette vignette = Services.Get<Vignette>();
 vignette.LightPulse();
 ```
