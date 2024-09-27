@@ -1,7 +1,3 @@
-Using the static keyword in `GameClient.cs` for all members may initially seem convenient for accessing game client properties across different parts of the code. However, this approach poses significant challenges. When the server restarts or transitions between scenes, static properties retain their values, causing inconsistencies.
-
-Manually resetting each static property to address these issues is cumbersome and error-prone. This demonstrates the need for careful consideration when using static properties, as they can simplify initial development but complicate maintenance and scalability.
-
 ```cs
 [Service(ServiceLifeTime.Scene)] // This service will get cleaned up on scene change
 public partial class Vignette : ColorRect
