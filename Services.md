@@ -13,3 +13,15 @@ public partial class Vignette : ColorRect
 Vignette vignette = Services.Get<Vignette>();
 vignette.LightPulse();
 ```
+
+```cs
+[Service(ServiceLifeTime.Application)] // This service will stay alive forever
+public partial class AudioManager : Node
+{
+    public void PlayMusic(AudioStream song) {...}
+}
+
+```cs
+AudioManager audioManager = Services.Get<AudioManager>();
+audioManager.PlayMusic(menuTheme);
+```
