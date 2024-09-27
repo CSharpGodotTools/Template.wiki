@@ -3,7 +3,7 @@ Using the static keyword in `GameServer.cs` for all attributes may initially see
 Manually resetting each static property to address these issues is cumbersome and error-prone. This demonstrates the need for careful consideration when using static properties, as they can simplify initial development but complicate maintenance and scalability.
 
 ```cs
-[Service(ServiceLifeTime.Scene)] // Will get cleaned up on scene change
+[Service(ServiceLifeTime.Scene)] // This service will get cleaned up on scene change
 public partial class Vignette : ColorRect
 {
     public void LightPulse() { ... }
