@@ -1,3 +1,4 @@
+## Example
 ```cs
 [Service(ServiceLifeTime.Scene)] // This service will get cleaned up on scene change
 public partial class Vignette : ColorRect
