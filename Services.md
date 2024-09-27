@@ -9,12 +9,12 @@ public partial class Vignette : ColorRect
 }
 ```
 
-### Example 2
 ```cs
 Vignette vignette = Services.Get<Vignette>();
 vignette.LightPulse();
 ```
 
+### Example 2
 ```cs
 [Service(ServiceLifeTime.Application)] // This service will stay alive forever
 public partial class AudioManager : Node
