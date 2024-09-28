@@ -4,7 +4,7 @@
 - [Godot C#](https://godotengine.org/download)
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
-### [[Click here if you want to use VSCode instead of VS2022|Configuring-VSCode]]
+### [[I recommend using Visual Studio 2022 but if you want to use VSCode click here|Configuring-VSCode]]
 
 ### Visual Studio 2022
 1. Install [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
