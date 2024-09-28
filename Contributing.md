@@ -4,6 +4,8 @@
 - [Godot C#](https://godotengine.org/download)
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
+### [[Click here if you want to use VSCode instead of VS2022|Configuring-VSCode]]
+
 ### Visual Studio 2022
 1. Install [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
 2. Install the [Godot Support Extension](https://github.com/godotengine/godot-csharp-visualstudio/releases)
@@ -17,16 +19,6 @@
 4. Set the executable path to where Godot_v4.3-stable_mono_win64.exe is located
 5. Set the working directory to '.' without the ''
 6. Click the green arrow "Profile 1" to launch the game with debugging enabled
-
-### Visual Studio Code
-1. Install [Visual Studio Code](https://code.visualstudio.com/)
-2. In VSCode, under Extensions search and install the following
-    - C# by Microsoft
-    - C# Tools for Godot by Ignacio
-3. Open the root project folder (not "GodotProject", the one above this) with `File > Open Folder`
-
-#### Debugging
-MISSING INFO: Need to add steps to setup debugging in VSCode. If you know how to do this please edit this page.
 
 ### Working with GitHub Desktop
 1. Install [GitHub Desktop](https://desktop.github.com/)
