@@ -2,7 +2,7 @@
 1. Install [Visual Studio Code](https://code.visualstudio.com/)
 2. In VSCode > Open Folder > `Template\GodotProject`
 3. Install the extensions that should automatically get recommended to you
-4. Press `F1` > `C# Godot: Select Project` and select the Godot project (a bit buggy but seems to resolve itself after some time)
+4. Press `F1` and type `C# Godot: Select Project` and select the Godot project (a bit buggy but seems to resolve itself after some time)
 
 ### Setup Debugging
 Create a `launch.json` with the following contents. Replace all program paths with the path to your Godot executable.
