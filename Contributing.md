@@ -43,4 +43,3 @@ If you have any questions you can contact me over Discord, my username is `valky
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
 - [ENet-CSharp Documentation](https://github.com/nxrighthere/ENet-CSharp?tab=readme-ov-file#api-reference)
 - [Microsoft Learn - C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
-- [[Common Pitfalls in C# Programming|Common-Pitfalls-in-C#-Programming]]
