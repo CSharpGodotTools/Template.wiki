@@ -3,6 +3,7 @@
 2. In VSCode > Open Folder > `Template\GodotProject`
 3. Install the extensions that should automatically get recommended to you
 
+### Setup Debugging
 Create a `launch.json` with the following contents. Replace all program paths with the path to your Godot executable.
 
 ```json
