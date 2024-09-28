@@ -12,6 +12,8 @@
 3. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
 4. Click on any script in Godot to open the Godot project in VS2022
 
+[[Fixes to common problems encountered in VS2022|VS2022-Issues-and-Solutions]]
+
 #### Debugging
 1. Navigate to `Debug > Template Debug Properties`
 2. Delete the only profile there
