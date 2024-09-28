@@ -4,6 +4,24 @@
 3. Install the extensions that should automatically get recommended to you
 4. Press `F1` and type `C# Godot: Select Project` and select the Godot project (a bit buggy but seems to resolve itself after some time)
 
+### Optional Settings
+These are my user settings, use them if you want.
+
+```json
+{
+    "editor.fontSize": 24,
+    "editor.renderWhitespace": "none",
+    "editor.autoClosingDelete": "always",
+    "editor.mouseWheelScrollSensitivity": 1.5,
+    "editor.formatOnPaste": true,
+    "editor.formatOnType": true,
+    "workbench.colorTheme": "Tokyo Night Storm",
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "breakpointHighlight.backgroundColor": "#742527"
+}
+```
+
 ### Setup Debugging
 Create a `launch.json` with the following contents. Replace all program paths with the path to your Godot executable.
 
