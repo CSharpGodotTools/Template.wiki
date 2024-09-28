@@ -10,4 +10,4 @@
 
 ## Backspace Key does not work
 
-**Solution:** Restart VS2022.
+**Solution:** Restart VS2022. May need to restart more than once. No idea what's causing this.
