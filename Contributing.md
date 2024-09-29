@@ -13,13 +13,9 @@ Click the above links for guides on how to set them up. I personally recommend u
 5. Click `Commit to [branch-name]` and then `Push origin` to push your changes
 6. Create a new pull request through the GitHub website to merge your branch into the main branch
 
-## 🛠️ Development Guidelines
+### [Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document)
 
-- **Coding Standards**: Follow the existing coding style and conventions used in the project. Refer to the [Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document) document if unsure.
-  
-- **Testing**: Ensure your changes do not break existing functionality.
-
-- **Assets**: All contributed assets should be under the CC0 license.
+If you're contributing assets please make sure they are attributed under CC0 license.
 
 If you have any questions you can contact me over Discord, my username is `valky5`
 
