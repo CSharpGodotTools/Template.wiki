@@ -2,8 +2,7 @@
 - [Godot C#](https://godotengine.org/download)
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
-### Setup [[Visual Studio 2022|Setup-VS2022]] or [[Visual Studio Code|Configuring-VSCode]] as your IDE
-Click the above links for guides on how to set them up. I personally recommend using Visual Studio 2022.
+### Setup [[Visual Studio 2022|Setup-VS2022]] or [[Visual Studio Code|Configuring-VSCode]]
 
 ### Working with GitHub Desktop
 1. Install [GitHub Desktop](https://desktop.github.com/)
