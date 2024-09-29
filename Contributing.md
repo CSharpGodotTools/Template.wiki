@@ -12,7 +12,7 @@
 3. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
 4. Click on any script in Godot to open the Godot project in VS2022
 
-I use the `Tokyo Night Storm` theme from [Tokyo Night Theme](https://marketplace.visualstudio.com/items?itemName=Jinergenkai.TokyoNightPreview)
+I use the `Tokyo Night Storm` theme from the [Tokyo Night](https://marketplace.visualstudio.com/items?itemName=Jinergenkai.TokyoNightPreview) extension.
 
 [[Fixes to common problems encountered in VS2022|VS2022-Issues-and-Solutions]]
 
