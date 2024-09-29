@@ -24,6 +24,10 @@ I use the `Tokyo Night Storm` theme from the [Tokyo Night](https://marketplace.v
 5. Set the working directory to '.' without the ''
 6. Click the green arrow "Profile 1" to launch the game with debugging enabled
 
+This is the debugging layout I use, it may look different for you.
+
+![Untitled](https://github.com/user-attachments/assets/c01c059e-d9fe-43f6-833a-3e7124ebc2d7)
+
 ### Working with GitHub Desktop
 1. Install [GitHub Desktop](https://desktop.github.com/)
 2. In GitHub Desktop, `File > Clone repository > URL > https://github.com/ValksGodotTools/Template`
