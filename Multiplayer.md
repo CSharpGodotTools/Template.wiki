@@ -3,7 +3,9 @@ The 2D Top Down genre includes a **client-authoritative** multiplayer setup, dem
 > [!NOTE]
 > Each packet comes with a small overhead—either 1 or 2 bytes, depending on reliability configured—and a one-byte opcode to identify its purpose. Everything else in the packet is strictly the data we need to send.
 
-https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561
+https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
+
+Reload the page if the video does not load.
 
 #### 🌱 First Look at a Client Packet
 Below is an example of a client packet. The client uses this packet to inform the server of its position. To actually do something with `Position` on the server, override the `Handle` method from `ClientPacket`.
