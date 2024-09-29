@@ -17,7 +17,7 @@ Click the above links for guides on how to set them up. I personally recommend u
 
 If you're contributing assets please make sure they are attributed under CC0 license.
 
-If you have any questions you can contact me over Discord, my username is `valky5`
+Contact me over Discord `valky5`
 
 ## 📚 Resources
 
