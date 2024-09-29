@@ -14,7 +14,14 @@ Close VS2022 and delete the `.vs` folder. Problem seems to gradually go away on 
 
 ---
 
-### Backspace Key and Other Keys do not Work
+### `Backspace` Key and Other Keys do not Work
 
 #### Solution
 Restart VS2022. May need to restart more than once. No idea what's causing this.
+
+---
+
+### `Ctrl + D` does not duplicate current line onto next line
+
+#### Solution
+Go to `Tools > Options > Environment > Keyboard`. In the `Show commands containing` text box, type `Edit.Duplicate`. Select the `Edit.Duplicate` command from the list. In the Press shortcut keys text box, press `Ctrl + D`. Click `Assign` to assign the shortcut. Click `OK` to save the changes.
