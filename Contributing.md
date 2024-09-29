@@ -19,7 +19,7 @@ If you're contributing assets please make sure they are attributed under CC0 lic
 
 Contact me over Discord `valky5`
 
-## 📚 Resources
+## Resources
 
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
 - [ENet-CSharp Documentation](https://github.com/nxrighthere/ENet-CSharp?tab=readme-ov-file#api-reference)
