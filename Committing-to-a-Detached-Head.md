@@ -1,4 +1,4 @@
-No one likes committing to a detached head. Here's how you can save your work.
+No one likes committing to a detached head. Here's how you can recover your work.
 
 Move your commits to a new branch
 ```
