@@ -19,7 +19,7 @@ While scrolling through code, method colors flash white and blue, causing visual
 **Solution:**
 1. Uninstall the Godot extension as apparently it's not needed? (the Godot extension is what is causing the colors to change on scroll)
 2. Close VS2022
-3. Always open the solution file (`Template.sln`) before opening any script in Godot
+3. Always open the solution file (`Template.sln`) before opening any script through Godot (this way definitions made by source generators will get registered properly)
 4. Observe how the flashing issue is gone and VS2022 intellisense still works properly with Godot
 
 ## Issue 3: `Backspace` Key and Other Keys do not Work
