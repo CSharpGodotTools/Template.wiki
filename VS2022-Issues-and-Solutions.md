@@ -17,10 +17,9 @@ A white outline box appears on the current line of code, making it difficult to 
 While scrolling through code, method colors flash white and blue, causing visual distraction.
 
 **Solution:**
-1. Close Visual Studio 2022.
-2. Locate the `.vs` folder in your project directory.
-3. Delete the `.vs` folder.
-4. Reopen Visual Studio 2022. The problem should gradually resolve on its own.
+1. Uninstall the Godot extension as apparently it's not needed? (the Godot extension is what is causing the colors to change on scroll)
+2. Close VS2022
+3. Always open the solution file (`Template.sln`) before opening any script in Godot
 
 ## Issue 3: `Backspace` Key and Other Keys do not Work
 
