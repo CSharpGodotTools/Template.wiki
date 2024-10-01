@@ -11,6 +11,7 @@ Want to jump right into things? Have a look at the [issues](https://github.com/V
 ### Important Links
 - [[Working with GitHub Desktop|Working-with-GitHub-Desktop]]
 - [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document)
+- [[Contributing Assets|Contributing-Assets]]
 
 ### Resources
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
