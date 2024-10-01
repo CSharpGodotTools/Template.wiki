@@ -1,5 +1,3 @@
-If you have any questions you can contact me over Discord, my username is `valky5`
-
 ### Prerequisites
 - [Godot C#](https://godotengine.org/download)
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
