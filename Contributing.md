@@ -1,5 +1,3 @@
-If you're contributing assets please make sure they are attributed under the CC0 license.
-
 If you have any questions you can contact me over Discord, my username is `valky5`
 
 ### Prerequisites
