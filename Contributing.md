@@ -8,7 +8,7 @@ If you have any questions you can contact me over Discord, my username is `valky
 - [[Visual Studio 2022|Setup-VS2022]]
 - [[Visual Studio Code|Configuring-VSCode]]
 
-### Useful Links
+### Important Links
 - [[Working with GitHub Desktop|Working-with-GitHub-Desktop]]
 - [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document)
 
