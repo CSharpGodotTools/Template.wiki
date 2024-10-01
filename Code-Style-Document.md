@@ -1,3 +1,5 @@
+If the following looks overwhelming to you, you can ignore it, I will try my best to refactor your PRs to conform to these standards.
+
 ### Principles
 Please familiarize yourself with these principles.
 - [Single Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
