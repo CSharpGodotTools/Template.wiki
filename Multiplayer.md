@@ -5,7 +5,7 @@ The 2D Top Down genre includes a **client-authoritative** multiplayer setup, dem
 
 https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
 
-Reload the page if the video does not load. The visual glitch you see on client disconnect has been resolved.
+Please try refreshing the page if the video does not load. The visual glitch you see on client disconnect has been resolved.
 
 #### 🌱 First Look at a Client Packet
 Below is an example of a client packet. The client uses this packet to inform the server of its position. To actually do something with `Position` on the server, override the `Handle` method from `ClientPacket`.
