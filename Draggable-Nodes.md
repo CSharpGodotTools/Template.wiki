@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> `Area2D`'s are not only created for `Node2D`'s but also for `Control` nodes. This can be seen as extra unwanted bloat. This may be fixed in the future so only `Area2D`'s are created for `Node2D`'s and the `Guiinput` event is used for `Control` nodes. This is not being tracked in any issue as of writing this.
+
 Simply add the `[Draggable]` attribute and implement `IDraggable` for any Node2D or Control node and it will become draggable in-game.
 
 ```cs
