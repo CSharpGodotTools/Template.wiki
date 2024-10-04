@@ -31,6 +31,9 @@ Easily debug in-game by adding the `[Visualize]` attribute to any of the support
 | **Godot Array**   | ❌         | `Godot.Collections.Array`                     | Tracking in https://github.com/ValksGodotTools/Template/issues/58     |
 | **Godot Dictionary** | ❌      | `Godot.Collections.Dictionary`                | Tracking in https://github.com/ValksGodotTools/Template/issues/58     |
 
+> [!IMPORTANT]
+> There are some annoyances when trying to visualize members from inherited classes. I will try to solve this later.
+
 #### Example Usage
 ```cs
 // You will be able to view realtime changes to curState, Position and Rotation
