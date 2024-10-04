@@ -13,7 +13,8 @@ public partial class DraggableNode : Node2D, IDraggable
     public void OnDragReleased()
     {
         // Do something with DraggableNode here!
-        // If the node is not re-parented or queue freed, it will snap back to its original position and parent
+        // If the node is not re-parented or queue freed, it will snap back to 
+        // its original position and parent
     }
 }
 ```
