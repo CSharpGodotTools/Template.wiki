@@ -18,6 +18,9 @@ tween.Stop();
 ```
 
 > [!TIP]
+> Prefer strongly typed names over strings? Instead of typing for example `"scale"` do `Control.PropertyName.Scale`
+
+> [!TIP]
 > Below is an example of how to run delayed code. Tweens are attached to nodes so if the node gets destroyed so will the tween.
 > ```cs
 > GTween.Delay(node, seconds, () => callback);
