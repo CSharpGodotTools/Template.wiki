@@ -1,4 +1,5 @@
-Service attribute is only valid on scripts that extend from Node.
+> [!IMPORTANT]
+> The service attribute is only valid on scripts that extend from Node.
 
 ### Example 1
 ```cs
