@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Static functions are not yet supported. Should be easy to implement, I have not got around to doing it yet.
+
 Adding the `ConsoleCommand` attribute to any function will register it as a new console command.
 
 > [!NOTE]
