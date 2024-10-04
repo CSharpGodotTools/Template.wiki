@@ -1,3 +1,5 @@
+If the video does not load please try refreshing the page.
+
 https://github.com/user-attachments/assets/db2dea51-25be-4714-9476-a061135c44ac
 
 > [!NOTE]
