@@ -31,3 +31,25 @@ TransferEventArgs args = new(areSameType, index, targetItemContainer);
 
 OnPreTransfer?.Invoke(args);
 ```
+
+## Avoid Lots of Method Params
+Create context classes and pass these classes as params to avoid adding too many params to methods.
+
+```cs
+public class InventoryVFXContext(CanvasLayer ui, ItemContainer[] itemContainers, Inventory inventory)
+{
+    public CanvasLayer UI { get; } = ui;
+    public InventoryVFX VFX { get; } = new();
+    public ItemContainer[] ItemContainers { get; } = itemContainers;
+    public CursorItemContainer CursorItemContainer { get; } = Services.Get<CursorItemContainer>();
+    public Inventory Inventory { get; } = inventory;
+    public Inventory CursorInventory { get; } = Services.Get<CursorItemContainer>().Inventory;
+}
+```
+
+```cs
+public void RegisterInput(InventoryContainer container, InventoryVFXContext context)
+{
+    // ...
+}
+```
