@@ -7,6 +7,7 @@ https://github.com/user-attachments/assets/86e1037a-4f45-45ae-9a14-e4dc73caaf97
 - [x] Items are loaded from JSON data
 - [x] Items are moved, stacked or swapped based on the context
 - [x] Internal inventory logic separate from UI logic
+- [ ] Support for custom inventory slots such as "main hand" / "off hand" / "chestplate slot"
 - [ ] Inventory tween animations are played when opening / closing inventories
 - [ ] Item categories / rarities / defining max item stacks / sword damage info / etc
 - [ ] Item info popup displayed when hovering over an item (or this information is displayed somewhere else I do not know)
