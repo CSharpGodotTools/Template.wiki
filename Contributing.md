@@ -15,6 +15,8 @@ Want to jump right into things? Have a look at the [issues](https://github.com/V
 
 ### Resources
 - [Godot C# Developers Discord](https://discord.gg/r7kGfdckPu)
+- [[General C# Tips|C#-Tips]]
+- [[Pitfalls in C# Programming|Common-Pitfalls-in-C#-Programming]]
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
 - [ENet-CSharp Documentation](https://github.com/nxrighthere/ENet-CSharp?tab=readme-ov-file#api-reference)
 - [Microsoft Learn - C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
