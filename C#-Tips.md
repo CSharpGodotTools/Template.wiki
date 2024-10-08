@@ -1,3 +1,5 @@
+This page will not directly talk about SRP, SoC, YAGNI principles. Although I highly encourage you to look up what these are.
+
 ## You need to return more than one member, what do you do?
 There are 2 ways to approach this.
 
