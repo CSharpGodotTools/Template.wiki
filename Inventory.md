@@ -12,6 +12,7 @@ https://github.com/user-attachments/assets/86e1037a-4f45-45ae-9a14-e4dc73caaf97
 - [ ] Item info popup displayed when hovering over an item (or this information is displayed somewhere else I do not know)
 - [ ] Saving and loading inventory data
 - [ ] Item search bar and filters
+- [ ] Picking up items in the world
 - [ ] Multiplayer support
 
 ## Controls
