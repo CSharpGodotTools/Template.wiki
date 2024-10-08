@@ -50,6 +50,9 @@ public class InventoryVFXContext(CanvasLayer ui, ItemContainer[] itemContainers,
 ```cs
 public void RegisterInput(InventoryContainer container, InventoryVFXContext context)
 {
+    Inventory inventory = context.Inventory;
+    Inventory cursorInventory = context.CursorInventory;
+    
     // ...
 }
 ```
