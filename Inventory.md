@@ -4,9 +4,11 @@ https://github.com/user-attachments/assets/86e1037a-4f45-45ae-9a14-e4dc73caaf97
 
 ## Features
 - [x] Support for both static and animated items
+- [x] Items are animated on all inventory actions
 - [x] Items are loaded from JSON data
 - [x] Items are moved, stacked or swapped based on the context
 - [x] Internal inventory logic separate from UI logic
+- [ ] Item sprites are automatically resized to fit the inventory slot sizes
 - [ ] Support for custom inventory slots such as "main hand" / "off hand" / "chestplate slot"
 - [ ] Inventory tween animations are played when opening / closing inventories
 - [ ] Item categories / rarities / defining max item stacks / sword damage info / etc
