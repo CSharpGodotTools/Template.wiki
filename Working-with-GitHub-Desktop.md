@@ -5,4 +5,4 @@
 5. Click `Commit to [branch-name]` and then `Push origin` to push your changes
 6. Create a new pull request through the GitHub website to merge your branch into the main branch
 
-Also see [[GitHub Tips||GitHub-Tips]]
+Also see [[GitHub Tips|GitHub-Tips]]
