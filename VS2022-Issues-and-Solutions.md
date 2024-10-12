@@ -10,15 +10,16 @@
 
 ## Issue 2: Code Style Colors Lose their Color Causing a Flash Effect While Scrolling
 
+Keep `Use hardware graphics acceleration if available` enabled, this will prevent screen tearing when scrolling.
+
 **Solution:**
 1. Go to `Tools > Options`
 2. Navigate to `Environment > General`
 3. Disable `Optimize rendering for screens with different pixel densities`
 4. Disable `Automatically adjust visual experience based on client performance`
 5. Disable `Enable rich client visual experience`
-6. Disable `Use hardware graphics acceleration if available`
-7. Click `OK` to save the changes.
-8. Restart VS2022
+6. Click `OK` to save the changes.
+7. Restart VS2022
 
 ## Issue 3: `Backspace` Key and Other Keys do not Work
 
