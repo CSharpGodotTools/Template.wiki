@@ -2,36 +2,30 @@
 
 ![Untitled](https://github.com/user-attachments/assets/beaef109-5964-4d75-bcdf-6af1f1265609)
 
-**Description:**  
-A white outline box appears on the current line of code, making it difficult to focus.
-
 **Solution:**
 1. Go to `Tools > Options`.
 2. Navigate to `Text Editor > General`.
 3. Under the `Display` section, uncheck `Highlight Current Line`.
 4. Click `OK` to save the changes.
 
-## Issue 2: Method Colors Flash White and Blue while Scrolling
-
-**Description:**  
-While scrolling through code, method colors flash white and blue, causing visual distraction.
+## Issue 2: Code Style Colors Lose their Color Causing a Flash Effect While Scrolling
 
 **Solution:**
-Can possibly be resolved by restarting VS2022. The cause for this is unknown.
+1. Go to `Tools > Options`
+2. Navigate to `Environment > General`
+3. Disable `Optimize rendering for screens with different pixel densities`
+4. Disable `Automatically adjust visual experience based on client performance`
+5. Disable `Enable rich client visual experience`
+6. Disable `Use hardware graphics acceleration if available`
+7. Restart VS2022
 
 ## Issue 3: `Backspace` Key and Other Keys do not Work
-
-**Description:**  
-The `Backspace` key and other keys stop functioning in the editor.
 
 **Solution:**
 1. Restart Visual Studio 2022.
 2. If the issue persists, restart Visual Studio 2022 again. Multiple restarts may be necessary.
 
 ## Issue 4: `Ctrl + D` does not duplicate current line onto next line
-
-**Description:**  
-The `Ctrl + D` shortcut does not duplicate the current line onto the next line.
 
 **Solution:**
 1. Go to `Tools > Options`.
