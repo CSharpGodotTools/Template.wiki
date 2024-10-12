@@ -38,4 +38,4 @@ Try experimenting with resetting key mappings in `Tools > Options > Environment 
 6. Click `Assign` to assign the shortcut.
 7. Click `OK` to save the changes.
 
-If none of the solutions above solve your problem try opening the solution file before opening any script directly in the game engine.
+If nothing above works for you, try opening Template.sln before opening any script directly in the game engine.
