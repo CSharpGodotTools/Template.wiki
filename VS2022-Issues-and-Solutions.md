@@ -1,5 +1,3 @@
-If none of the issues below solve your problem try opening the solution file before opening any script directly in the game engine.
-
 ## Issue 1: Distracting White Outline Box on Current Line
 
 ![Untitled](https://github.com/user-attachments/assets/beaef109-5964-4d75-bcdf-6af1f1265609)
@@ -39,3 +37,5 @@ Try experimenting with resetting key mappings in `Tools > Options > Environment 
 5. In the `Press shortcut keys` text box, press `Ctrl + D`.
 6. Click `Assign` to assign the shortcut.
 7. Click `OK` to save the changes.
+
+If none of the issues below solve your problem try opening the solution file before opening any script directly in the game engine.
