@@ -17,7 +17,7 @@ A white outline box appears on the current line of code, making it difficult to 
 While scrolling through code, method colors flash white and blue, causing visual distraction.
 
 **Solution:**
-1. Uninstall the Godot extension as apparently it's not needed? (the Godot extension is what is causing the colors to change on scroll)
+1. ~~Uninstall the Godot extension as apparently it's not needed? (the Godot extension is what is causing the colors to change on scroll)~~ (Apparently this is not the case)
 2. Close VS2022
 3. Always open the solution file (`Template.sln`) before opening any script through Godot (this way definitions made by source generators will get registered properly)
 4. Observe how the flashing issue is gone and VS2022 intellisense still works properly with Godot
