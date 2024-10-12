@@ -42,4 +42,4 @@ Issue 4 may be related to issue 3.
 6. Click `Assign` to assign the shortcut.
 7. Click `OK` to save the changes.
 
-If nothing above works for you, try opening Template.sln before opening any script directly in the game engine.
+If nothing above works for you, try opening `Template.sln` before opening any script directly in the game engine.
