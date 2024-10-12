@@ -9,10 +9,11 @@ I recommend installing the [Doki Theme](https://marketplace.visualstudio.com/ite
 
 If you are running into an annoying problem with VS2022, have a look at [[this|VS2022-Issues-and-Solutions]].
 
-## Setup Debugging (optional but highly recommended)
-1. Navigate to `Debug > Template Debug Properties`
+## Setup Debugging
+1. In VS2022, navigate to `Debug > Template Debug Properties`
 2. Delete the only profile there
 3. Create a new "Executable" profile
 4. Set the executable path to where Godot_v4.3-stable_mono_win64.exe is located
 5. Set the working directory to '.' without the ''
-6. Click the green arrow "Profile 1" to launch the game with debugging enabled
+6. Set a breakpoint somewhere where you want the code to pause
+7. Click the green arrow "Profile 1" to launch the game with debugging enabled
