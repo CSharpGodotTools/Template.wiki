@@ -3,7 +3,9 @@
 2. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
 3. Click on any script in Godot to open the Godot project in VS2022
 
-[[Fixes to common problems encountered in VS2022|VS2022-Issues-and-Solutions]]
+I recommend installing the [Doki Theme](https://marketplace.visualstudio.com/items?itemName=unthrottled.dokithemevisualstudio). There are so many good color themes here, don't let the previews on their page throw you off.
+
+If you are running into an annoying problem with VS2022, have a look at [[this|VS2022-Issues-and-Solutions]].
 
 ## Setup Debugging (optional but highly recommended)
 1. Navigate to `Debug > Template Debug Properties`
