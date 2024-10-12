@@ -1,4 +1,4 @@
-Have a look at [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document) if you are a coder and [[Contributing Assets|Contributing-Assets]] if you are an artist.
+Have a look at [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document) if you're a coder and [[Contributing Assets|Contributing-Assets]] if you're an artist.
 
 Please contact me over Discord before contributing, my username is `valky5`.
 
