@@ -30,6 +30,8 @@ Try experimenting with resetting key mappings in `Tools > Options > Environment 
 
 ## Issue 4: `Ctrl + D` does not duplicate current line onto next line
 
+Issue 4 may be related to issue 3.
+
 **Solution:**
 1. Go to `Tools > Options`.
 2. Navigate to `Environment > Keyboard`.
