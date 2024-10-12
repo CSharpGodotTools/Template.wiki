@@ -3,8 +3,6 @@
 2. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
 3. Click on any script in Godot to open the Godot project in VS2022
 
-If you run into problems try opening the solution file before opening a script in the game engine.
-
 [[Fixes to common problems encountered in VS2022|VS2022-Issues-and-Solutions]]
 
 ## Setup Debugging (optional but highly recommended)
