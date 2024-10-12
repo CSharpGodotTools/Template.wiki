@@ -1,7 +1,9 @@
 ## Setup VS2022
 1. Install [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
-2. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
-3. Click on any script in Godot to open the Godot project in VS2022
+2. In Godot `Editor > Editor Settings`
+3. Search for "external editor"
+4. Go to `Dotnet > Editor` and set `External Editor` to `Visual Studio`
+5. Click on any script in the game engine
 
 I recommend installing the [Doki Theme](https://marketplace.visualstudio.com/items?itemName=unthrottled.dokithemevisualstudio). There are so many good color themes here, don't let the previews on their page throw you off.
 
