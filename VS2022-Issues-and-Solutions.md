@@ -10,8 +10,6 @@
 
 ## Issue 2: Code Style Colors Lose their Color Causing a Flash Effect While Scrolling
 
-Keep `Use hardware graphics acceleration if available` enabled, this will prevent screen tearing when scrolling.
-
 **Solution:**
 1. Go to `Tools > Options`
 2. Navigate to `Environment > General`
@@ -21,13 +19,15 @@ Keep `Use hardware graphics acceleration if available` enabled, this will preven
 6. Click `OK` to save the changes.
 7. Restart VS2022
 
+**Side Note:** Keep `Use hardware graphics acceleration if available` enabled, this will prevent screen tearing when scrolling.
+
 ## Issue 3: `Backspace` Key and Other Keys do not Work
 
 **Solution:**
 1. Restart Visual Studio 2022.
 2. If the issue persists, restart Visual Studio 2022 again. Multiple restarts may be necessary.
 
-Try experimenting with resetting key mappings in `Tools > Options > Environment > Keyboard` to see if it resolves the issue without requiring multiple restarts.
+**Side Note:** Try experimenting with resetting key mappings in `Tools > Options > Environment > Keyboard` to see if it resolves the issue without requiring multiple restarts.
 
 ## Issue 4: `Ctrl + D` does not duplicate current line onto next line
 
