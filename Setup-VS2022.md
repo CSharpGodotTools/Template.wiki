@@ -1,8 +1,9 @@
 ## Setup VS2022
 1. Install [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
-2. ~~Install the [Godot Support Extension](https://github.com/godotengine/godot-csharp-visualstudio/releases)~~ (apparently this is not needed and causes issues, see [here](https://github.com/ValksGodotTools/Template/wiki/VS2022-Issues-and-Solutions#issue-2-method-colors-flash-white-and-blue-while-scrolling))
-3. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
-4. Click on any script in Godot to open the Godot project in VS2022 (make sure you open `Template.sln` before doing this)
+2. In Godot `Editor > Editor Settings`, search for "external editor", `Dotnet > Editor`, set `External Editor` to `Visual Studio`
+3. Click on any script in Godot to open the Godot project in VS2022
+
+If you run into problems try opening the solution file before opening a script in the game engine.
 
 [[Fixes to common problems encountered in VS2022|VS2022-Issues-and-Solutions]]
 
