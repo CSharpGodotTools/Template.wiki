@@ -5,7 +5,7 @@
 4. Go to `Dotnet > Editor` and set `External Editor` to `Visual Studio`
 5. Click on any script in the game engine
 
-I recommend installing the [Doki Theme](https://marketplace.visualstudio.com/items?itemName=unthrottled.dokithemevisualstudio). There are so many good color themes here, don't let the previews on their page throw you off.
+I recommend installing the [Doki Theme](https://marketplace.visualstudio.com/items?itemName=unthrottled.dokithemevisualstudio). There are so many good color themes here, don't let the previews on their page throw you off. I recommend using any of the following themes: Aqua, Astolfo, Coconut, Echidna, Mioda Ibuki Dark or Satsuki Light.
 
 If you are running into an annoying problem with VS2022, have a look at [[this|VS2022-Issues-and-Solutions]].
 
