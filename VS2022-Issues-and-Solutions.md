@@ -25,6 +25,8 @@
 1. Restart Visual Studio 2022.
 2. If the issue persists, restart Visual Studio 2022 again. Multiple restarts may be necessary.
 
+Try experimenting with resetting key mappings in `Tools > Options > Environment > Keyboard` to see if it resolves the issue without requiring multiple restarts.
+
 ## Issue 4: `Ctrl + D` does not duplicate current line onto next line
 
 **Solution:**
