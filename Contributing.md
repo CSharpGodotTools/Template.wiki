@@ -1,4 +1,6 @@
-Want to jump right into things? Have a look at the [issues](https://github.com/ValksGodotTools/Template/issues) or contact me on Discord, my username is `valky5`.
+Have a look at [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document) if you are a coder and [[Contributing Assets|Contributing-Assets]] if you are an artist.
+
+Please contact me over Discord before contributing, my username is `valky5`.
 
 ### Prerequisites
 - [Godot C#](https://godotengine.org/download)
@@ -8,11 +10,6 @@ Want to jump right into things? Have a look at the [issues](https://github.com/V
 - [[Visual Studio 2022|Setup-VS2022]]
 - [[Visual Studio Code|Configuring-VSCode]]
 - [[GitHub Desktop App|Working-with-GitHub-Desktop]]
-
-### Important Links
-
-- [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document)
-- [[Contributing Assets|Contributing-Assets]]
 
 ### Resources
 - [Godot C# Developers Discord](https://discord.gg/r7kGfdckPu)
