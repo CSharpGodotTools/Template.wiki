@@ -7,9 +7,10 @@ Want to jump right into things? Have a look at the [issues](https://github.com/V
 ### Setup Guides
 - [[Visual Studio 2022|Setup-VS2022]]
 - [[Visual Studio Code|Configuring-VSCode]]
+- [[GitHub Desktop App|Working-with-GitHub-Desktop]]
 
 ### Important Links
-- [[Working with GitHub Desktop|Working-with-GitHub-Desktop]]
+
 - [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document)
 - [[Contributing Assets|Contributing-Assets]]
 
