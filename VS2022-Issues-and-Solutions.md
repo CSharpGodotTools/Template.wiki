@@ -17,7 +17,8 @@
 4. Disable `Automatically adjust visual experience based on client performance`
 5. Disable `Enable rich client visual experience`
 6. Disable `Use hardware graphics acceleration if available`
-7. Restart VS2022
+7. Click `OK` to save the changes.
+8. Restart VS2022
 
 ## Issue 3: `Backspace` Key and Other Keys do not Work
 
