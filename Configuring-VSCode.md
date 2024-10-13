@@ -10,8 +10,23 @@ You can get your VSCode to look like this with the `Doki Theme` extension. There
 
 ![Untitled](https://github.com/user-attachments/assets/ec474ab1-77e1-4412-a912-d84517d38c6a)
 
-#### Remove Bold Text
-If you want to remove the bold text like I have then you will need to install the `Custom CSS and JS Loader` extension. Add `"vscode_custom_css.imports": [""]` to your `settings.json` and add the path to your `custom.css` file. For example `"file:///C:/Users/VALK-DESKTOP/Documents/custom.css"`.
+If you want to remove the bold text like I have done then you will need to install the `Custom CSS and JS Loader` extension. Add `"vscode_custom_css.imports": [""]` to your `settings.json` and add the path to your `custom.css` file. For example `"file:///C:/Users/VALK-DESKTOP/Documents/custom.css"`.
+
+Custom CSS file should look like this.
+
+```css
+* {
+    font-weight: normal !important;
+}
+```
+
+I personally like the following color themes.
+- Astolfo (Pink / Orange / Red)
+- Monika (Green)
+- Coconut (Light Blue)
+- Nino (Green / Blue / Pink)
+- Echidna (Dark Contrast)
+- Gray (Light Contrast)
 
 ### Optional Settings
 These are my user settings, use them if you want.
