@@ -24,7 +24,6 @@ These are my user settings, use them if you want.
     "editor.mouseWheelScrollSensitivity": 1.5,
     "editor.formatOnPaste": true,
     "editor.formatOnType": true,
-    "workbench.colorTheme": "Tokyo Night Storm",
     "explorer.confirmDelete": false,
     "explorer.confirmDragAndDrop": false,
     "breakpointHighlight.backgroundColor": "#742527"
