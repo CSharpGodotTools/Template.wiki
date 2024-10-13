@@ -11,6 +11,9 @@
 ## Issue 2: Code Style Colors Lose their Color Causing a Flash Effect While Scrolling
 
 **Solution:**
+1. Just wait 10 seconds before doing anything when VS2022 starts up. In other words wait for all the colors to settle. That's it. This solves the issue. This just sadly looks like a quirk of VS2022 and there's nothing we can do about it.
+
+**Alternative Solution:**
 1. Go to `Tools > Options`
 2. Navigate to `Environment > General`
 3. Disable `Optimize rendering for screens with different pixel densities`
