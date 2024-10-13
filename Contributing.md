@@ -7,7 +7,7 @@ In order to run the game you will need [Godot C#](https://godotengine.org/downlo
 
 ### Setting up an IDE
 
-Developers will need to setup an IDE, here are setup guides for [[Visual Studio 2022|Setup-VS2022]] and [[Visual Studio Code|Configuring-VSCode]]. I highly recommend using Visual Studio 2022 but the choice is ultimately yours. Please take the time to get familiar with [[GitHub Desktop App|Working-with-GitHub-Desktop]], it greatly simplifies interactions with git.
+Developers will need to setup an IDE, here are setup guides for [[Visual Studio 2022|Setup-VS2022]] and [[Visual Studio Code|Configuring-VSCode]]. Please take the time to get familiar with [[GitHub Desktop App|Working-with-GitHub-Desktop]], it greatly simplifies interactions with git.
 
 ### Contact
 
