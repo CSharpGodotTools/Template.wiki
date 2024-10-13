@@ -5,6 +5,14 @@
 4. Press `F1` and type `C# Godot: Select Project` and select the Godot project (a bit buggy but seems to resolve itself after some time)
 5. [[Setup VSCode Debugging|Setup-VSCode-Debugging]]
 
+### Optional Doki Theme Extension
+You can get your VSCode to look like this with the `Doki Theme` extension. There are many themes, wallpapers and stickers for you to choose from.
+
+![Untitled](https://github.com/user-attachments/assets/ec474ab1-77e1-4412-a912-d84517d38c6a)
+
+#### Remove Bold Text
+If you want to remove the bold text like I have then you will need to install the `Custom CSS and JS Loader` extension. Add `"vscode_custom_css.imports": [""]` to your `settings.json` and add the path to your `custom.css` file. For example `"file:///C:/Users/VALK-DESKTOP/Documents/custom.css"`.
+
 ### Optional Settings
 These are my user settings, use them if you want.
 
