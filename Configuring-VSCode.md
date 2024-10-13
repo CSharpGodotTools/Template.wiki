@@ -20,7 +20,7 @@ Custom CSS file should look like this.
 }
 ```
 
-I personally like the following color themes.
+I personally like the following Doki color themes.
 - Astolfo (Pink / Orange / Red)
 - Monika (Green)
 - Coconut (Light Blue)
