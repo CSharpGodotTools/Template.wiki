@@ -22,7 +22,9 @@
 6. Click `OK` to save the changes.
 7. Restart VS2022
 
-**Side Note:** Keep `Use hardware graphics acceleration if available` enabled, this will prevent screen tearing when scrolling. In some cases even with all the above options are disabled the problem will still occur but it will be much more rare. Restarting VS2022 will resolve the issue.
+**Side Note 1:** Keep `Use hardware graphics acceleration if available` enabled, this will prevent screen tearing when scrolling. In some cases even with all the above options are disabled the problem will still occur but it will be much more rare. Restarting VS2022 will resolve the issue.
+
+**Side Note 2:** Clearing the entire VS2022 cache, uninstalling all extensions and reverting back to the default theme will not solve the issue.
 
 ## Issue 3: `Backspace` Key and Other Keys do not Work
 
