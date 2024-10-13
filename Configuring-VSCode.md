@@ -44,3 +44,10 @@ These are my user settings, use them if you want.
     "breakpointHighlight.backgroundColor": "#742527"
 }
 ```
+
+### Useful Keybinds
+- `F1` (open the command palette)
+- `F2` (rename all instances of this member)
+- `Shift F12` (see where a member is being referenced)
+- `Ctrl + B` (toggle explorer view)
+- `Ctrl + /` (comment or uncomment code selection)
