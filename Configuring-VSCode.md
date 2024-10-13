@@ -52,3 +52,5 @@ These are my user settings, use them if you want.
 - `Shift + F12` (see where a member is being referenced)
 - `Ctrl + B` (toggle explorer view)
 - `Ctrl + /` (comment or uncomment code selection)
+- `Ctrl + Alt + Up / Down Arrow Keys` (create multiple cursors)
+- `Alt + Up / Down Arrow Keys` (move current code lines up or down)
