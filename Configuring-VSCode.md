@@ -51,6 +51,7 @@ These are my user settings, use them if you want.
 - `F5` (start game with debugging)
 - `Shift + F12` (see where a member is being referenced)
 - `Ctrl + B` (toggle explorer view)
+- `Ctrl + D` (duplicate current line) *(you will need to add this as a keybind under File > Preferences > Keyboard Shortcuts > Search for "duplicate")*
 - `Ctrl + /` (comment or uncomment code selection)
 - `Ctrl + Alt + Up / Down Arrow Keys` (create multiple cursors)
 - `Alt + Up / Down Arrow Keys` (move current code lines up or down)
