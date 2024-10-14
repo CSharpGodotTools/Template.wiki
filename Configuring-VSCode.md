@@ -46,12 +46,28 @@ These are my user settings, use them if you want.
 ```
 
 ### Useful Keybinds
+**FX Keys**
 - `F1` (open the command palette)
 - `F2` (rename all instances of this member)
 - `F5` (start game with debugging)
-- `Shift + F12` (see where a member is being referenced)
+
+**Visibility Keys**
+- `Ctrl + -` (zoom out)
+- `Ctrl + =` (zoom in)
 - `Ctrl + B` (toggle explorer view)
+
+**Search**
+- `Ctrl + F` (search open document)
+- `Ctrl + Shift + F` (search entire project)
+
+**Generic**
 - `Ctrl + D` (duplicate current line) *(you will need to add this as a keybind under File > Preferences > Keyboard Shortcuts > Search for "duplicate")*
 - `Ctrl + /` (comment or uncomment code selection)
-- `Ctrl + Alt + Up / Down Arrow Keys` (create multiple cursors)
 - `Alt + Up / Down Arrow Keys` (move current code lines up or down)
+
+**Cursor Keys**
+- `Ctrl + Alt + Up / Down Arrow Keys` (create multiple cursors)
+- `Shift + Alt + I` (add cursor to line ends)
+
+**FYI Keys**
+- `Shift + F12` (see where a member is being referenced)
