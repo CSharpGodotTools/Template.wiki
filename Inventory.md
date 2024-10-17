@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/86e1037a-4f45-45ae-9a14-e4dc73caaf97
 - [x] `Drag Right Click` to continuously place one item
 - [x] `Drag Shift Left Click` to continuously transfer to other inventory
 - [x] `Double Click` pickup all items of the same type
-- [ ] `1` `2` `3` `4` `5` `6` `7` `8` `9` `0` to move item stack to a player hotbar slot
+- [x] `1` `2` `3` `4` `5` `6` `7` `8` `9` `0` to move item stack to a player hotbar slot
 - [ ] `Shift + ?` to sort all items in all open inventories
 - [ ] `Shift + ?` to take all items from other inventory
 - [ ] `Shift + ?` to quick stack items from the player inventory to nearby chests
