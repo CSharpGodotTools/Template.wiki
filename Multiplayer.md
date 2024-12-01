@@ -13,7 +13,7 @@ Below is an example of a client packet. The client uses this packet to inform th
 ```cs
 public class CPacketPlayerInfo : ClientPacket
 {
-    // NetSend attribute param indicates the order of which this gets sent
+    // NetSend attribute param indicates the order of what gets sent first
     [NetSend(1)]
     public string Username { get; set; }
 
