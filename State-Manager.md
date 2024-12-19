@@ -22,11 +22,11 @@ public partial class Player : Entity // This script extends from Entity but it m
 
     public void SwitchState(State newState)
     {
-        GD.Print($"Switched to {newState}"); // Useful for debugging
-
         curState.Exit();
         newState.Enter();
         curState = newState;
+
+        GD.Print($"Switched to {newState}"); // Useful for debugging
     }
 }
 ```
