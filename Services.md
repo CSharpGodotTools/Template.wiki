@@ -2,7 +2,8 @@
 > The service attribute is only valid on scripts that extend from Node.
 
 ```cs
-// Services assume there will only ever be one instance of this script. All services get cleaned up on scene change. 
+// Services assume there will only ever be one instance of this script.
+// All services get cleaned up on scene change. 
 [Service] 
 public partial class Vignette : ColorRect
 {
