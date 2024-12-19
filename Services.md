@@ -1,9 +1,9 @@
 > [!IMPORTANT]
 > The service attribute is only valid on scripts that extend from Node.
 
-### Example 1
 ```cs
-[Service] // This service will get cleaned up on scene change
+// Services assume there will only ever be one instance of this script. All services get cleaned up on scene change. 
+[Service] 
 public partial class Vignette : ColorRect
 {
     public void LightPulse() { ... }
@@ -11,20 +11,7 @@ public partial class Vignette : ColorRect
 ```
 
 ```cs
+// Call service from anywhere in your code
 Vignette vignette = Services.Get<Vignette>();
 vignette.LightPulse();
-```
-
-### Example 2
-```cs
-[Service(ServiceLifeTime.Application)] // This service will stay alive forever
-public partial class AudioManager : Node
-{
-    public void PlayMusic(AudioStream song) {...}
-}
-```
-
-```cs
-AudioManager audioManager = Services.Get<AudioManager>();
-audioManager.PlayMusic(menuTheme);
 ```
