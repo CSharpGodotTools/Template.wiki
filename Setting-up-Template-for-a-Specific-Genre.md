@@ -4,6 +4,9 @@
 2. Select a genre
 3. Click `Apply Changes`. This will restart the editor.
 
+> [!NOTE]
+> The platformer genre currently has nothing in it.
+
 ![image](https://github.com/user-attachments/assets/8eac015e-be6f-4451-ba4a-1935769e5dfb)
 
 ### 🚀 And you're done!
