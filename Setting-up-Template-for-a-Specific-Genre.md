@@ -1,10 +1,10 @@
-### 🔧 Configuring your project
+### 🔧 Press `F5` to run the setup
 
-#### Press `F5` to run the setup
+1. Type in your games name
+2. Select a genre
+3. Click `Apply Changes`. This will restart the editor.
 
-Fill in the required fields and click `Apply`. This will close the game.
-
-![setup-scene](https://github.com/user-attachments/assets/ee2adf8a-56dc-4a6f-9db6-ddb7f74f1e56)
+![image](https://github.com/user-attachments/assets/8eac015e-be6f-4451-ba4a-1935769e5dfb)
 
 ### 🚀 And you're done!
 
