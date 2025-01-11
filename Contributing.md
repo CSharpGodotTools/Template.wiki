@@ -3,7 +3,7 @@ Have a look at [Template's Coding Standards](https://github.com/ValksGodotTools/
 
 ### Prerequisites
 
-In order to run the game you will need [Godot C#](https://godotengine.org/download) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
+In order to run the game you will need the latest [Redot C#](https://www.redotengine.org/) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ### Setting up an IDE
 
@@ -14,7 +14,7 @@ Developers will need to setup an IDE, here are setup guides for [[Visual Studio 
 Please contact me over Discord before contributing, my username is `valky5`. This way I can help you directly if you have any questions.
 
 ### Resource Links
-- [Godot C# Developers Discord](https://discord.gg/r7kGfdckPu)
+- [Redot C# Developers Discord](https://discord.gg/hH7mHFsC2C)
 - [[General C# Tips|C#-Tips]]
 - [[Pitfalls in C# Programming|Common-Pitfalls-in-C#-Programming]]
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
