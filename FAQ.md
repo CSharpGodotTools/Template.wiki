@@ -1,3 +1,6 @@
+### Q: Does this work with Godot?
+A: Yes.
+
 ### Q: I'm encountering errors when I first load the project. What should I do?
 A: If you're seeing errors on your first project load, it could be because you're offline or didn't clone the submodules. An internet connection is required when running the project for the first time, after that it's not required. To get submodules, use:
 
