@@ -3,7 +3,7 @@ Have a look at [Template's Coding Standards](https://github.com/ValksGodotTools/
 
 ### Prerequisites
 
-In order to run the game you will need the latest [Redot C#](https://www.redotengine.org/) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
+In order to run the game you will need the latest [Godot C#](https://godotengine.org/) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ### Setting up an IDE
 
