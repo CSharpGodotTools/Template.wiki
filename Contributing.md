@@ -14,7 +14,6 @@ Developers will need to setup an IDE, here are setup guides for [[Visual Studio 
 Please contact me over Discord before contributing, my username is `valky5`. This way I can help you directly if you have any questions.
 
 ### Resource Links
-- [Redot C# Developers Discord](https://discord.gg/hH7mHFsC2C)
 - [[General C# Tips|C#-Tips]]
 - [[Pitfalls in C# Programming|Common-Pitfalls-in-C#-Programming]]
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
