@@ -1,12 +1,12 @@
 Tweening has never been so easy!!! 🦄
 ```cs
-new RTween(colorRect)
+new GTween(colorRect)
     .SetParallel()
     .Animate("scale", Vector2.One * 2, 2).Elastic()
     .Animate("color", Colors.Green, 2).Sine().EaseIn()
     .Animate("rotation", Mathf.Pi, 2).Elastic().EaseOut();
 
-RTween tween = new RTween(colorRect)
+GTween tween = new GTween(colorRect)
     .SetAnimatingProp("color")
     .AnimateProp(Colors.Red, 0.5).Sine().EaseIn()
     .Parallel().AnimateProp(Colors.Green, 0.5).Sine().EaseOut()
