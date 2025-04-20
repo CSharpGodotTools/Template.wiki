@@ -13,10 +13,10 @@ Please familiarize yourself with these principles.
 - Hide what others should not see with [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 
 ### Formatting
-- **Indentation:** 4 spaces.
-- **Line Endings:** LF.
-- **Curly Braces:** Always expand.
-- **Using Directives:** Above namespace.
+- **Indentation:** 4 spaces.  
+- **Line Endings:** LF.  
+- **Curly Braces:** Always expand.  
+- **Using Directives:** Above namespace.  
 
 ### Naming
 - **PascalCase:** Types, methods, properties, constants, events.
