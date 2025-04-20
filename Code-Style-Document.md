@@ -14,6 +14,7 @@ Please familiarize yourself with these principles.
 
 ### Formatting
 - **Indentation:** 4 spaces.
+= **Line Endings:** LF.
 - **Curly Braces:** Always expand.
 - **Using Directives:** Above namespace.
 
