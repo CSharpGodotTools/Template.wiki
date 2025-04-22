@@ -1,3 +1,8 @@
+## Do not concern yourself with the object count
+![{9FEADB64-EA6E-410D-9963-8A24E456AC03}](https://github.com/user-attachments/assets/1c75a1ef-e468-41fe-bd09-e965bc3fad85)
+
+Objects are not cleaned up immediately after they are used and there is nothing you can do about this because this is just how C# garbage collector works. This is normal intended behavior. Just stop looking at the object counter in the Debugger > Monitors. Everything is fine here. Instead why don't you monitor the node count, yeah now that's something you should monitor!
+
 This page will not directly talk about SRP, SoC, YAGNI principles. Although I highly encourage you to look up what these are.
 
 ## You need to return more than one member, what do you do?
