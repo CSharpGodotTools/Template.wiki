@@ -4,5 +4,7 @@
 
 The majority of UI elements have localisation support for English, French and Japanese.
 
+All concept art has been removed since April 22 2025 in attempts to further reduce template starting size. Screenshots will be updated some point later.
+
 > [!IMPORTANT]
 > New user defined actions created in the keybindings (hotkeys) UI show up in all caps. The cause for this is unknown. This is not being tracked in any issue at the time of writing this.
