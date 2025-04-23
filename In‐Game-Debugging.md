@@ -47,8 +47,6 @@ public partial class Player : CharacterBody2D
     // Visualize will check every 1000ms if currentState gets defined
     State currentState;
 
-    VisualLogger _visualLogger = new();
-
     public override void _Ready()
     {
         currentState = new State("Idle");
@@ -58,7 +56,7 @@ public partial class Player : CharacterBody2D
     [Visualize]
     public void Attack(int damage)
     {
-        _visualLogger.Log(damage);
+        Visualize.Log(damage);
     }
 }
 ```
