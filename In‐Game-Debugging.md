@@ -56,7 +56,7 @@ public partial class Player : CharacterBody2D
     [Visualize]
     public void Attack(int damage)
     {
-        Visualize.Log(damage);
+        Visualize.Log(damage); // Floating text will appear near node then disappear
     }
 }
 ```
