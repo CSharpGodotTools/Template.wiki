@@ -6,6 +6,8 @@
 ![{722FDA11-76D7-4DED-B977-026CCC841BA5}](https://github.com/user-attachments/assets/b7922592-f883-4c68-9c04-052b50c65d52)
 ![{ED6613F1-CA2F-49E4-B63C-4B9B1966D47D}](https://github.com/user-attachments/assets/def42acb-ee51-4995-90f8-4190fa3cbdc1)
 ![{A662CE70-D437-4216-A356-55E887CA19CC}](https://github.com/user-attachments/assets/dc424b02-b8c3-48d9-a0bd-a49aa2e18618)
+![{1BFCEA1D-00DF-489F-86C4-85627438E23F}](https://github.com/user-attachments/assets/9e955cbc-ad08-4a30-9376-0f0cf3fa9452)
+![{BFBE7DBA-70DD-47D2-9222-A2C02DF19A5A}](https://github.com/user-attachments/assets/4fc5f4d7-4d62-482f-902c-f5942691b58f)
 ![{E6F2753A-3F0F-4F65-B5C1-CEA564E43596}](https://github.com/user-attachments/assets/a6b8d2e2-cb9b-486a-9deb-efb375e6e6d8)
 
 The majority of UI elements have localization support for English, French and Japanese.
