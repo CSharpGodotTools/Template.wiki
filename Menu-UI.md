@@ -11,6 +11,3 @@
 ![{E6F2753A-3F0F-4F65-B5C1-CEA564E43596}](https://github.com/user-attachments/assets/a6b8d2e2-cb9b-486a-9deb-efb375e6e6d8)
 
 The majority of UI elements have localization support for English, French and Japanese.
-
-> [!IMPORTANT]
-> New user defined actions created in the keybindings (hotkeys) UI show up in all caps. The cause for this is unknown. This is not being tracked in any issue at the time of writing this.
