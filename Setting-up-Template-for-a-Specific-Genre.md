@@ -2,7 +2,7 @@
 
 1. Type in your games name
 2. Select a genre _(90% of the time you will most likely want to select the "No Genre" genre)_
-3. Optional: Set the Redot Executable path and VSCode debug settings will get setup with this path
+3. Optional: Set the Godot Executable path and VSCode debug settings will get setup with this path
 4. Click `Apply Changes`. This will restart the editor and setup everything for you.
 
 > [!NOTE]
