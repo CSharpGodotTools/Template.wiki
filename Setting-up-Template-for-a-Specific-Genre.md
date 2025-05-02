@@ -4,9 +4,6 @@
 2. Select a genre _(90% of the time you will most likely want to select the "No Genre" genre)_
 3. Click `Apply Changes`. This will restart the editor and setup everything for you.
 
-> [!NOTE]
-> The platformer genre currently has nothing in it.
-
 ### 🚀 And you're done!
 
 If you encountered any issues during the setup, please refer to the [[FAQ|faq]] before creating a new issue.
