@@ -112,3 +112,6 @@ Window Position and Size Args
 - middle_bottom
 
 These args are great when running multiple client windows when debugging multiplayer. For example Client A window could be "middle_left" and Client B window could be "middle_right".
+
+## Exports
+If you forget to set an [Export], you will be reminded when you start the game. You can disable this if you do not like it by removing the `Exports.cs` autoload.
