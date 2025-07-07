@@ -11,7 +11,7 @@ If your .NET SDK version is lower than `8.0.400`, the source generator may not c
 A: If the errors do not go away when running the game, try restarting the editor.
 
 ### Q: The left hand in all the FPS animations is sticking to where the right hand is. How can I fix this?
-A: Simply closing and reopening the Redot editor should resolve the issue.
+A: Simply closing and reopening the editor should resolve the issue.
 
 ### Q: My issue isn't listed here. What should I do?
 A: Feel free to search for your issue in the repository's [issues section](https://github.com/CSharpRedotTools/Template/issues). If it hasn't been reported yet, please open a new issue, and I'll be happy to help you.
