@@ -14,11 +14,11 @@
 6. Set a breakpoint somewhere where you want the code to pause
 7. Click the green arrow "Profile 1" to launch the game with debugging enabled
 
+If you are having an issue, see if it is mentioned [[here|VS2022-Issues-and-Solutions]].
+
 ## Color Themes (Optional)
 Install [ClaudiaIDE](https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE) for custom background and I personally use [Tokyo Night Dark Enhanced](https://marketplace.visualstudio.com/items?itemName=Venage5603.Tokyo-Night-Dark-Enhanced-VS).
 
 You can get your IDE to look like this for example.
 
 ![image](https://github.com/user-attachments/assets/df26b543-4163-43d9-8932-f0b5f68763dc)
-
-If you are running into an annoying problem with VS2022, see if it is mentioned in [[this|VS2022-Issues-and-Solutions]].
