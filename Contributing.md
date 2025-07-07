@@ -11,7 +11,7 @@ Developers will need to setup an IDE, here are setup guides for [[Visual Studio 
 
 ### Contact
 
-Please contact me over Discord before contributing, my username is `valky5`. This way I can help you directly if you have any questions.
+If you have any questions you can contact me over Discord, my username is `valky5`. I 
 
 ### Resource Links
 - [[General C# Tips|C#-Tips]]
