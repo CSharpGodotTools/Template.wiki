@@ -17,7 +17,7 @@
 If you are having an issue, see if it is mentioned [[here|VS2022-Issues-and-Solutions]].
 
 ## Color Themes (Optional)
-Install [ClaudiaIDE](https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE) for custom background and I personally use [Tokyo Night Dark Enhanced](https://marketplace.visualstudio.com/items?itemName=Venage5603.Tokyo-Night-Dark-Enhanced-VS).
+Custom background can be achieved with [ClaudiaIDE](https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE) and I personally use [Tokyo Night Dark Enhanced](https://marketplace.visualstudio.com/items?itemName=Venage5603.Tokyo-Night-Dark-Enhanced-VS) for the color theme.
 
 You can get your IDE to look like this for example.
 
