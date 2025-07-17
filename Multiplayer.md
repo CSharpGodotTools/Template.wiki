@@ -1,7 +1,5 @@
 https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
 
-*(Note that all teleporting issues have been resolved, I'm just too lazy to make a new video)*
-
 The 2D Top Down genre includes a **client-authoritative** multiplayer setup, demonstrating how player positions update on each other's screens.
 
 > [!NOTE]
