@@ -1,3 +1,5 @@
+Not sure why this was needed in the first place.
+
 ```cs
 using Godot;
 using System.Collections.Generic;
