@@ -27,8 +27,8 @@
 1. Godot Exports
 2. Events
 3. Public Properties
-4. Private Properties
-5. Public Fields
+4. Public Fields
+5. Private Properties
 6. Private Fields
 7. Godot Overrides
 8. Public Functions
