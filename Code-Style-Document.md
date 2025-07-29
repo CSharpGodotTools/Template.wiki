@@ -26,8 +26,8 @@
 ### Order of Code
 1. Godot Exports
 2. Events
-3. Public Properties
-4. Private Fields
+3. Properties
+4. Fields
 5. Godot Overrides
 6. Public Functions
 7. Private Functions
