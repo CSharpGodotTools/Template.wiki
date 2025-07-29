@@ -25,6 +25,7 @@ Please familiarize yourself with these principles.
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
 
 ### Language Features
+- **Public Static Functions:** Avoid if possible.
 - **Private Static Functions:** Use when possible.
 - **var Keyword:** Never use unless the type is absurdly long.
 - **C# Events:** Always use over Godot signals.
@@ -33,12 +34,11 @@ Please familiarize yourself with these principles.
 - **File Scoped Namespaces:** Always use.
 
 ### Order of Code
-Variables or functions that are public should be above private ones.
-
-1. Variables with the [Export] attribute
+1. Godot Exports
 2. Events
 3. Properties
 4. Fields
-5. Godot Functions
-6. Functions
-7. Private Static Functions
+5. Godot Overrides
+6. Public Functions
+7. Private Functions
+8. Private Static Functions
