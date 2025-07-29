@@ -35,7 +35,7 @@
 
 ### Principles
 Please familiarize yourself with these principles.
-- Favor [Composition](https://en.wikipedia.org/wiki/Object_composition) over [Inheritance](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming))
+- Favor [Composition](https://www.youtube.com/watch?v=74y6zWZfQKk) over [Inheritance](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming))
 - [Don't Repeat Yourself (DRY)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
 - [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 - [Separation of Concerns (SoC)](https://en.wikipedia.org/wiki/Separation_of_concerns)
