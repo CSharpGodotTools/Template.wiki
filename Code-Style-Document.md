@@ -27,13 +27,11 @@
 1. Godot Exports
 2. Events
 3. Public Properties
-4. Public Fields
-5. Private Properties
-6. Private Fields
-7. Godot Overrides
-8. Public Functions
-9. Private Functions
-10. Private Static Functions
+4. Private Fields
+5. Godot Overrides
+6. Public Functions
+7. Private Functions
+8. Private Static Functions
 
 ### Principles
 Please familiarize yourself with these principles.
