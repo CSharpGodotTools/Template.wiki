@@ -36,11 +36,11 @@
 ### General Guidelines
 - Create Context classes for methods with more than 2 parameters
 - Favor [Composition](https://en.wikipedia.org/wiki/Object_composition) over [Inheritance](https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming))
-- Hide what others should not see with [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 
 ### Principles
 Please familiarize yourself with these principles.
-- [Single Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
 - [Don't Repeat Yourself (DRY)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
-- [You Aren't Gonna Need It (YAGNI)](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)
+- [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 - [Separation of Concerns (SoC)](https://en.wikipedia.org/wiki/Separation_of_concerns)
+- [Single Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
+- [You Aren't Gonna Need It (YAGNI)](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)
