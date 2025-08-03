@@ -13,8 +13,8 @@
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
 
 ```cs
-private const int FPSCounter; // bad
-private const int FpsCounter; // good
+private const int FPSMax; // bad
+private const int FpsMax; // good
 ```
 
 ### Language Features
