@@ -113,5 +113,15 @@ Window Position and Size Args
 
 These args are great when running multiple client windows when debugging multiplayer. For example Client A window could be "middle_left" and Client B window could be "middle_right".
 
-## Exports
-If you forget to set an [Export], you will be reminded when you start the game. You can disable this if you do not like it by deleting the `Exports.cs` autoload script.
+## Profiling
+```cs
+// _Ready
+Profiler.Start("Player Initialization");
+PlayerSetup();
+Profiler.Stop("Player Initialization");
+
+// _Process
+Profiler.StartFrame("Player Firing Logic");
+PlayerFire();
+Profiler.StopFrame("Player Firing Logic");
+```
