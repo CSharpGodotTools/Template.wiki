@@ -118,10 +118,10 @@ These args are great when running multiple client windows when debugging multipl
 // _Ready
 Profiler.Start("Player Initialization");
 PlayerSetup();
-Profiler.Stop("Player Initialization");
+Profiler.Stop("Player Initialization"); // This will be printed to the console
 
 // _Process
 Profiler.StartFrame("Player Firing Logic");
 PlayerFire();
-Profiler.StopFrame("Player Firing Logic");
+Profiler.StopFrame("Player Firing Logic"); // This will be displayed in the MetricsOverlay (F1)
 ```
