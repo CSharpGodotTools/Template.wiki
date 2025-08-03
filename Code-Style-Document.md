@@ -12,6 +12,11 @@
 - **Private fields:** Always prefix with an underscore.
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
 
+```cs
+private const int FPSCounter; // bad
+private const int FpsCounter; // good
+```
+
 ### Language Features
 - **var Keyword:** Never use unless the type is absurdly long.
 - **C# Events:** Always use over Godot signals.
