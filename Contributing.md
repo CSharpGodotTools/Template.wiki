@@ -1,6 +1,8 @@
 ### Guidelines
 Have a look at [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document) if you're a coder and [[Contributing Assets|Contributing-Assets]] if you're an artist.
 
+Things that should not be modified by game developers belong in GodotUtils, while anything meant to be customized belongs in Template. GodotUtils is a separate submodule because this allows developers to fetch the latest GodotUtils updates without having to recreate the entire template every time.
+
 ### Prerequisites
 
 In order to run the game you will need the latest [Godot C#](https://godotengine.org/) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0).
