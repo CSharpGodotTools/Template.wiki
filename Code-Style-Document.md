@@ -15,6 +15,7 @@ There's also a saying, "Rules were made to be broken". For example should it be 
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
 
 ```cs
+private const int FPS_MAX; // bad
 private const int FPSMax; // bad
 private const int FpsMax; // good
 ```
