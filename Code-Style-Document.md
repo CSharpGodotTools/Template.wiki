@@ -40,6 +40,17 @@ private int _health; // good
 int health;          // good
 ```
 
+```cs
+var health = 100; // bad
+int health = 100; // good
+
+// bad
+foreach (KeyValuePair<Dictionary<int, List<string>>, List<Dictionary<int, int>>> kvp in abomination)
+
+// good
+foreach (var kvp in abomination)
+```
+
 ### Static
 - **Public Functions:** Only use for singletons, otherwise avoid if possible.
 - **Private Functions:** Use when possible.
