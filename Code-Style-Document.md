@@ -1,4 +1,6 @@
-**If the following looks overwhelming to you, you can ignore it**, I will try my best to refactor your PRs to conform to these standards.
+**If the following looks overwhelming to you, you can ignore it**, I will refactor your pull request to align with this style.
+
+There's also a saying, "Rules were made to be broken". For example should it be called PlayerMovementComponent or PlayerComponentMovement? There is no wrong answer here.
 
 ### Formatting
 - **Indentation:** 4 spaces.  
@@ -24,9 +26,9 @@ private const int FpsMax; // good
 - **File Scoped Namespaces:** Always use.
 
 ### Static
-- **Public Functions:** Avoid if possible.
+- **Public Functions:** Only use for singletons, otherwise avoid if possible.
 - **Private Functions:** Use when possible.
-- **Events:** Never use unless you set them to `null` on tree exit.  
+- **Events:** Never use unless you set them to `null` in _TreeExit() or Dispose(). Improper use can lead to [random engine crashes](https://github.com/CSharpGodotTools/Template/issues/160).
 
 ### Order of Code
 1. Godot Exports
