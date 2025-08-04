@@ -4,10 +4,15 @@
 ```cs
 // Services assume there will only ever be one instance of this script.
 // All services get cleaned up on scene change. 
-[Service] 
 public partial class Vignette : ColorRect
 {
     public void LightPulse() { ... }
+    
+    // Use _EnterTree() if the service is not being registered soon enough
+    public override void _Ready()
+    {
+        Services.Register(this);
+    }
 }
 ```
 
