@@ -117,7 +117,7 @@ foreach (var kvp in abomination)
 - **Events:** Never use unless you set them to `null` in `_TreeExit()` or `Dispose()`. Improper use can lead to [random engine crashes](https://github.com/CSharpGodotTools/Template/issues/160).
 
 ### Order of Code Structure
-Godot exports being at the top of the script and private static functions near the bottom.
+Godot exports being at the top of the script and private static functions near the bottom. Do not worry too much about this.
 
 1. Godot Exports
 2. Events
