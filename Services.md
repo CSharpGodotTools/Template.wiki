@@ -4,10 +4,8 @@
 ```cs
 // Services assume there will only ever be one instance of this script.
 // All services get cleaned up on scene change. 
-public partial class Vignette : ColorRect
+public partial class Player : Node
 {
-    public void LightPulse() { ... }
-    
     // Use _EnterTree() if the service is not being registered soon enough
     public override void _Ready()
     {
@@ -18,6 +16,5 @@ public partial class Vignette : ColorRect
 
 ```cs
 // Get the service from anywhere in your code
-Vignette vignette = Services.Get<Vignette>();
-vignette.LightPulse();
+Player player = Services.Get<Player>();
 ```
