@@ -16,8 +16,8 @@ There's also a saying, "Rules were made to be broken". For example should it be 
 
 ```cs
 private const int FPS_MAX; // bad
-private const int FPSMax; // bad
-private const int FpsMax; // good
+private const int FPSMax;  // bad
+private const int FpsMax;  // good
 ```
 
 ### Language Features
