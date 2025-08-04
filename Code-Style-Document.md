@@ -137,46 +137,56 @@ namespace Template;
 
 public partial class EntityHealthComponent : Node
 {
+    // Exports
     [Export] private int _health;
 
+    // Events
     public event Action<int> HealthChanged;
 
+    // Properties
     public int Health { get; private set; }
 
+    // Fields
     private int _shield;
 
+    // Godot Overrides
     public override void _Ready()
     {
         Setup();
     }
 
+    // Public Functions
     public void SetHealth(int health)
     {
         _health = health;
     }
 
+    // Private Functions
     private void Setup()
     {
         // ...
     }
 
+    // Private Static Functions
     private static void CalculateDamage(int damage, int health)
     {
         // ...
     }
 
+    // Private Classes and Enums
     private class HealthManager
     {
         // ...
     }
 }
 
-// Can live here if its small
+// Small Public Classes
 public class DamageModifier 
 {
     // ...
 }
 
+// Public Enums
 public enum HealthType 
 {
     // ...
