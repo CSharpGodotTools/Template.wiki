@@ -14,6 +14,9 @@ There's also a saying, "Rules were made to be broken". For example should it be 
 - **Private fields:** Always prefix with an underscore.
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
 
+<details>
+<summary>Code Examples</summary>
+
 ```cs
 private const int FPS_MAX; // hard to read
 private const int FPSMax;  // hard to read
@@ -25,31 +28,38 @@ public event Action OnDeactivated; // can no longer use On prefix in subscribers
 public event Action Deactivated;   // good
 ```
 
+</details>
+
 ### Language Features
 - **var Keyword:** Never use unless the type is absurdly long.
 - **C# Events:** Always use over Godot signals.
 - **Explicit Private Modifiers:** Always specify `private`.  
 - **File Scoped Namespaces:** Always use.
 
+<details>
+<summary>Code Examples</summary>
+
 ```cs
 // Outside functions
-int health;          // missing explicit modifier and _ prefix
+int health; // easy to mistake this for a local member
 private int _health; // good
 
 // Inside functions
-int health;          // good
+int health; // good
 ```
 
 ```cs
 var health = 100; // bad
 int health = 100; // good
 
-// bad
+// Absurdly long type, this looks awful
 foreach (KeyValuePair<Dictionary<int, List<string>>, List<Dictionary<int, int>>> kvp in abomination)
 
-// good
+// Clean
 foreach (var kvp in abomination)
 ```
+
+</details>
 
 ### Static
 - **Public Functions:** Only use for singletons, otherwise avoid if possible.
