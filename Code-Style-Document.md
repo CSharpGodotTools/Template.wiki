@@ -127,7 +127,63 @@ Godot exports being at the top of the script and private static functions near t
 6. Public Functions
 7. Private Functions
 8. Private Static Functions
-9. Private Classes and Enums
+9. Classes and Enums
+
+<details>
+<summary>Code Examples</summary>
+
+```cs
+namespace Template;
+
+public partial class EntityHealthComponent : Node
+{
+    [Export] private int _health;
+
+    public event Action<int> HealthChanged;
+
+    public int Health { get; private set; }
+
+    private int _shield;
+
+    public override void _Ready()
+    {
+        Setup();
+    }
+
+    public void SetHealth(int health)
+    {
+        _health = health;
+    }
+
+    private void Setup()
+    {
+        // ...
+    }
+
+    private static void CalculateDamage(int damage, int health)
+    {
+        // ...
+    }
+
+    private class HealthManager
+    {
+        // ...
+    }
+}
+
+// Can live here if its small
+public class DamageModifier 
+{
+    // ...
+}
+
+public enum HealthType 
+{
+    // ...
+}
+```
+
+</details>
 
 ### Principles
 Some coding principles you can look at if you want. Following them helped me become a better programmer.
