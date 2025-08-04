@@ -17,7 +17,7 @@ public partial class Vignette : ColorRect
 ```
 
 ```cs
-// Call service from anywhere in your code
+// Get the service from anywhere in your code
 Vignette vignette = Services.Get<Vignette>();
 vignette.LightPulse();
 ```
