@@ -40,6 +40,27 @@ public event Action Deactivated;   // good
 <summary>Code Examples</summary>
 
 ```cs
+// bad
+namespace Template 
+{
+    // Code
+}
+
+// good
+namespace Template;
+
+// Code
+```
+
+```cs
+// Avoid completely
+[Signal] public delegate void Deactivated();
+
+// Good
+public event Action Deactivated;
+```
+
+```cs
 // Outside functions
 int health; // easy to mistake this for a local member
 private int _health; // good
@@ -64,10 +85,10 @@ foreach (var kvp in abomination)
 ### Static
 - **Public Functions:** Only use for singletons, otherwise avoid if possible.
 - **Private Functions:** Use when possible.
-- **Events:** Never use unless you set them to `null` in _TreeExit() or Dispose(). Improper use can lead to [random engine crashes](https://github.com/CSharpGodotTools/Template/issues/160).
+- **Events:** Never use unless you set them to `null` in `_TreeExit()` or `Dispose()`. Improper use can lead to [random engine crashes](https://github.com/CSharpGodotTools/Template/issues/160).
 
 ### Order of Code Structure
-Godot exports being at the top of the script and private static functions at the bottom.
+Godot exports being at the top of the script and private static functions near the bottom.
 
 1. Godot Exports
 2. Events
@@ -77,6 +98,7 @@ Godot exports being at the top of the script and private static functions at the
 6. Public Functions
 7. Private Functions
 8. Private Static Functions
+9. Private Classes and Enums
 
 ### Principles
 Please familiarize yourself with these principles.
