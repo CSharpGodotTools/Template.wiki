@@ -15,9 +15,14 @@ There's also a saying, "Rules were made to be broken". For example should it be 
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
 
 ```cs
-private const int FPS_MAX; // bad
-private const int FPSMax;  // bad
+private const int FPS_MAX; // hard to read
+private const int FPSMax;  // hard to read
 private const int FpsMax;  // good
+```
+
+```cs
+public event Action OnDeactivated; // can no longer use On prefix in subscribers, avoid
+public event Action Deactivated;   // good
 ```
 
 ### Language Features
@@ -25,6 +30,15 @@ private const int FpsMax;  // good
 - **C# Events:** Always use over Godot signals.
 - **Explicit Private Modifiers:** Always specify `private`.  
 - **File Scoped Namespaces:** Always use.
+
+```cs
+// Outside functions
+int health;          // missing explicit modifier and _ prefix
+private int _health; // good
+
+// Inside functions
+int health;          // good
+```
 
 ### Static
 - **Public Functions:** Only use for singletons, otherwise avoid if possible.
