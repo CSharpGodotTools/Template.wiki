@@ -1,7 +1,7 @@
 ### Guidelines
 Please have a look at the [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document).
 
-Normally, when setting up a new project using Template, you would run the setup scene, which replaces the root namespace \_\_TEMPLATE\_\_ in various scripts with the game name you specify. However, since we are contributing directly to Template, we should avoid running this setup.
+Normally, when setting up a new project using Template, you would run the setup scene, which replaces the root namespace `__TEMPLATE__` in various scripts with the game name you specify. However, since we are contributing directly to Template, we should avoid running this setup.
 
 That said, if creating a separate project helps you develop features or contributions more effectively, you are welcome to use the setup process to generate a separate project for that purpose.
 
