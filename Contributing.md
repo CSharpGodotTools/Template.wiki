@@ -9,7 +9,7 @@ Keep in mind that GodotUtils is a separate submodule. This means you can work on
 
 ### Prerequisites
 
-In order to run the game you will need the latest [Godot C#](https://godotengine.org/) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and maybe a [Custom Build of ENet](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) if you're a Linux or Mac user.
+In order to run the game you will need the latest [Godot C#](https://godotengine.org/) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and maybe a [Custom Build of ENet](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) if you are a Linux or Mac user.
 
 ### Setting up an IDE
 
