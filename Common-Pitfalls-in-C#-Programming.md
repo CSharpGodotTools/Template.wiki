@@ -91,11 +91,11 @@ foreach (var action in actions)
 
 #### Actual Output:
 ```
-5
-5
-5
-5
-5
+4
+4
+4
+4
+4
 ```
 
 ### Explanation
