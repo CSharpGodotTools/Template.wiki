@@ -7,8 +7,6 @@ That said, if creating a separate project helps you develop features or contribu
 
 Keep in mind that GodotUtils is a separate submodule. This means you can work on GodotUtils from any project without needing to recreate or reconfigure the Template project. However, if you are making contributions to Template itself, you will need to manually copy your changes across both the Template repository and any separate project repository you are using.
 
-Things that should not be modified by game developers belong in GodotUtils, while anything meant to be customized belongs in Template. GodotUtils is a separate submodule because this allows developers to fetch the latest GodotUtils updates without having to recreate the entire template every time.
-
 ### Prerequisites
 
 In order to run the game you will need the latest [Godot C#](https://godotengine.org/) and [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and maybe a [Custom Build of ENet](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) if you're a Linux or Mac user.
