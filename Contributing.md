@@ -13,7 +13,7 @@ In order to run the game you will need the latest [Godot C#](https://godotengine
 
 ### Setting up an IDE
 
-Developers will need to setup an IDE, here are setup guides for [[Visual Studio 2022|Setup-VS2022]] (highly recommended) and [[Visual Studio Code|Configuring-VSCode]]. Please take the time to get familiar with [[GitHub Desktop App|Working-with-GitHub-Desktop]], it greatly simplifies interactions with git.
+Developers will need to setup an IDE, here are setup guides for [[Visual Studio 2022|Setup-VS2022]] (highly recommended) and [[Visual Studio Code|Configuring-VSCode]]. While not required, I highly recommend installing [[GitHub Desktop App|Working-with-GitHub-Desktop]], it greatly simplifies interactions with git.
 
 In Godot > Editor > Editor Settings, search for "external" and make sure `Use External Editor` is enabled and `External Editor` is set to your IDE.
 
