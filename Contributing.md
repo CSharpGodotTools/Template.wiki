@@ -11,6 +11,8 @@ In Godot > Editor > Editor Settings, search for "external" and make sure `Use Ex
 <img width="896" height="317" alt="image" src="https://github.com/user-attachments/assets/4cebcad1-848e-4a70-815b-5769350d5c0d" />
 <img width="896" height="316" alt="image" src="https://github.com/user-attachments/assets/d84a5912-4ec5-4f35-999a-5994b96c19f4" />
 
+Open up a script from Godot at least once so Godot has a chance to generate the proper assemblies otherwise you may see some missing types.
+
 ### Guidelines
 Normally, when setting up a new project using Template, you would run the setup scene, which replaces the root namespace `__TEMPLATE__` in various scripts with the game name you specify. However, since we are contributing directly to Template, we should avoid running this setup.
 
