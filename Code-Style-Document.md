@@ -1,6 +1,6 @@
 **If the following looks overwhelming to you, you can ignore it**, I will refactor your pull request to align with this style.
 
-There's also a saying, "Rules were made to be broken". For example should it be called PlayerMovementComponent or PlayerComponentMovement? There is no wrong answer here.
+There is also a saying, "Rules were made to be broken". For example should it be called PlayerMovementComponent or PlayerComponentMovement? There is no wrong answer here.
 
 ### Formatting
 - **Indentation:** 4 spaces.  
