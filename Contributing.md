@@ -22,6 +22,10 @@ Keep in mind that GodotUtils is a separate submodule. This means you can work on
 
 Please have a brief look at the [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document).
 
+### Tips
+
+Press `F5` to run the main scene and press `F6` to run the currently open scene.
+
 ### Contact
 
 If you have any questions you can send me a message over Discord, my username is `valky5`
