@@ -62,39 +62,38 @@ public partial class Player : CharacterBody2D
 ```
 
 ## Console Commands
-> [!IMPORTANT]
-> Static functions are not yet supported. Should be easy to implement, I have not got around to doing it yet.
-
-Adding the `ConsoleCommand` attribute to any function will register it as a new console command.
-
 > [!NOTE]
 > The in-game console can be brought up with `F12`
 
+Registering new commands is easy.
 ```cs
-[ConsoleCommand("help")]
-void Help()
+public override void _Ready()
 {
-    IEnumerable<string> cmds = Game.Console.Commands.Select(x => x.Name);
-
-    Game.Log(cmds.Print());
+    GameConsole.RegisterCommand("help",  CommandHelp);
+    GameConsole.RegisterCommand("quit",  CommandQuit).WithAliases("exit");
+    GameConsole.RegisterCommand("debug", CommandDebug);
 }
-```
 
-Console commands can have aliases, this command has an alias named "exit"
-```cs
-[ConsoleCommand("quit", "exit")]
-void Quit()
+private void CommandHelp(string[] args)
 {
-    GetTree().Root.GetNode<Global>("/root/Global").Quit();
+    IEnumerable<string> cmds = GameConsole.Instance.GetCommands().Select(x => x.Name);
+    Logger.Log(cmds.ToFormattedString());
 }
-```
 
-Most method parameters are supported, allowing for more dynamic interactions
-```cs
-[ConsoleCommand("debug")]
-void Debug(int x, string y)
+private async void CommandQuit(string[] args)
 {
-    Game.Log($"Debug {x}, {y}");
+    await Global.Instance.QuitAndCleanup();
+}
+
+private void CommandDebug(string[] args)
+{
+    if (args.Length <= 0)
+    {
+        Logger.Log("Specify at least one argument");
+        return;
+    }
+
+    Logger.Log(args[0]);
 }
 ```
 
