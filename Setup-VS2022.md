@@ -14,7 +14,7 @@
 6. Set a breakpoint somewhere where you want the code to pause
 7. Click the green arrow "Profile 1" to launch the game with debugging enabled
 
-<img width="737" height="402" alt="image" src="https://github.com/user-attachments/assets/a664fc5a-764b-429e-b861-04b8bcb50a05" />
+<img width="735" height="369" alt="image" src="https://github.com/user-attachments/assets/5e6f7af5-56f2-40d8-b5b6-c436b7bcc2eb" />
 
 If you are having an issue, see if it is mentioned [[here|VS2022-Issues-and-Solutions]].
 
