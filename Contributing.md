@@ -24,7 +24,7 @@ Please have a brief look at the [Template's Coding Standards](https://github.com
 
 ### Tips
 
-Press `F5` to run the main scene and press `F6` to run the currently open scene.
+Press `F5` to run the main scene and press `F6` to run the currently open scene. The level scene is located in `res://Level.tscn`.
 
 ### Contact
 
