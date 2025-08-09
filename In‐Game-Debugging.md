@@ -42,14 +42,14 @@ public partial class Player : CharacterBody2D
     // You will be able to edit this in-game
     [Visualize] private static int _totalPlayers;
 
-    State currentState;
+    private State _currentState;
 
     public override void _Ready()
     {
         // Visualize.Register(this) is required for the tool to even see this script, every other parameter is optional
         // currentState and Rotation will be observed as readonly members.
-        Visualize.Register(this, nameof(currentState), nameof(Rotation));
-        currentState = new State("Idle");
+        Visualize.Register(this, nameof(_currentState), nameof(Rotation));
+        _currentState = new State("Idle");
     }
 
     // You will be able to execute this method in-game
