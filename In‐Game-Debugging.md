@@ -37,7 +37,6 @@ Easily debug in-game by adding the `[Visualize]` attribute to any of the support
 
 #### Example Usage
 ```cs
-// You will be able to view realtime changes to curState, Position and Rotation
 public partial class Player : CharacterBody2D
 {
     // You will be able to edit this in-game
