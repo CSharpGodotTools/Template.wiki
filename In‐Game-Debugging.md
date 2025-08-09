@@ -38,17 +38,18 @@ Easily debug in-game by adding the `[Visualize]` attribute to any of the support
 #### Example Usage
 ```cs
 // You will be able to view realtime changes to curState, Position and Rotation
-[Visualize(nameof(currentState), nameof(Position), nameof(Rotation))]
 public partial class Player : CharacterBody2D
 {
     // You will be able to edit this in-game
     [Visualize] private static int _totalPlayers;
 
-    // Visualize will check every 1000ms if currentState gets defined
     State currentState;
 
     public override void _Ready()
     {
+        // Visualize.Register(this) is required for the tool to even see this script, every other parameter is optional
+        // currentState and Rotation will be observed as readonly members.
+        Visualize.Register(this, nameof(currentState), nameof(Rotation));
         currentState = new State("Idle");
     }
 
