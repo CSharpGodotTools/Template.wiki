@@ -38,7 +38,8 @@ public void Init()
 </details>
 
 ### Naming
-- **PascalCase:** Types, methods, properties, constants, events.
+- **Naming:** Prefer `PlayerHealthComponent` over `ComponentPlayerHealth`.
+- **PascalCase:** Types, methods, properties, constants, events, protected fields.
 - **camelCase:** Private fields, local variables, method args.
 - **Private fields:** Always prefix with an underscore.
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
