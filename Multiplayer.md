@@ -67,3 +67,20 @@ public class PlayerData
 - A common oversight is using one data type for writing and another for reading. For example, if you have an **integer** `playerCount` and you write it with `writer.Write(playerCount)`, but then read it as a **byte** with `playerCount = reader.ReadByte()`, the data will be malformed because `playerCount` wasn't converted to a byte prior to writing. To avoid this, ensure you cast your data to the correct type before writing, even if it feels redundant.
 
 A minimal example has been provided in `res://Framework/GodotUtils/Netcode/Sandbox/TopDown/World.tscn`
+
+Running the example should produce something similar to the following.
+```
+[Server] Server is running
+[Client] Client is starting
+[Client] Client connected to server
+[Server] Client connected - ID: 0
+[Server] Received packet: CPacketPlayerInfo from client 0
+{
+  "Username": "Valky",
+  "Position": {
+    "X": 100.0,
+    "Y": 100.0
+  }
+}
+```
+The example will be expanded later on.
