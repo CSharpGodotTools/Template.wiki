@@ -18,6 +18,17 @@
 
 If you are having an issue, see if it is mentioned [[here|VS2022-Issues-and-Solutions]].
 
+## Tips
+Prevent VS from Adding `throw new NotImplementedException()` on Auto Properties
+
+To make Visual Studio generate auto-properties (e.g., `public string Prop { get; set; }`) instead of throwing exceptions when implementing abstract members:
+
+1. Go to **Tools > Options > Text Editor > C# > Advanced**.
+2. Under **Implement Interface or Abstract Class**, check **Prefer auto properties**.
+3. Click **OK**.
+
+This only affects code generated via **Quick Actions** or **Implement Interface/Abstract Class** commands.
+
 ## Color Themes (Optional)
 Custom background can be achieved with [ClaudiaIDE](https://marketplace.visualstudio.com/items?itemName=kbuchi.ClaudiaIDE) and then install a [color theme](https://marketplace.visualstudio.com/search?target=VS&category=Tools&cost=free&vsVersion=vs2022&subCategory=Themes&sortBy=PublishedDate).
 
