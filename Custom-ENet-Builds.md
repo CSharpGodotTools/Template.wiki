@@ -3,4 +3,4 @@ may need to provide your own build of `ENet-CSharp`. To do so, follow the build 
 [here](https://github.com/nxrighthere/ENet-CSharp), and place the resulting `ENet-CSharp.dll`
 and `.so` or `.dylib` in the games root directory.
 
-If you do not care about multiplayer and enet is causing nothing but trouble for you, you can manually remove enet from the csproj file and delete the entire netcode folder in GodotUtils. Just keep removing files until the project no longer compiles with errors. I may create a guide for uninstalling enet if it gets requested.
+If you do not care about multiplayer and want it completely disabled so you do not have to worry about any ENet dependencies then simply remove the `NETCODE_ENABLED` constant from the `.csproj`.
