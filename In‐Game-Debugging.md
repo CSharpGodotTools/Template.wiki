@@ -112,6 +112,13 @@ Window Position and Size Args
 
 These args are great when running multiple client windows when debugging multiplayer. For example Client A window could be "middle_left" and Client B window could be "middle_right".
 
+## Watching Variables
+```cs
+// Metrics Overlay can be toggled in-game with F1
+MetricsOverlay.StartTracking(name, func);
+//MetricsOverlay.StopTracking(name);
+```
+
 ## Profiling
 ```cs
 // _Ready
