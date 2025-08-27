@@ -3,7 +3,7 @@ The `.PrintFormatted()` extension method outputs all public properties and field
 
 ```cs
 // Prints results with GD.Print()
-node.PrintFormatted();
+node.PrintFormatted(); // Prints node without crashing the editor!!! Amazing!
 array.PrintFormatted();
 
 // .ToFormattedString() may be desired if you don't want to use GD.Print()
