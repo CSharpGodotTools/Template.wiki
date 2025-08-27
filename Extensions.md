@@ -72,5 +72,7 @@ Task WaitOneFrame(this Node parent)
 Vector2 size = sprite.GetPixelSize();
 ```
 
+---
+
 > [!NOTE]
 > Not all extensions on this page may be up to date. Only a **select few highlighted extensions** are shown here. For the full list click [here](https://github.com/ValksGodotTools/GodotUtils/tree/main/Extensions).
