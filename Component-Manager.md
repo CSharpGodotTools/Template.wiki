@@ -63,3 +63,5 @@ public partial class Player : Node
     }
 }
 ```
+
+Now our `ComponentManager` which you never need to look at is centralizing all the `_Process`, `_PhysicsProcess`, `_UnhandledInput`, `_Input` methods increasing the performance of your game!
