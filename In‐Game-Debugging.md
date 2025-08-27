@@ -115,8 +115,9 @@ These args are great when running multiple client windows when debugging multipl
 ## Watching Variables
 ```cs
 // Metrics Overlay can be toggled in-game with F1
-MetricsOverlay.StartTracking(name, func);
-//MetricsOverlay.StopTracking(name);
+// You can also do MetricsOverlay.StartMonitoringPhysicsProcess and MetricsOverlay.StopMonitoringPhysicsProcess
+MetricsOverlay.StartMonitoringProcess(name, () => _variable);
+//MetricsOverlay.StopMonitoringProcess(name);
 ```
 
 ## Profiling
@@ -127,7 +128,8 @@ PlayerSetup();
 Profiler.Stop("Player Initialization"); // This will be printed to the console
 
 // _Process
-Profiler.StartFrame("Player Firing Logic");
+// You can also do Profiler.StartPhysicsProcess and Profiler.StopPhysicsProcess
+Profiler.StartProcess("Player Firing Logic");
 PlayerFire();
-Profiler.StopFrame("Player Firing Logic"); // This will be displayed in the MetricsOverlay (F1)
+Profiler.StopProcess("Player Firing Logic"); // This will be displayed in the MetricsOverlay (F1)
 ```
