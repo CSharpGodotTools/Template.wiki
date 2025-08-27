@@ -31,6 +31,7 @@ This is where components come in. Instead lets make `EntityMovementComponent` ex
 ```cs
 public class EntityMovementComponent(Player player) : Component(player)
 {
+    // Notice these methods do not start with an underscore
     public override void Ready()
     {
         SetProcess(true);
