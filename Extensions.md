@@ -1,8 +1,5 @@
-> [!IMPORTANT]
-> Not all extensions are documented here. For the full list click [here](https://github.com/ValksGodotTools/GodotUtils/tree/main/Extensions).
-
 #### Comprehensive Printing
-The `.PrintFormatted()` extension method outputs all public properties and fields of any object, including nodes, providing a detailed snapshot of the object's state.
+The `.PrintFormatted()` extension method outputs all public properties and fields of any object, **including nodes**.
 
 ```cs
 // Prints results with GD.Print()
@@ -28,9 +25,73 @@ Recursively gathers all nodes of a specified type from a given node.
 List<Control> nothingButUINodes = mostlyUINodes.GetChildren<Control>();
 ```
 
-#### QueueFree Children
-Frees all child nodes of a given parent node.
+#### Obtaining the Pixel Size of a Sprite
+This gives you the dimensions of non-transparent pixels.
 
 ```cs
-node.QueueFreeChildren();
+Vector2 size = sprite.GetPixelSize();
 ```
+
+#### Node Extensions
+```cs
+T GetAutoload<T>(this Node node, string autoload) where T : Node
+T GetSceneNode<T>(this Node node, string path) where T : Node
+T GetNode<T>(this Node node, bool recursive = true) where T : Node
+
+void AddToCurrentSceneDeferred(this Node node, Node child)
+void AddToCurrentScene(this Node node, Node child)
+void AddChildDeferred(this Node node, Node child)
+void QueueFreeChildren(this Node parentNode)
+void TraverseNodes(this Node node, Action<Node> code)
+
+Node GetNodeInCurrentScene(this Node node, string path)
+Node GetCurrentScene(this Node node)
+
+List<Node> GetNodes(this Node node, Type type)
+List<T> GetChildren<T>(this Node node, bool recursive = true) where T : Node
+
+bool TryGetNode<T>(this Node node, out T foundNode, bool recursive = true) where T : Node
+bool HasNode<T>(this Node node, bool recursive = true) where T : Node
+
+Task WaitOneFrame(this Node parent)
+```
+
+#### Math Extensions
+```cs
+float Remap(this float value, float from1, float to1, float from2, float to2)
+```
+
+#### InputEventMouseButton Extensions
+```cs
+bool IsWheelUp(this InputEventMouseButton @event)
+bool IsZoomIn(this InputEventMouseButton @event)
+bool IsLeftClickPressed(this InputEventMouseButton @event)
+bool IsRightClickJustReleased(this InputEventMouseButton @event)
+// and so on...
+```
+
+#### Control Extensions
+```cs
+Control SetFontSize(this Control control, int fontSize)
+Control SetMarginLeft(this Control control, int padding)
+// and so on...
+```
+
+#### Camera2D Extensions
+```cs
+void SetPositionIgnoreSmoothing(this Camera2D camera, Vector2 position)
+```
+
+#### AnimationTree Extensions
+```cs
+void SetCondition(this AnimationTree tree, StringName path, bool value)
+void SetBlendSpace1DPosition(this AnimationTree tree, StringName name, float value)
+void SetParam(this AnimationTree tree, StringName path, Variant value)
+
+Variant GetParam(this AnimationTree tree, StringName path)
+bool GetCondition(this AnimationTree tree, StringName path)
+AnimationNodeStateMachinePlayback GetStateMachine(this AnimationTree tree)
+```
+
+> [!NOTE]
+> Not all extensions on this page may be up to date. Only a **select few highlighted extensions** are shown here. For the full list click [here](https://github.com/ValksGodotTools/GodotUtils/tree/main/Extensions).
