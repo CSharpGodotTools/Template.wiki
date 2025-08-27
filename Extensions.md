@@ -1,6 +1,41 @@
-#### Comprehensive Printing
-The `.PrintFormatted()` extension method outputs all public properties and fields of any object, **including nodes**.
+## AnimationTree Extensions
+```cs
+void SetCondition(this AnimationTree tree, StringName path, bool value)
+void SetBlendSpace1DPosition(this AnimationTree tree, StringName name, float value)
+void SetParam(this AnimationTree tree, StringName path, Variant value)
 
+Variant GetParam(this AnimationTree tree, StringName path)
+bool GetCondition(this AnimationTree tree, StringName path)
+AnimationNodeStateMachinePlayback GetStateMachine(this AnimationTree tree)
+```
+
+## Camera2D Extensions
+```cs
+void SetPositionIgnoreSmoothing(this Camera2D camera, Vector2 position)
+```
+
+## Control Extensions
+```cs
+Control SetFontSize(this Control control, int fontSize)
+Control SetMarginLeft(this Control control, int padding)
+// and so on...
+```
+
+## InputEventMouseButton Extensions
+```cs
+bool IsWheelUp(this InputEventMouseButton @event)
+bool IsZoomIn(this InputEventMouseButton @event)
+bool IsLeftClickPressed(this InputEventMouseButton @event)
+bool IsRightClickJustReleased(this InputEventMouseButton @event)
+// and so on...
+```
+
+## Math Extensions
+```cs
+float Remap(this float value, float from1, float to1, float from2, float to2)
+```
+
+## Node Extensions
 ```cs
 // Prints results with GD.Print()
 node.PrintFormatted(); // Prints node without crashing the editor!!! Amazing!
@@ -9,10 +44,7 @@ array.PrintFormatted();
 // .ToFormattedString() may be desired if you don't want to use GD.Print()
 Game.Log(node.ToFormattedString());
 Game.Log(array.ToFormattedString());
-```
 
-#### Node Extensions
-```cs
 T GetAutoload<T>(this Node node, string autoload) where T : Node
 T GetSceneNode<T>(this Node node, string path) where T : Node
 T GetNode<T>(this Node node, bool recursive = true) where T : Node
@@ -35,46 +67,9 @@ bool HasNode<T>(this Node node, bool recursive = true) where T : Node
 Task WaitOneFrame(this Node parent)
 ```
 
-#### Sprite2D Extensions
+## Sprite2D Extensions
 ```cs
 Vector2 size = sprite.GetPixelSize();
-```
-
-#### Math Extensions
-```cs
-float Remap(this float value, float from1, float to1, float from2, float to2)
-```
-
-#### InputEventMouseButton Extensions
-```cs
-bool IsWheelUp(this InputEventMouseButton @event)
-bool IsZoomIn(this InputEventMouseButton @event)
-bool IsLeftClickPressed(this InputEventMouseButton @event)
-bool IsRightClickJustReleased(this InputEventMouseButton @event)
-// and so on...
-```
-
-#### Control Extensions
-```cs
-Control SetFontSize(this Control control, int fontSize)
-Control SetMarginLeft(this Control control, int padding)
-// and so on...
-```
-
-#### Camera2D Extensions
-```cs
-void SetPositionIgnoreSmoothing(this Camera2D camera, Vector2 position)
-```
-
-#### AnimationTree Extensions
-```cs
-void SetCondition(this AnimationTree tree, StringName path, bool value)
-void SetBlendSpace1DPosition(this AnimationTree tree, StringName name, float value)
-void SetParam(this AnimationTree tree, StringName path, Variant value)
-
-Variant GetParam(this AnimationTree tree, StringName path)
-bool GetCondition(this AnimationTree tree, StringName path)
-AnimationNodeStateMachinePlayback GetStateMachine(this AnimationTree tree)
 ```
 
 > [!NOTE]
