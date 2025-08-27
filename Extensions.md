@@ -11,27 +11,6 @@ Game.Log(node.ToFormattedString());
 Game.Log(array.ToFormattedString());
 ```
 
-#### Node Type Search
-Recursively searches through the children of a node to find the first instance of a specified type.
-
-```cs
-entity.GetNode<Sprite2D>();
-```
-
-#### Retrieve Children by Type
-Recursively gathers all nodes of a specified type from a given node.
-
-```cs
-List<Control> nothingButUINodes = mostlyUINodes.GetChildren<Control>();
-```
-
-#### Obtaining the Pixel Size of a Sprite
-This gives you the dimensions of non-transparent pixels.
-
-```cs
-Vector2 size = sprite.GetPixelSize();
-```
-
 #### Node Extensions
 ```cs
 T GetAutoload<T>(this Node node, string autoload) where T : Node
@@ -54,6 +33,11 @@ bool TryGetNode<T>(this Node node, out T foundNode, bool recursive = true) where
 bool HasNode<T>(this Node node, bool recursive = true) where T : Node
 
 Task WaitOneFrame(this Node parent)
+```
+
+#### Sprite2D Extensions
+```cs
+Vector2 size = sprite.GetPixelSize();
 ```
 
 #### Math Extensions
