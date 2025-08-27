@@ -34,6 +34,7 @@ public class EntityMovementComponent(Player player) : Component(player)
     // Notice these methods do not start with an underscore
     public override void Ready()
     {
+        // Process is disabled by default and we must enable it ourselves
         SetProcess(true);
     }
 
