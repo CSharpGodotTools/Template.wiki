@@ -22,7 +22,7 @@ Keep in mind that GodotUtils is a separate submodule. This means you can work on
 
 Please have a brief look at the [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document).
 
-Ready to start contributing? Start by looking to see if there are any active [issues](https://github.com/CSharpGodotTools/Template/issues) or [pull requests](https://github.com/CSharpGodotTools/Template/pulls). If you see a pull request named something like for example `1.0.3 dev wip` and this version is later than the [latest release](https://github.com/CSharpGodotTools/Template/releases/latest) then please contribute to that PR instead of the main branch.
+Ready to start contributing? Start by looking to see if there are any active [issues](https://github.com/CSharpGodotTools/Template/issues) or [pull requests](https://github.com/CSharpGodotTools/Template/pulls). If you see a pull request named something like for example `1.0.3 dev wip` and this version is later than the [latest release](https://github.com/CSharpGodotTools/Template/releases/latest) then please contribute to that PR instead of the main branch. If you're using GitHub Desktop then switching to a PR is [quite easy](https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/viewing-a-pull-request-in-github-desktop#opening-a-pull-request-branch-in-github-desktop).
 
 ### Tips
 
