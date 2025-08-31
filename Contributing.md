@@ -22,6 +22,8 @@ Keep in mind that GodotUtils is a separate submodule. This means you can work on
 
 Please have a brief look at the [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document).
 
+Ready to start contributing? Start by looking to see if there are any active [issues](https://github.com/CSharpGodotTools/Template/issues) or [pull requests](https://github.com/CSharpGodotTools/Template/pulls). If you see a pull request named something like for example `1.0.3 dev wip` and this version is later than the [latest release](https://github.com/CSharpGodotTools/Template/releases/latest) then please contribute to that PR instead of the main branch.
+
 ### Tips
 
 Press `F5` to run the main scene and press `F6` to run the currently open scene. The level scene is located in `res://Level.tscn`.
