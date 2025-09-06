@@ -1,3 +1,12 @@
+## Index
+* [Visualize](#visualize)  
+  * [Supported Members](#supported-members)  
+  * [Example Usage](#example-usage)  
+* [Console Commands](#console-commands)  
+* [Custom Main Run Args](#custom-main-run-args)  
+* [Watching Variables](#watching-variables)  
+* [Profiling](#profiling)
+
 ## Visualize
 If the videos do not load please try refreshing the page.
 
