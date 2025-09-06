@@ -125,8 +125,8 @@ These args are great when running multiple client windows when debugging multipl
 ```cs
 // Metrics Overlay can be toggled in-game with F1
 // You can also do MetricsOverlay.StartMonitoringPhysicsProcess and MetricsOverlay.StopMonitoringPhysicsProcess
-MetricsOverlay.StartMonitoringProcess(name, () => _variable);
-//MetricsOverlay.StopMonitoringProcess(name);
+MetricsOverlay.StartMonitoringProcess("My Variable", () => _variable);
+//MetricsOverlay.StopMonitoringProcess("My Variable");
 ```
 
 ## Profiling
