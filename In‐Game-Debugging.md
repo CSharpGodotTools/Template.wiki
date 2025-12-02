@@ -78,20 +78,20 @@ Registering new commands is easy.
 ```cs
 public override void _Ready()
 {
-    GameConsole.RegisterCommand("help",  CommandHelp);
-    GameConsole.RegisterCommand("quit",  CommandQuit).WithAliases("exit");
-    GameConsole.RegisterCommand("debug", CommandDebug);
+    Game.Console.RegisterCommand("help",  CommandHelp);
+    Game.Console.RegisterCommand("quit",  CommandQuit).WithAliases("exit");
+    Game.Console.RegisterCommand("debug", CommandDebug);
 }
 
 private void CommandHelp(string[] args)
 {
-    IEnumerable<string> cmds = GameConsole.Instance.GetCommands().Select(x => x.Name);
+    IEnumerable<string> cmds = Game.Console.GetCommands().Select(x => x.Name);
     Logger.Log(cmds.ToFormattedString());
 }
 
 private async void CommandQuit(string[] args)
 {
-    await Global.Instance.QuitAndCleanup();
+    await Global.Instance.ExitGame();
 }
 
 private void CommandDebug(string[] args)
@@ -124,21 +124,21 @@ These args are great when running multiple client windows when debugging multipl
 ## Watching Variables
 ```cs
 // Metrics Overlay can be toggled in-game with F1
-// You can also do MetricsOverlay.StartMonitoringPhysicsProcess and MetricsOverlay.StopMonitoringPhysicsProcess
-MetricsOverlay.StartMonitoringProcess("My Variable", () => _variable);
-//MetricsOverlay.StopMonitoringProcess("My Variable");
+// You can also do Game.Metrics.StartMonitoringPhysicsProcess and Game.Metrics.StopMonitoringPhysicsProcess
+Game.Metrics.StartMonitoringProcess("My Variable", () => _variable);
+//Game.Metrics.StopMonitoringProcess("My Variable");
 ```
 
 ## Profiling
 ```cs
 // _Ready
-Profiler.Start("Player Initialization");
+Game.Profiler.Start("Player Initialization");
 PlayerSetup();
-Profiler.Stop("Player Initialization"); // This will be printed to the console
+Game.Profiler.Stop("Player Initialization"); // This will be printed to the console
 
 // _Process
 // You can also do Profiler.StartPhysicsProcess and Profiler.StopPhysicsProcess
-Profiler.StartProcess("Player Firing Logic");
+Game.Profiler.StartProcess("Player Firing Logic");
 PlayerFire();
-Profiler.StopProcess("Player Firing Logic"); // This will be displayed in the MetricsOverlay (F1)
+Game.Profiler.StopProcess("Player Firing Logic"); // This will be displayed in the MetricsOverlay (F1)
 ```
