@@ -16,8 +16,6 @@ Open up a script from Godot at least once so Godot has a chance to generate the 
 ### Guidelines
 Normally, when setting up a new project using Template, you would run the setup scene, which replaces the root namespace `__TEMPLATE__` in various scripts with the game name you specify. However, since we are contributing directly to Template, we should avoid running this setup.
 
-Keep in mind that GodotUtils is a separate submodule. This means you can work on GodotUtils from any project without needing to recreate or reconfigure the Template project. However, if you are making contributions to Template itself, you will need to manually copy your changes across both the Template repository and any separate project repository you are using.
-
 Please have a brief look at the [Template's Coding Standards](https://github.com/ValksGodotTools/Template/wiki/Code-Style-Document).
 
 Ready to start contributing? Start by looking to see if there are any active [issues](https://github.com/CSharpGodotTools/Template/issues) or [pull requests](https://github.com/CSharpGodotTools/Template/pulls). If you see a pull request named something like for example `1.0.3 dev wip` and this version is later than the [latest release](https://github.com/CSharpGodotTools/Template/releases/latest) then please contribute to that PR instead of the main branch.
