@@ -20,15 +20,9 @@ Please have a brief look at the [Template's Coding Standards](https://github.com
 
 Ready to start contributing? Start by looking to see if there are any [issues](https://github.com/CSharpGodotTools/Template/issues) or [pull requests](https://github.com/CSharpGodotTools/Template/pulls).
 
-### Hotkeys
-- `F1` toggles the metrics overlay
-- `F5` runs the main scene 
-- `F6` runs the currently open scene
-- `Esc` for popup menu / go back
-
 ### Contact
 
-If you have any questions you can send me a message over Discord, my username is `valky5`
+If you have any questions you can send me a message over Discord, my username is `valky5`.
 
 ### Resource Links
 - [[General C# Tips|C#-Tips]]
