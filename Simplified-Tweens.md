@@ -1,16 +1,14 @@
 Tweening has never been so easy!!! 🦄
 ```cs
-new GodotTween(colorRect)
+new NodeTween(colorRect)
     .SetParallel()
     .Animate("scale", Vector2.One * 2, 2).Elastic()
     .Animate("color", Colors.Green, 2).Sine().EaseIn()
     .Animate("rotation", Mathf.Pi, 2).Elastic().EaseOut();
 
-GodotTween tween = new GodotTween(colorRect)
-    .SetAnimatingProp("color")
-    .AnimateProp(Colors.Red, 0.5).Sine().EaseIn()
-    .Parallel().AnimateProp(Colors.Green, 0.5).Sine().EaseOut()
-    .Parallel().Animate("scale", Vector2.One * 2, 0.5).Sine()
+NodeTweenProp tween = new NodeTweenProp(colorRect, "color")
+    .Animate(Colors.Red, 0.5).Sine().EaseIn()
+    .Parallel().Animate(Colors.Green, 0.5).Sine().EaseOut()
     .Callback(() => GD.Print("Finished!"))
     .Loop();
 
