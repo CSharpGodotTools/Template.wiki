@@ -1,15 +1,15 @@
 Tweening has never been so easy!!! 🦄
 ```cs
 new NodeTween(colorRect)
-    .SetParallel()
     .Animate("scale", Vector2.One * 2, 2).Elastic()
-    .Animate("color", Colors.Green, 2).Sine().EaseIn()
-    .Animate("rotation", Mathf.Pi, 2).Elastic().EaseOut();
+    .Animate("color", Colors.Green, 2).Sine()
+    .Animate("rotation", Mathf.Pi, 2).Bounce()
+    .Callback(() => GD.Print("Finished!"));
 
 NodeTweenProp tween = new NodeTweenProp(colorRect, "color")
-    .Animate(Colors.Red, 0.5).Sine().EaseIn()
-    .Parallel().Animate(Colors.Green, 0.5).Sine().EaseOut()
-    .Callback(() => GD.Print("Finished!"))
+    .Animate(Colors.Red,   0.5).Expo().EaseIn()
+    .Animate(Colors.Green, 0.5).Quad().EaseOut()
+    .Animate(Colors.Blue,  0.5).Spring().EaseInOut()
     .Loop();
 
 tween.Stop();
