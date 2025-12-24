@@ -17,13 +17,11 @@ new NodeTweenControl(colorRect)
     .Callback(() => GD.Print("Finished!"));
 
 // Tween specific properties
-NodeTweenProp tween = new NodeTweenProp(colorRect, "color")
+new NodeTweenProp(colorRect, "color")
     .Animate(Colors.Red,   0.5).Expo().EaseIn()
     .Animate(Colors.Green, 0.5).Quad().EaseOut()
     .Animate(Colors.Blue,  0.5).Spring().EaseInOut()
     .Loop();
-
-tween.Stop();
 ```
 
 > [!TIP]
