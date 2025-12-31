@@ -71,7 +71,7 @@ public partial class Player : CharacterBody2D
 ```
 
 #### ⚠️ Common Mistakes ⚠️
-If the script is placed on a `Node2D` or `Control` but the script itself does not extend from `Node2D` or `Control` the visual panel will be placed at `(0, 0)`. There is no way to check for this, you will just have to remember to make the script extend from the appropriate type.
+If the script is placed on a `Node2D` or `Control` but the script itself does not extend from `Node2D` or `Control` the visual panel will be placed at `(0, 0)`. There is no way for me to check for this, you will just have to remember to make the script extend from the appropriate type.
 
 If `Visualize.Register(this)` is called in `_EnterTree`, you will get a null reference exception. This is because Visualize did not have time to initialize and you must instead call it in `_Ready`.
 
