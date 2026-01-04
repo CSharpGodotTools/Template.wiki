@@ -11,9 +11,9 @@ Tweens.Animate(playerSprite)
 
 // Control tween with parallel
 Tweens.Animate(colorRect)
-    .Parallel().Scale(Vector2.One * 2, 2).TransElastic()
-    .Parallel().Color(Colors.Green, 2).TransSine()
-    .Rotation(Mathf.Pi, 2).TransBounce()
+    .Parallel().Scale(Vector2.One * 2, 2)
+    .Parallel().Color(Colors.Green, 2)
+    .Rotation(Mathf.Pi, 2)
     .Then(() => GD.Print("Finished!"));
 
 // Tween specific properties
