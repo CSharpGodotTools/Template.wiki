@@ -1,4 +1,4 @@
-# Features
+## Features
 - **[Cat Lips Source Generators](https://github.com/CSharpGodotTools/Template/wiki/Source-Generators)**
 - **[Component Manager](https://github.com/CSharpGodotTools/Template/wiki/Component-Manager)**
 - **[Debugging Tools](https://github.com/CSharpGodotTools/Template/wiki/In%E2%80%90Game-Debugging)**
