@@ -1,9 +1,9 @@
-## Overview
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Project Structure](Project-Structure)
-
-## Core Architecture
-- [Component Manager](Component-Manager)
-- [Extensions](Extensions)
-- [Source Generators](Source-Generators)
+## Features
+- **[Cat Lips Source Generators](https://github.com/CSharpGodotTools/Template/wiki/Source-Generators)**
+- **[Component Manager](https://github.com/CSharpGodotTools/Template/wiki/Component-Manager)**
+- **[Debugging Tools](https://github.com/CSharpGodotTools/Template/wiki/In%E2%80%90Game-Debugging)**
+- **[ENet Multiplayer Framework](https://github.com/CSharpGodotTools/Template/wiki/Multiplayer)**
+- **[Extensions](https://github.com/CSharpGodotTools/Template/wiki/Extensions)**
+- **[Menu UI](https://github.com/CSharpGodotTools/Template/wiki/Menu-UI)**
+- **[Services](https://github.com/CSharpGodotTools/Template/wiki/Services)**
+- **[Simplified Tweens](https://github.com/CSharpGodotTools/Template/wiki/Simplified-Tweens)**
