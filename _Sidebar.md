@@ -1,5 +1,5 @@
 ## Features
-- **[Cat Lips Source Generators](Source-Generators)**
+- [Cat Lips Source Generators](Source-Generators)
 - **[Component Manager](Component-Manager)**
 - **[Debugging Tools](Debugging)**
 - **[ENet Multiplayer Framework](Multiplayer)**
