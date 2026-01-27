@@ -9,5 +9,3 @@ There are many features not listed here and they will be added here in the futur
 - **[Menu UI](https://github.com/CSharpGodotTools/Template/wiki/Menu-UI)**
 - **[Services](https://github.com/CSharpGodotTools/Template/wiki/Services)**
 - **[Simplified Tweens](https://github.com/CSharpGodotTools/Template/wiki/Simplified-Tweens)**
-
-[[Contributing|Contributing]]
