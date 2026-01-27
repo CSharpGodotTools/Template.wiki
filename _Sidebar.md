@@ -1,9 +1,9 @@
 ## Features
-- **[Cat Lips Source Generators](https://github.com/CSharpGodotTools/Template/wiki/Source-Generators)**
-- **[Component Manager](https://github.com/CSharpGodotTools/Template/wiki/Component-Manager)**
-- **[Debugging Tools](https://github.com/CSharpGodotTools/Template/wiki/In%E2%80%90Game-Debugging)**
-- **[ENet Multiplayer Framework](https://github.com/CSharpGodotTools/Template/wiki/Multiplayer)**
-- **[Extensions](https://github.com/CSharpGodotTools/Template/wiki/Extensions)**
-- **[Menu UI](https://github.com/CSharpGodotTools/Template/wiki/Menu-UI)**
-- **[Services](https://github.com/CSharpGodotTools/Template/wiki/Services)**
-- **[Simplified Tweens](https://github.com/CSharpGodotTools/Template/wiki/Simplified-Tweens)**
+- **[Cat Lips Source Generators](Source-Generators)**
+- **[Component Manager](Component-Manager)**
+- **[Debugging Tools](Debugging)**
+- **[ENet Multiplayer Framework](Multiplayer)**
+- **[Extensions](Extensions)**
+- **[Menu UI](Menu-UI)**
+- **[Services](Services)**
+- **[Simplified Tweens](Simplified-Tweens)**
