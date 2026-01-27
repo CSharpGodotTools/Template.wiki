@@ -9,4 +9,5 @@
 - [Simplified Tweens](Simplified-Tweens)
 
 ## Contributing
-- [Contributing](Contributing)
+- [Getting Started](Contributing)
+- [Code Style](Code-Style-Document)
