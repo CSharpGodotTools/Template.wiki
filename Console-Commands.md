@@ -33,4 +33,4 @@ private void CommandDebug(string[] args)
 }
 ```
 
-<img width="1721" height="946" alt="image" src="https://github.com/user-attachments/assets/3697e598-fbc6-4d4d-af81-b581272fe180" />
+<img width="1400" height="946" alt="image" src="https://github.com/user-attachments/assets/3697e598-fbc6-4d4d-af81-b581272fe180" />
