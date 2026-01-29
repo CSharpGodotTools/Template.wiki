@@ -4,6 +4,7 @@
 - [Debugging Tools](Debugging)
 - [ENet Multiplayer Framework](Multiplayer)
 - [Extensions](Extensions)
+- [Metrics Overlay](Metrics-Overlay)
 - [Services](Services)
 - [Simplified Tweens](Simplified-Tweens)
 - [Static Game Entry Point](Static-Game-Entry-Point)
