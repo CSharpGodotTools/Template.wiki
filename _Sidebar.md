@@ -1,5 +1,6 @@
 ## Features
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
+- [Console Commands](Console-Commands)
 - [Component Manager](Component-Manager)
 - [Debugging Tools](Debugging)
 - [ENet Multiplayer Framework](Multiplayer)
