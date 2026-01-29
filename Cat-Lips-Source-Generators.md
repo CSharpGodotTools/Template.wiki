@@ -1,13 +1,12 @@
-## Cat Lips Source Generators
-For full explanations and a complete list of all of Cat Lips source generators, visit https://github.com/Cat-Lips/GodotSharp.SourceGenerators
+### `InputMap`
+From anywhere type `InputActions.(...)` to access both built-in and user defined actions defined in `project.godot`. For example `InputActions.MoveLeft`.
 
-### OnInstantiate
+### `OnInstantiate`
 Add the following to any node script.
 ```cs
 [OnInstantiate]
-private void Init() // optionally add params here
+private void Init() // Optionally add params here
 {
-
 }
 ```
 
@@ -17,7 +16,7 @@ MyNode myNode = MyNode.Instantiate();
 AddChild(myNode);
 ```
 
-### SceneTree
+### `SceneTree`
 Add `[SceneTree]` attribute to the top of any class and you will be able to do some really cool things! Note that this only works for root scene nodes and the script must have the same name as the scene node and be right next to the scene node in the file system.
 
 ```cs
@@ -37,5 +36,4 @@ public partial class MyScene : Node2D
 }
 ```
 
-### InputMap
-From anywhere type `InputActions.(...)` to access both built-in and user defined actions defined in `project.godot`. For example `InputActions.MoveLeft`.
+Thank you to Cat Lips for making https://github.com/Cat-Lips/GodotSharp.SourceGenerators
