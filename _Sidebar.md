@@ -4,7 +4,6 @@
 - [Debugging Tools](Debugging)
 - [ENet Multiplayer Framework](Multiplayer)
 - [Extensions](Extensions)
-- [Menu UI](Menu-UI)
 - [Services](Services)
 - [Simplified Tweens](Simplified-Tweens)
 
