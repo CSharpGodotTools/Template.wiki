@@ -25,8 +25,6 @@ Ready to start contributing? Start by looking to see if there are any [issues](h
 If you have any questions you can send me a message over Discord, my username is `valky5`.
 
 ### Resource Links
-- [[General C# Tips|C#-Tips]]
-- [[Pitfalls in C# Programming|Common-Pitfalls-in-C#-Programming]]
 - [Godot C# Documentation](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
 - [ENet-CSharp Documentation](https://github.com/nxrighthere/ENet-CSharp?tab=readme-ov-file#api-reference)
 - [Microsoft Learn - C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
