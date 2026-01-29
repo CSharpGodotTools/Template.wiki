@@ -63,6 +63,7 @@ public event Action Deactivated;   // good
 - **C# Events:** Always use over Godot signals.
 - **Explicit Private Modifiers:** Always specify `private`.  
 - **File Scoped Namespaces:** Always use.
+- **#region #endregion:** Use comment headers instead.
 
 <details>
 <summary>Code Examples</summary>
