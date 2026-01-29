@@ -6,6 +6,7 @@
 - [Extensions](Extensions)
 - [Services](Services)
 - [Simplified Tweens](Simplified-Tweens)
+- [Static Game Entry Point](Static-Game-Entry-Point)
 
 ## Contributing
 - [Getting Started](Contributing)
