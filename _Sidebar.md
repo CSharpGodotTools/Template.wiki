@@ -2,6 +2,7 @@
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
 - [Console Commands](Console-Commands)
 - [Component Manager](Component-Manager)
+- [Custom Main Run Args](Custom-Main-Run-Args)
 - [Debugging Tools](Debugging)
 - [ENet Multiplayer Framework](Multiplayer)
 - [Extensions](Extensions)
