@@ -3,7 +3,7 @@
 - [Static Game Entry Point](Static-Game-Entry-Point)
 
 ## Multiplayer
-- [ENet Multiplayer Framework](Multiplayer)
+- [Multiplayer](Multiplayer)
 
 ## Utilities
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
