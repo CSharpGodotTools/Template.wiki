@@ -9,7 +9,7 @@ The 2D Top Down genre includes a **client-authoritative** multiplayer setup, dem
 > Each packet comes with a small overhead, either 1 or 2 bytes, depending on configured reliability and a one-byte opcode to identify its purpose. Everything else in the packet is strictly the data we send.
 
 #### 🌱 First Look at a Client Packet
-Below is an example of a client packet. The client uses this packet to inform the server of its position. To actually do something with `Position` on the server, override the `Handle` method from `ClientPacket`.
+Below is an example of a client packet. The client uses this packet to inform the server of its position.
 
 ```cs
 public class CPacketPlayerInfo : ClientPacket
@@ -24,7 +24,8 @@ public class CPacketPlayerInfo : ClientPacket
 ```
 
 #### 🌿 First Look at a Server Packet
-Below is an example of a server packet. The server uses this packet to inform each client about the position updates of all other clients. To actually do something with `Positions` on the client, override the `Handle` method from `ServerPacket`.
+Below is an example of a server packet. The server uses this packet to inform each client about the position updates of all other clients.
+
 ```cs
 public class SPacketPlayerPositions : ServerPacket
 {
