@@ -1,6 +1,6 @@
 There is a very noticeable gap in performance when we have 10,000 nodes all with their own `_Process` functions. If we use a centralized component manager that handles all processes we notice a [3.5x increase in performance](https://www.reddit.com/r/godot/comments/1mdrjce/you_can_save_a_lot_of_fps_by_centralizing_your/) (This only applies to C# users)
 
-Normally without `ComponentManager` you would do something like this.
+That is why we make use of the component design pattern and do not make our component scripts extend from node. But this can make our root scripts messy. Below is what you would typically do. Imagine we add 10 more component scripts to player, you can see this will get really messy.
 
 ```cs
 public partial class Player : Node
@@ -24,9 +24,7 @@ public partial class Player : Node
 }
 ```
 
-But this setup isn't great because consider you implement `EntityMovementComponent` in `Enemy` and you forget to call `Update` or `Dispose` or maybe even something else.
-
-This is where components come in. Instead lets make `EntityMovementComponent` extend from `Component`.
+Instead lets make our component script extend from `Component`.
 
 ```cs
 public class EntityMovementComponent(Player player) : Component(player)
@@ -50,7 +48,7 @@ public class EntityMovementComponent(Player player) : Component(player)
 }
 ```
 
-Now in `Player` we can just do the following. We no longer have to worry about calling `Update` or `Dispose` as it is handled for us because `EntityMovementComponent` now extends from `Component`.
+Now the player script is super clean!
 
 ```cs
 public partial class Player : Node
@@ -64,4 +62,4 @@ public partial class Player : Node
 }
 ```
 
-Now our `ComponentManager` which you never need to look at is centralizing all the `_Process`, `_PhysicsProcess`, `_UnhandledInput`, `_Input` methods increasing the performance of your game!
+The `ComponentManager` is centralizing all the `Component`'s each containing `_Process`, `_PhysicsProcess`, `_UnhandledInput`, `_Input` methods which drastically increases performance.
