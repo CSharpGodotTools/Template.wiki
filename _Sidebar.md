@@ -5,8 +5,9 @@
 - [Extensions](Extensions)
 - [Services](Services)
 - [Simplified Tweens](Simplified-Tweens)
-- [Static Game Entry Point](Static-Game-Entry-Point)
-### Debugging
+- [Static Game Entry Point](Static-Game-Entry-Point)  
+
+## Debugging
 - [Console Commands](Console-Commands)
 - [Custom Main Run Args](Custom-Main-Run-Args)
 - [Metrics Overlay](Metrics-Overlay)
