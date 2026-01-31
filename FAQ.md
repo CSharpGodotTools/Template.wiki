@@ -5,7 +5,7 @@ A: If you're seeing errors on your first project load, it could be because you'r
 git submodule update --init --recursive
 ```
 
-If your .NET SDK version is lower than `8.0.400`, the source generators may not work correctly. Verify your current version by running `dotnet --version` in your terminal. If an update is required, you can download the latest .NET SDK from the following link: [Update .NET SDK](https://dotnet.microsoft.com/download)
+If your .NET SDK version is lower than `8.0.400`, the source generators may not work correctly. Verify your current version by running `dotnet --version` in your terminal. You can download the latest .NET SDK from the following link: [Update .NET SDK](https://dotnet.microsoft.com/download)
 
 ### Q: I'm encountering errors after switching to the `X` genre. What could be the issue?
 A: If the errors do not go away when running the game, try restarting the editor.
