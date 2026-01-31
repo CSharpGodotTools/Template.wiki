@@ -1,0 +1,11 @@
+## Prerequisites
+- [.NET SDK](https://dotnet.microsoft.com/download) is at least `8.0.400`. Check with `dotnet --version`.
+- [Latest Godot C# Release](https://godotengine.org/)
+- [Custom ENet build](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) may be required if using Mac or Linux
+
+## Install  
+1. Click [here](https://github.com/new?template_name=Template&template_owner=CSharpGodotTools) to create a new repository with this template.
+2. Open `project.godot` and press play (`F5`) to run the setup.
+3. Click apply changes and Godot will restart with your template ready to go.
+
+![SetupPreview](https://github.com/user-attachments/assets/b43f59bb-34b4-414c-a979-705d9a31d91b)
