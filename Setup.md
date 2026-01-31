@@ -11,5 +11,9 @@
 
 ![SetupPreview](https://github.com/user-attachments/assets/b43f59bb-34b4-414c-a979-705d9a31d91b)
 
+![MainScenePreview](https://github.com/user-attachments/assets/817f1cda-68ff-4d9c-bda5-6628e2d501b6)  
+
+If all went well, your main scene should look like this.
+
 ## Updating
 The `res://Framework` is a git submodule folder that may get updated in the future. Use GitHub Desktop App to update it. This description is wip.
