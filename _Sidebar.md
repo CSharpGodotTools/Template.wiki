@@ -1,14 +1,15 @@
 ## Getting Started
-- [Component Manager](Component-Manager)
-- [Static Game Entry Point](Static-Game-Entry-Point)
+- [Setup](Setup)
 
 ## Multiplayer
 - [Multiplayer](Multiplayer)
 
-## Utilities
+## Features
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
+- [Component Manager](Component-Manager)
 - [Extensions](Extensions)
 - [Services](Services)
+- [Static Game Entry Point](Static-Game-Entry-Point)
 - [Simplified Tweens](Simplified-Tweens)
 
 ## Debugging
