@@ -26,3 +26,5 @@ Tween.Animate(colorRect, "color")
 
 > [!TIP]
 > Prefer strongly typed names over strings? Instead of typing for example `"scale"` do `Control.PropertyName.Scale`
+
+![TweensPreview](https://github.com/user-attachments/assets/38b352bc-a8f6-49f9-ad9a-d0e85a55e081)
