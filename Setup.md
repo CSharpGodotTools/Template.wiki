@@ -4,7 +4,7 @@
 - [Custom ENet build](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) may be required if using Mac or Linux
 
 ## Install  
-1. Click [here](https://github.com/new?template_name=Template&template_owner=CSharpGodotTools) to create a new repository with this template.
+1. Click [here](https://github.com/new?template_name=Template) to create a new repository with this template.
 2. Clone your repository with `git clone --recursive <your-repo-url>`
 3. Open `project.godot` and press play (`F5`) to run the setup.
 4. Click apply changes and Godot will restart with your template ready to go.
