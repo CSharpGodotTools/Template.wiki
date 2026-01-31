@@ -6,7 +6,7 @@
 ## Multiplayer
 - [Multiplayer](Multiplayer)
 
-## Features
+## Utilities
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
 - [Extensions](Extensions)
 - [Services](Services)
