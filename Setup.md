@@ -5,7 +5,8 @@
 
 ## Install  
 1. Click [here](https://github.com/new?template_name=Template&template_owner=CSharpGodotTools) to create a new repository with this template.
-2. Open `project.godot` and press play (`F5`) to run the setup.
-3. Click apply changes and Godot will restart with your template ready to go.
+2. Clone your repository with `git clone --recursive <your-repo-url>`
+3. Open `project.godot` and press play (`F5`) to run the setup.
+4. Click apply changes and Godot will restart with your template ready to go.
 
 ![SetupPreview](https://github.com/user-attachments/assets/b43f59bb-34b4-414c-a979-705d9a31d91b)
