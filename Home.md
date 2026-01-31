@@ -9,6 +9,3 @@
 - Work on client authoritative multiplayer example showcasing syncing top down positions.
 - Work on server authoritative multiplayer example showcasing syncing side scroll positions.
 - Give multiplayer its own category separate from features with multiple pages.
-
-## Thank You
-Thank you for using this template. If you have a suggestion for a new feature you would like to see or you found a bug, you can send me a message over discord, my username is valky5.
