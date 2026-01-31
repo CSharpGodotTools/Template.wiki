@@ -1,15 +1,15 @@
 ## Getting Started
 - [Setup](Setup)
+- [Component Scripts](Component-Manager)
+- [Game.cs](Static-Game-Entry-Point)
 
 ## Multiplayer
 - [Multiplayer](Multiplayer)
 
 ## Features
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
-- [Component Manager](Component-Manager)
 - [Extensions](Extensions)
 - [Services](Services)
-- [Static Game Entry Point](Static-Game-Entry-Point)
 - [Simplified Tweens](Simplified-Tweens)
 
 ## Debugging
