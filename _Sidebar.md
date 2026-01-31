@@ -1,6 +1,6 @@
 ## Getting Started
 - [Setup](Setup)
-- [Component Scripts](Component-Manager)
+- [Component Scripts](Component-Scripts)
 - [Game.cs](Static-Game-Entry-Point)
 
 ## Multiplayer
