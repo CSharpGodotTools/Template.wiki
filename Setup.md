@@ -10,3 +10,6 @@
 4. Click apply changes and Godot will restart with your template ready to go.
 
 ![SetupPreview](https://github.com/user-attachments/assets/b43f59bb-34b4-414c-a979-705d9a31d91b)
+
+## Updating
+The `res://Framework` is a git submodule folder that may get updated in the future. Use GitHub Desktop App to update it. This description is wip.
