@@ -2,6 +2,7 @@
 - [Setup](Setup)
 - [Component Scripts](Component-Scripts)
 - [Game.cs](Game.cs)
+- [Thank You](Thank-You)
 
 ## Multiplayer
 - [Multiplayer](Multiplayer)
