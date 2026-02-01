@@ -17,3 +17,5 @@ If all went well, your main scene should look like this.
 
 ## Updating
 The `res://Framework` is a git submodule folder that may get updated in the future. Use GitHub Desktop App to update it. This description is wip.
+
+Sometimes files outside the submodule folders are updated but this is rare.
