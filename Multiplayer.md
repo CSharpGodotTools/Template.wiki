@@ -16,11 +16,7 @@ Below is an example of a client packet. The client uses this packet to inform th
 ```cs
 public class CPacketPlayerInfo : ClientPacket
 {
-    // The NetSend parameter indicates the order of what gets sent first
-    [NetSend(1)]
     public string Username { get; set; }
-
-    [NetSend(2)]
     public Vector2 Position { get; set; }
 }
 ```
@@ -31,7 +27,6 @@ Below is an example of a server packet. The server uses this packet to inform ea
 ```cs
 public class SPacketPlayerPositions : ServerPacket
 {
-    [NetSend(1)]
     public Dictionary<uint, Vector2> Positions { get; set; }
 }
 ```
