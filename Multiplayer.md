@@ -47,7 +47,7 @@ Send(new SPacketPlayerPositions { Positions = Positions }, peerId);
 ```
 
 #### ⛔ Net Exclude Attribute
-Lets say you want to `[NetSend]` this `PlayerData` but you don't want to send the `PrevPosition`.
+Lets say you want to send this `PlayerData` but you don't want to send the `PrevPosition`.
 ```cs
 public class PlayerData
 {
