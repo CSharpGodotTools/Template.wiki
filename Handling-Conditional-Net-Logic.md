@@ -11,6 +11,7 @@ public class SPacketPlayerJoinLeave : ServerPacket
 
     public override void Write(PacketWriter writer)
     {
+        // Not required to cast explicit types but helps prevent human error
         writer.Write((uint)Id);
         writer.Write((bool)Joined);
 
