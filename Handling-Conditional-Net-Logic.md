@@ -4,7 +4,6 @@
 // Since we need to use if conditions we actually have to type out the Write and Read functions
 public class SPacketPlayerJoinLeave : ServerPacket
 {
-    // Do not add [NetSend] attributes here as we are manually writing out the Write and Read functions
     public uint Id { get; set; }
     public string Username { get; set; }
     public Vector2 Position { get; set; }
