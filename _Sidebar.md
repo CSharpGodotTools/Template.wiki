@@ -6,6 +6,7 @@
 
 ## Multiplayer
 - [Multiplayer](Multiplayer)
+- [Packets](Packets)
 
 ## Utilities
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
