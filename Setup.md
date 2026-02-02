@@ -1,3 +1,5 @@
+See the list of features on the right.
+
 ## Prerequisites
 - [.NET SDK](https://dotnet.microsoft.com/download) is at least `8.0.400`. Check with `dotnet --version`.
 - [Latest Godot C# Release](https://godotengine.org/)
