@@ -7,6 +7,7 @@
 ## Multiplayer
 - [Multiplayer](Multiplayer)
 - [Packets](Packets)
+- [Common Mistakes](Netcode-Common-Mistakes)
 
 ## Utilities
 - [Cat Lips Source Generators](Cat-Lips-Source-Generators)
