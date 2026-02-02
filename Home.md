@@ -1,11 +1,16 @@
-# Use the sidebar on the right for navigation. 
+# Features
 
-## Notice Board
-- Multiplayer code has changed quite a fair bit and the wiki page is out of date.
-- Hotkeys are not deleted when pressing [Delete] in input options.
-- Modding is broken. Don't use it.
+## Multiplayer
+- [Multiplayer](Multiplayer)
 
-## Roadmap
-- Work on client authoritative multiplayer example showcasing syncing top down positions.
-- Work on server authoritative multiplayer example showcasing syncing side scroll positions.
-- Give multiplayer its own category separate from features with multiple pages.
+## Utilities
+- [Cat Lips Source Generators](Cat-Lips-Source-Generators)
+- [Extensions](Extensions)
+- [Services](Services)
+- [Simplified Tweens](Simplified-Tweens)
+
+## Debugging
+- [Console Commands](Console-Commands)
+- [Custom Main Run Args](Custom-Main-Run-Args)
+- [Metrics Overlay](Metrics-Overlay)
+- [Visualize](Visualize)
