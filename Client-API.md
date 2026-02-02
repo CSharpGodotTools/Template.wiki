@@ -1,3 +1,5 @@
+Everything below is what `GodotClient` exposes as an API to you.
+
 #### Config
 `uint PingIntervalMs` - Sets an interval at which pings will be sent to a peer. Pings are used both to monitor the liveness of the connection and also to dynamically adjust the throttle during periods of low traffic so that the throttle has reasonable responsiveness during traffic spikes.
 
