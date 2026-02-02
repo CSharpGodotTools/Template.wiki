@@ -1,5 +1,3 @@
-All multiplayer wiki pages including this one are WIP.
-
 > [!IMPORTANT]
 > If you are running Mac or Linux you may need a [[Custom ENet Build|Custom-ENet-Builds]]
 
