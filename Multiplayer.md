@@ -5,7 +5,7 @@
 First familiarize yourself with how to create your own [packets](Packets).
 
 ## Client
-Create a script that extends from [`GodotClient`](Client-API). Everything else in the script will look different for your game.
+Create a script that extends from `GodotClient`. Everything else in the script will look different for your game. Also have a look at the [Client API](Client-API).
 ```cs
 public partial class GameClient : GodotClient
 {
@@ -28,7 +28,7 @@ public partial class GameClient : GodotClient
 ```
 
 ## Server
-Create a script that extends from [`GodotServer`](Server-API). Everything else in the script will look different for your game.
+Create a script that extends from `GodotServer`. Everything else in the script will look different for your game. Also have a look at the [Server API](Server-API).
 ```cs
 public partial class GameServer : GodotServer
 {
