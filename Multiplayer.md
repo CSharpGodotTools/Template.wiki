@@ -74,6 +74,6 @@ Enabling the print packet options can be very useful.
 
 You now have everything you need to develop your multiplayer.
 
-Also see [common mistakes](Common-Netcode-Mistakes).
+Also see [common mistakes](Netcode-Common-Mistakes).
 
 Example netcode has been provided in `res://Framework/GodotUtils/Netcode/Sandbox/TopDown/World.tscn`
