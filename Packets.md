@@ -1,4 +1,4 @@
-Packets only contain data and need to either extend from `ClientPacket` or `ServerPacket`. All packets are prefixed with `C` for client or `S` for server, this is not required.
+Packets only contain data and need to extend from either `ClientPacket` or `ServerPacket`. All packets are prefixed with `C` for client or `S` for server, this is not required.
 ```cs
 public class CPacketPlayerPosition : ClientPacket
 {
