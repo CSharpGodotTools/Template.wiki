@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561
 First familiarize yourself with how to create your own [packets](Packets).
 
 ## GameClient
-Create a `GameClient` script with something like this.
+Create a script that extends from `GodotClient`.
 ```cs
 public partial class GameClient : GodotClient
 {
@@ -36,7 +36,7 @@ public partial class GameClient : GodotClient
 ```
 
 ## GameServer
-Create a `GameServer` script with something like this.
+Create a script that extends from `GodotServer`.
 ```cs
 public partial class GameServer : GodotServer
 {
