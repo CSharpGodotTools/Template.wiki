@@ -11,9 +11,9 @@ public class CPacketPlayerPosition : ClientPacket
 }
 ```
 
-If a member type is not supported, you will need to manually override `Write` and `Read`. You should also get a warning in the IDE telling you a type is not supported. The warning will go away when you override `Write` or `Read`.
+If a type is not supported, you will need to manually override `Write` and `Read`. You should also get a warning in the IDE telling you a type is not supported. The warning will go away when you override `Write` or `Read`.
 
-| Member Type       | Supported | Example Types                       | Additional Notes |
+| Type              | Supported | Example Types                       | Additional Notes |
 | ----------------- | --------- | ----------------------------------- | -------------------------------------------------------- |
 | Primitives        | ✅        | `int`, `bool`, `ulong`              |                                                          |
 | Vectors & byte[]  | 🟧        | `Vector2`, `Vector3`, `byte[]`      | Only the supplied example types are currently supported. |
