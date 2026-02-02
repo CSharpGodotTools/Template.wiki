@@ -43,8 +43,6 @@ public partial class GameServer : GodotServer
     // Player is just a simple class with properties like Username and Positions
     public Dictionary<uint, Player> Players { get; } = [];
 
-    // PlayerSystems is too big to show here but all it is doing is populating the Players 
-    // dictionary when packet data is received.
     private PlayerSystems _playerSystems;
 
     public GameServer()
