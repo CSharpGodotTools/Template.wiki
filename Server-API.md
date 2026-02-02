@@ -12,10 +12,6 @@ Everything below is what `GodotServer` exposes as an API to you.
 
 `void Log(object message)` - Log a message as the server. _Using `GD.Print` may lead to crashes if printing from multiple threads so always use `Log`._
 
-`async void Start(ushort port, int maxClients, ENetOptions options, params Type[] ignoredPackets)` - Start the server.
-
-`void Stop()` - Stop the server.
-
 `void Ban(uint id)` - Ban someone.
 
 `void BanAll()` - Ban everyone.
