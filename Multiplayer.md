@@ -16,11 +16,14 @@ public partial class GameClient : GodotClient
 {
     public GameClient()
     {
-        RegisterPacketHandler<SPacketHello>(packet => Log(packet.Message)); // or do something else with packet.Message
+        // We register the server packet SPacketHello so we do something when it is received by the client.
+        // In this example we just log the packets message, but you can really do anything you want.
+        RegisterPacketHandler<SPacketHello>(packet => Log(packet.Message));
     }
 
     protected override void OnConnect(Event netEvent)
     {
+        // Send the client packet CPacketPlayerInfo from the client to the server.
         Send(new CPacketPlayerInfo()
         {
             Username = "Valk",
@@ -30,23 +33,29 @@ public partial class GameClient : GodotClient
 }
 ```
 
-Create a `GameServer` script with something like this. `PlayerSystems` is too big to show here but all it is doing is populating the `Players` dictionary when a `CPacketPlayerInfo` packet is received.
+Create a `GameServer` script with something like this.
 ```cs
 public partial class GameServer : GodotServer
 {
+    // Player is just a simple class with properties like Username and Positions
     public Dictionary<uint, Player> Players { get; } = [];
 
+    // PlayerSystems is too big to show here but all it is doing is populating the Players 
+    // dictionary when packet data is received.
     private PlayerSystems _playerSystems;
 
     public GameServer()
     {
         _playerSystems = new PlayerSystems(this);
 
+        // We register the client packet CPacketPlayerInfo so we do something when it is received by the server.
+        // In this example we just populate the Players dictionary from the peer.ID parameter supplied by RegisterPacketHandler.
         RegisterPacketHandler<CPacketPlayerInfo>(_playerSystems.OnPlayerInfo);
     }
 
     protected override void OnPeerDisconnect(Event netEvent)
     {
+        // Remove netEvent.Peer.ID from Players dictionary
         _playerSystems.OnPlayerDisconnect(netEvent);
     }
 }
