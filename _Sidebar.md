@@ -7,8 +7,8 @@
 ## Multiplayer
 - [Multiplayer](Multiplayer)
 - [Packets](Packets)
-- [Server API](Server-API)
 - [Client API](Client-API)
+- [Server API](Server-API)
 - [Common Mistakes](Netcode-Common-Mistakes)
 
 ## Utilities
