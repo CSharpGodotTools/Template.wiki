@@ -5,7 +5,7 @@
 - [FAQ](FAQ)
 
 ## Multiplayer
-- [Multiplayer](Multiplayer)
+- [Getting Started](Multiplayer)
 - [Packets](Packets)
 - [Client API](Client-API)
 - [Server API](Server-API)
