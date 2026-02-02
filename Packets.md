@@ -13,13 +13,13 @@ public class CPacketPlayerPosition : ClientPacket
 
 If a member type is not supported, you will need to manually override `Write` and `Read`. You should also get a warning in the IDE telling you a type is not supported. The warning will go away when you override `Write` or `Read`.
 
-| Member Type      | Supported | Example Types                       | Additional Notes |
-| ---------------- | --------- | ----------------------------------- | ---------------------------------------- |
-| Primitives       | ✅        | `int`, `bool`, `ulong`              |                                         |
-| Vectors & byte[] | 🟧        | `Vector2`, `Vector3`, `byte[]`      |                                         |
-| Generics         | 🟧        | `List` `Dictionary`                 | Recursion supported with primitives.    |
-| Arrays           | ❌        |                                     |                                         |
-| Classes & Structs| ❌        | `PlayerData`                        |                                         |
+| Member Type       | Supported | Example Types                       | Additional Notes |
+| ----------------- | --------- | ----------------------------------- | -------------------------------------------------------- |
+| Primitives        | ✅        | `int`, `bool`, `ulong`              |                                                          |
+| Vectors & byte[]  | 🟧        | `Vector2`, `Vector3`, `byte[]`      | Only the supplied example types are currently supported. |
+| Generics          | 🟧        | `List` `Dictionary`                 | Recursion supported with primitives.                     |
+| Arrays            | ❌        |                                     |                                                          |
+| Classes & Structs | ❌        | `PlayerData`                        |                                                          |
 
 You have full control over the order of which data gets sent when you override `Write` and `Read`.
 
