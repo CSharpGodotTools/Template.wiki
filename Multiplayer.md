@@ -8,8 +8,10 @@ https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561
 > [!NOTE]
 > Each packet comes with a small overhead, either 1 or 2 bytes, depending on configured reliability and a one-byte opcode to identify its purpose. Everything else in the packet is strictly the data we send.
 
+## Packets
 First familiarize yourself with how to create your own [packets](Packets).
 
+## GameClient
 Create a `GameClient` script with something like this.
 ```cs
 public partial class GameClient : GodotClient
@@ -33,6 +35,7 @@ public partial class GameClient : GodotClient
 }
 ```
 
+## GameServer
 Create a `GameServer` script with something like this.
 ```cs
 public partial class GameServer : GodotServer
@@ -61,7 +64,10 @@ public partial class GameServer : GodotServer
 }
 ```
 
-This is what `PlayerSystems` looks like. As you can see, all this is doing is managing what gets added and removed from `Players`.
+`PlayerSystems` is just managing what gets added or removed from `Players` and your code may look very different from this so don't worry too much about how this looks.
+
+<details>
+<summary>PlayerSystems.cs</summary>
 
 ```cs
 public class PlayerSystems
@@ -105,6 +111,10 @@ public class PlayerSystems
     }
 }
 ```
+</details>
+
+## NetControlPanel
+This is the UI interface and how you will be able to start the server and client.
 
 Create a script that extends from `NetControlPanelLow<GameClient, GameServer>`. Attach this script to a UI node in your scene and supply all the exposed export nodes. For example you need a `LineEdit` for the IP and a `Button` to start the server.
 ```cs
