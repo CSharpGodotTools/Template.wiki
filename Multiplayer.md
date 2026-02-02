@@ -4,7 +4,7 @@
 ## Packets
 First familiarize yourself with how to create your own [packets](Packets).
 
-## GameClient
+## Client
 Create a script that extends from [`GodotClient`](Client-API). Everything else in the script will look different for your game.
 ```cs
 public partial class GameClient : GodotClient
@@ -27,7 +27,7 @@ public partial class GameClient : GodotClient
 }
 ```
 
-## GameServer
+## Server
 Create a script that extends from [`GodotServer`](Server-API). Everything else in the script will look different for your game.
 ```cs
 public partial class GameServer : GodotServer
@@ -102,7 +102,7 @@ public class PlayerSystems
 ```
 </details>
 
-## NetControlPanel
+## User Interface
 This is the UI interface and how you will be able to start the server and client.
 
 Create a script that extends from `NetControlPanelLow<GameClient, GameServer>`. Attach this script to a UI node in your scene and supply all the exposed export nodes. For example you need a `LineEdit` for the IP and a `Button` to start the server.
@@ -125,6 +125,7 @@ Enabling the print packet options can be very useful.
 
 <img width="462" height="192" alt="image" src="https://github.com/user-attachments/assets/8cf2e996-f065-4fe0-b3a9-0c7f79c699a8" />
 
+## Your Almost Done!
 Before you start please also read [common mistakes](Netcode-Common-Mistakes).
 
 Example netcode has been provided in `res://Framework/GodotUtils/Netcode/Sandbox/TopDown/World.tscn`
