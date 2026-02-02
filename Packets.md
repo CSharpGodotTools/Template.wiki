@@ -17,7 +17,7 @@ If a member type is not supported, you will need to manually override `Write` an
 | ----------------- | --------- | ----------------------------------- | -------------------------------------------------------- |
 | Primitives        | ✅        | `int`, `bool`, `ulong`              |                                                          |
 | Vectors & byte[]  | 🟧        | `Vector2`, `Vector3`, `byte[]`      | Only the supplied example types are currently supported. |
-| Generics          | 🟧        | `List` `Dictionary`                 | Recursion supported with primitives.                     |
+| Generics          | 🟧        | `List<List<int>>` `Dictionary<string, List<char>>`      | Only the supplied example types are currently supported. |
 | Arrays            | ❌        |                                     |                                                          |
 | Classes & Structs | ❌        | `PlayerData`                        |                                                          |
 
