@@ -59,3 +59,5 @@ public class SPacketPlayerJoinLeave : ServerPacket
     }
 }
 ```
+
+You can only have up to `256` different packet classes for the client and `256` for the server packets for a total of `512` packets. This should be more than enough for your needs. This means every packet will have a `1` byte opcode overhead. If you want to increase these numbers you will have to change the code under the hood. I have plans to later expose this as a configurable option.
