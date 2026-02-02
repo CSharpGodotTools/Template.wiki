@@ -1,9 +1,13 @@
 Packets only contain data and need to either extend from `ClientPacket` or `ServerPacket`.
 ```cs
-public class CPacketPlayerInfo : ClientPacket
+public class CPacketPlayerPosition : ClientPacket
 {
-    public string Username { get; set; }
+    public uint Id { get; set; }
     public Vector2 Position { get; set; }
+
+    // Optionally exclude properties so they do not get sent
+    [NetExclude]
+    public Vector2 PrevPosition { get; set; }
 }
 ```
 
