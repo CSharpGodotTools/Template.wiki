@@ -134,7 +134,7 @@ Enabling the print packet options can be very useful.
 
 <img width="462" height="192" alt="image" src="https://github.com/user-attachments/assets/8cf2e996-f065-4fe0-b3a9-0c7f79c699a8" />
 
-You now have everything you need to develop your multiplayer.
+You now have everything you need to develop your multiplayer code.
 
 Also see [common mistakes](Netcode-Common-Mistakes).
 
