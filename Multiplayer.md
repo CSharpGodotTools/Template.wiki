@@ -26,6 +26,7 @@ public partial class GameClient : GodotClient
     }
 }
 ```
+Also see [Client API](Client-API).
 
 ## GameServer
 Create a script that extends from `GodotServer`. Everything else in the script will look different for your game.
