@@ -18,14 +18,13 @@ public partial class GameClient : GodotClient
 {
     public GameClient()
     {
-        // We register the server packet SPacketHello so we do something when it is received by the client.
-        // In this example we just log the packets message, but you can really do anything you want.
+        // Do something when this packet is received by the client
         RegisterPacketHandler<SPacketHello>(packet => Log(packet.Message));
     }
 
     protected override void OnConnect(Event netEvent)
     {
-        // Send the client packet CPacketPlayerInfo from the client to the server.
+        // Send a packet to the server
         Send(new CPacketPlayerInfo()
         {
             Username = "Valk",
@@ -40,7 +39,7 @@ Create a script that extends from `GodotServer`.
 ```cs
 public partial class GameServer : GodotServer
 {
-    // Player is just a simple class with properties like Username and Positions
+    // Keep track of players
     public Dictionary<uint, Player> Players { get; } = [];
 
     private PlayerSystems _playerSystems;
@@ -49,14 +48,13 @@ public partial class GameServer : GodotServer
     {
         _playerSystems = new PlayerSystems(this);
 
-        // We register the client packet CPacketPlayerInfo so we do something when it is received by the server.
-        // Add the player to Players
+        // Add the player when they connect
         RegisterPacketHandler<CPacketPlayerInfo>(_playerSystems.OnPlayerInfo);
     }
 
     protected override void OnPeerDisconnect(Event netEvent)
     {
-        // Remove netEvent.Peer.ID from Players dictionary
+        // Remove the player when they disconnect
         _playerSystems.OnPlayerDisconnect(netEvent);
     }
 }
