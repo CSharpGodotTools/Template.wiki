@@ -1,4 +1,4 @@
-This page is WIP.
+All multiplayer wiki pages including this one are WIP.
 
 https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
 
