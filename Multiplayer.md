@@ -1,9 +1,9 @@
 All multiplayer wiki pages including this one are WIP.
 
-https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
-
 > [!IMPORTANT]
 > If you are running Mac or Linux you may need a [[Custom ENet Build|Custom-ENet-Builds]]
+
+https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
 
 ## Packets
 First familiarize yourself with how to create your own [packets](Packets).
