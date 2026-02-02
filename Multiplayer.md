@@ -132,6 +132,6 @@ Example netcode has been provided in `res://Framework/GodotUtils/Netcode/Sandbox
 
 You should now have everything you need to develop your multiplayer game!
 
-This is an on-going project, there is always room for improvement, and all contributors are very welcome.
-
 https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
+
+This is an on-going project, there is always room for improvement, and all contributors are very welcome.
