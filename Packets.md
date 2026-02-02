@@ -1,4 +1,23 @@
-#### 🔍 Handling Conditional Logic
+Packets only contain data and need to either extend from `ClientPacket` or `ServerPacket`.
+```cs
+public class CPacketPlayerInfo : ClientPacket
+{
+    public string Username { get; set; }
+    public Vector2 Position { get; set; }
+}
+```
+
+If a member type is not supported, you will need to manually override `Write` and `Read`. You should also get a warning in the IDE telling you a type is not supported. The warning will go away when you override `Write` or `Read`.
+
+| Member Type      | Supported | Example Types                       | Additional Notes |
+| ---------------- | --------- | ----------------------------------- | ---------------------------------------- |
+| Primitives       | ✅        | `int`, `bool`, `ulong`              |                                         |
+| Vectors & byte[] | 🟧        | `Vector2`, `Vector3`, `byte[]`      |                                         |
+| Generics         | 🟧        | `List` `Dictionary`                 | Recursion supported with primitives.    |
+| Arrays           | ❌        |                                     |                                         |
+| Classes & Structs| ❌        | `PlayerData`                        |                                         |
+
+You have full control over the order of which data gets sent when you override `Write` and `Read`.
 
 ```cs
 // Since we need to use if conditions we actually have to type out the Write and Read functions
