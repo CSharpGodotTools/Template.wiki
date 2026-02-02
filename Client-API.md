@@ -15,4 +15,6 @@
 `virtual void OnTimeout(Event netEvent)` - The client timedout.  
 
 #### Methods
+`void RegisterPacketHandler<TPacket>(Action<TPacket> handler)` - Register and do something when a `ServerPacket` is received by the client.
+
 `void Log(object message)` - Logs a message as the client. _Using `GD.Print` may lead to crashes if printing from multiple threads so always use `Log`._
