@@ -12,8 +12,6 @@ public partial class Game : GameFramework
 ```
 
 ```cs
-namespace Framework;
-
 public partial class Autoloads : AutoloadsFramework
 {
     public static Autoloads Instance { get; private set; }
