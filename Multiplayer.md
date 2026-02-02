@@ -3,8 +3,6 @@ All multiplayer wiki pages including this one are WIP.
 > [!IMPORTANT]
 > If you are running Mac or Linux you may need a [[Custom ENet Build|Custom-ENet-Builds]]
 
-https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
-
 ## Packets
 First familiarize yourself with how to create your own [packets](Packets).
 
@@ -134,3 +132,5 @@ Before you start please also read [common mistakes](Netcode-Common-Mistakes).
 Example netcode has been provided in `res://Framework/GodotUtils/Netcode/Sandbox/TopDown/World.tscn`
 
 You should now have everything you need to develop your multiplayer game!
+
+https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561  
