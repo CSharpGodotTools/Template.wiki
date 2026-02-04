@@ -1,6 +1,6 @@
 Packets only contain the data to be sent and need to extend from `ClientPacket` or `ServerPacket`. All packets are prefixed with `C` for client or `S` for server, this is not required.
 ```cs
-public class CPacketPlayerPosition : ClientPacket
+public partial class CPacketPlayerPosition : ClientPacket
 {
     public uint Id { get; set; }
     public Vector2 Position { get; set; }
