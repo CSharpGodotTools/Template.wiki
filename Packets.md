@@ -60,8 +60,10 @@ public class SPacketPlayerJoinLeave : ServerPacket
 }
 ```
 
-You can only have up to `256` different client packet classes and `256` different server packets for a total of `512` different packet classes. 
+By default you can only have up to `256` different client packet classes and `256` different server packets for a total of `512` different packet classes. 
 
-If you need more space than this, add a `OpcodeEnum Opcode { get; set; }` property to any of your packet classes with a conditional if-else chain. Replace `OpcodeEnum` with your own enum. 
+If you need more space, you have 2 options.
 
-All enums are converted to bytes so you cannot have more than `256` options in any enum you send over the network!
+1. (Recommended) Add a `OpcodeEnum Opcode { get; set; }` property to any of your packet classes with a conditional if-else chain kind of like what you see above instead of a bool it is a enum. Replace `OpcodeEnum` with your own enum. (All enums are converted to bytes so you cannot have more than `256` options in any enum you send over the network! _This may be changed in the future._)  
+2. Change the opcode type that is passed to `[PacketRegistry(typeof(byte))]`. For example change `byte` to `uint` but now all your packets have a 4 byte overhead instead of 1 byte.  
+
