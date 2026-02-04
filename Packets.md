@@ -25,7 +25,7 @@ You have full control over the order of which data gets sent when you override `
 
 ```cs
 // Since we need to use if conditions we actually have to type out the Write and Read functions
-public class SPacketPlayerJoinLeave : ServerPacket
+public partial class SPacketPlayerJoinLeave : ServerPacket
 {
     public uint Id { get; set; }
     public string Username { get; set; }
