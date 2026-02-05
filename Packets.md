@@ -84,7 +84,7 @@ By default you can only have up to `256` different client packet classes and `25
 If you need more space, you have 2 options.
 
 1. (Recommended) Add a `OpcodeEnum Opcode { get; set; }` property to any of your packet classes with a conditional if-else chain kind of like what you see above but instead of a bool it is a enum. Replace `OpcodeEnum` with your own enum. (All enums are converted to bytes so you cannot have more than `256` options in any enum you send over the network! _This may be changed in the future._)  
-2. In `PacketRegistry.cs`, change `byte` to `ushort` but note that now all your packets will have a 2 byte overhead instead of just 1 byte. Note that `ushort` have a size of `65,535` compared to `byte` that only has `255`.
+2. In `PacketRegistry.cs`, change `byte` to `ushort` but note that now all your packets will have a 2 byte overhead instead of just 1 byte. Note that `ushort` has a size of `65,535` compared to `byte` that only has `255`.
 
 ```cs
 // res://Framework/Netcode/Packet/PacketRegistry.cs
