@@ -13,6 +13,7 @@ public partial class CPacketPlayerPosition : ClientPacket
 
 The following is what is outputted by the source gen for you:
 ```cs
+// You do not need to write this code, it is generated for you!
 public partial class CPacketPlayerPosition
 {
     public override void Write(PacketWriter writer)
