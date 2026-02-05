@@ -11,6 +11,24 @@ public partial class CPacketPlayerPosition : ClientPacket
 }
 ```
 
+The following is what is outputted by the source gen for you:
+```cs
+public partial class CPacketPlayerPosition
+{
+    public override void Write(PacketWriter writer)
+    {
+        writer.Write(Id);
+        writer.Write(Position);
+    }
+
+    public override void Read(PacketReader reader)
+    {
+        Id = reader.ReadUInt();
+        Position = reader.ReadVector2();
+    }
+}
+```
+
 If a type is not supported, you will need to manually override `Write` and `Read`. You should also get a warning in the IDE telling you a type is not supported. The warning will go away when you override `Write` or `Read`.
 
 | Type              | Supported | Example Types                       | Additional Notes |
