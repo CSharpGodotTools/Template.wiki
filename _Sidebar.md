@@ -20,6 +20,7 @@
 ## Debugging
 - [Console Commands](Console-Commands)
 - [Custom Main Run Args](Custom-Main-Run-Args)
+- [GDUnit Testing](GDUnit-Testing)
 - [Metrics Overlay](Metrics-Overlay)
 - [Visualize](Visualize)
 
