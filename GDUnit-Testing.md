@@ -1,8 +1,64 @@
+## Create `.runsettings` in root of project
+Replace `PATH\TO\GODOT_EXE` with the path to your Godot executable.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+    <RunConfiguration>
+        <MaxCpuCount>1</MaxCpuCount>
+        <TestAdaptersPaths>.</TestAdaptersPaths>
+        <ResultsDirectory>./TestResults</ResultsDirectory>
+        <TestSessionTimeout>1800000</TestSessionTimeout>
+        <TreatNoTestsAsError>true</TreatNoTestsAsError>
+        
+        <!-- Environment variables available to tests -->
+        <EnvironmentVariables>
+            <GODOT_BIN>PATH\TO\GODOT_EXE</GODOT_BIN>
+        </EnvironmentVariables>
+    </RunConfiguration>
+
+    <!-- Test result loggers -->
+    <LoggerRunSettings>
+        <Loggers>
+            <Logger friendlyName="console" enabled="True">
+                <Configuration>
+                    <Verbosity>normal</Verbosity>
+                </Configuration>
+            </Logger>
+            <Logger friendlyName="html" enabled="True">
+                <Configuration>
+                    <LogFileName>test-result.html</LogFileName>
+                </Configuration>
+            </Logger>
+            <Logger friendlyName="trx" enabled="True">
+                <Configuration>
+                    <LogFileName>test-result.trx</LogFileName>
+                </Configuration>
+            </Logger>
+        </Loggers>
+    </LoggerRunSettings>
+
+    <!-- GdUnit4-specific configuration -->
+    <GdUnit4>
+        <!-- Additional Godot runtime parameters -->
+        <Parameters>--verbose</Parameters>
+        
+        <!-- Test display name format: SimpleName or FullyQualifiedName -->
+        <DisplayName>FullyQualifiedName</DisplayName>
+        
+        <!-- Capture stdout from test cases -->
+        <CaptureStdOut>true</CaptureStdOut>
+        
+        <!-- Compilation timeout for large projects (milliseconds) -->
+        <CompileProcessTimeout>20000</CompileProcessTimeout>
+    </GdUnit4>
+</RunSettings>
+```
+
 ## Setup
-1. Open up `.runsettings` in the root of the project and change the `GODOT_BIN` path to point to your Godot executable. 
-2. In Visual Studio, go to `Test > Configure Run Settings` and browse to and select the `.runsettings` file.
-3. Restart Visual Studio.
-4. Click on `Test > Test Explorer` and you should be able to run all tests.
+1. In Visual Studio, go to `Test > Configure Run Settings` and browse to and select the `.runsettings` file.
+2. Restart Visual Studio.
+3. Click on `Test > Test Explorer` and you should be able to run all tests.
 
 <img width="846" height="200" alt="image" src="https://github.com/user-attachments/assets/b78d4e1c-e0d7-4c8a-b769-c5c73bcca798" />
 
