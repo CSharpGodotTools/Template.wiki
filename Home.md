@@ -1,1 +1,1 @@
-# Please use the sidebar on the right.
+# Navigate with the sidebar on the right.
