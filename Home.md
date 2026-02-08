@@ -1,1 +1,1 @@
-# Navigate with the sidebar on the right.
+# Navigate the wiki using the sidebar on the right.
