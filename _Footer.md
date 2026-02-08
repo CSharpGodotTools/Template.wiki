@@ -1,0 +1,1 @@
+Found information that needs to be updated in the wiki? Or have a suggestion for a new feature? Maybe you found a bug? Send me a message over Discord, my username is `valky5`.
