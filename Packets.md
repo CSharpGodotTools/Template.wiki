@@ -35,9 +35,9 @@ If a type is not supported, you will need to manually override `Write` and `Read
 | Type              | Supported | Example Types                       | Additional Notes |
 | ----------------- | --------- | ----------------------------------- | -------------------------------------------------------- |
 | Primitives        | ✅        | `int`, `bool`, `ulong`              |                                                          |
-| Vectors & byte[]  | 🟧        | `Vector2`, `Vector3`, `byte[]`      | Only the supplied example types are currently supported. |
-| Generics          | 🟧        | `List<List<int>>` `Dictionary<string, List<char>>`      | Only the supplied example types are currently supported. |
-| Arrays            | ❌        | `int[]`                             |                                                          |
+| Vectors & byte[]  | ✅        | `Vector2`, `Vector3`, `byte[]`      |                                                          |
+| Generics          | ✅        | `List<List<int>>`, `Dictionary<string, List<char>>`      |                                      |
+| Arrays            | ✅        | `int[]`, `bool[]`                             |                                                          |
 | Classes & Structs | ❌        | `PlayerData`                        |                                                          |
 
 You have full control over the order of which data gets sent when you override `Write` and `Read`.
