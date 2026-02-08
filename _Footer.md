@@ -1,1 +1,1 @@
-Found information that needs to be updated in the wiki? Or have a suggestion for a new feature? Or maybe you found a bug? Send me a message over Discord, my username is `valky5`.
+Found information that needs to be updated in the wiki? Or have a suggestion for a new feature? Or maybe you found a bug? Want to contribute but have no idea where to start? Send me a message over Discord, my username is `valky5`.
