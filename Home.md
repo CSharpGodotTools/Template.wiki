@@ -1,2 +1,29 @@
-# Navigate the wiki using the sidebar on the right.
-If there are any typos or old info that needs to be updated send me a message over discord, my username is `valky5`.
+## Getting Started
+- [Setup](Setup)
+- [Component Scripts](Component-Scripts)
+- [Game.cs](Game.cs)
+- [FAQ](FAQ)
+
+## Multiplayer
+- [Getting Started](Multiplayer)
+- [Packets](Packets)
+- [Client API](Client-API)
+- [Server API](Server-API)
+- [Common Mistakes](Netcode-Common-Mistakes)
+
+## Utilities
+- [Cat Lips Source Generators](Cat-Lips-Source-Generators)
+- [Extensions](Extensions)
+- [Services](Services)
+- [Simplified Tweens](Simplified-Tweens)
+
+## Debugging
+- [Console Commands](Console-Commands)
+- [Custom Main Run Args](Custom-Main-Run-Args)
+- [GDUnit Testing](GDUnit-Testing)
+- [Metrics Overlay](Metrics-Overlay)
+- [Visualize](Visualize)
+
+## Contributing
+- [Getting Started](Contributing)
+- [Code Style](Code-Style-Document)
