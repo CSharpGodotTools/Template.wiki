@@ -1,3 +1,7 @@
+## Why should I use tests?
+
+Tests make sure your code does what it is suppose to do. Write tests first, then and only then add more features when all your tests pass.
+
 ## Create `.runsettings` in root of project
 Replace `PATH\TO\GODOT_EXE` with the path to your Godot executable.
 
