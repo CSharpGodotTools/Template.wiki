@@ -11,3 +11,10 @@
 
 > [!NOTE]
 > I was unable to get VSCode testing UI to work due to issues with installing the recommended C# Dev Kit v1.5.12 pre-release.
+
+## Relevant Links
+https://github.com/godot-gdunit-labs/gdUnit4  
+https://godot-gdunit-labs.github.io/gdUnit4/latest/csharp_project_setup/csharp-setup/  
+https://github.com/godot-gdunit-labs/gdUnit4NetExamples/tree/master/Examples/Basics  
+https://github.com/godot-gdunit-labs/gdUnit4NetExamples/tree/master/Examples/Advanced  
+https://github.com/marketplace/actions/gdunit4-test-runner-action  
