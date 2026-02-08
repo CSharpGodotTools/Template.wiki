@@ -6,3 +6,6 @@
 
 > [!NOTE]
 > If you want to use `dotnet test` you will have to add `GODOT_BIN` as a new environment variable.
+
+> [!NOTE]
+> I was unable to get VSCode testing UI to work due to issues with installing the recommended C# Dev Kit v1.5.12 pre-release.
