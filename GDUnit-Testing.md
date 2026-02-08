@@ -12,6 +12,24 @@
 > [!NOTE]
 > I was unable to get VSCode testing UI to work due to issues with installing the recommended C# Dev Kit v1.5.12 pre-release.
 
+## Testing
+```cs
+using GdUnit4;
+using static GdUnit4.Assertions;
+
+namespace Template.Setup.Testing;
+
+[TestSuite]
+public class Tests
+{
+    [TestCase]
+    public void StringToLower()
+    {
+        AssertString("AbcD".ToLower()).IsEqual("abcd");
+    }
+}
+```
+
 ## Relevant Links
 https://github.com/godot-gdunit-labs/gdUnit4  
 https://godot-gdunit-labs.github.io/gdUnit4/latest/csharp_project_setup/csharp-setup/  
