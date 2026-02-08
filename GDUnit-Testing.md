@@ -86,6 +86,9 @@ public class Tests
 }
 ```
 
+## Notes
+The `.runsettings` must not be committed to the repo otherwise CI will use the path from that file and fail.
+
 ## Relevant Links
 https://github.com/godot-gdunit-labs/gdUnit4  
 https://godot-gdunit-labs.github.io/gdUnit4/latest/csharp_project_setup/csharp-setup/  
