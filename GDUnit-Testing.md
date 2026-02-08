@@ -4,6 +4,8 @@
 3. Restart Visual Studio.
 4. Click on `Test > Test Explorer` and you should be able to run all tests.
 
+<img width="846" height="200" alt="image" src="https://github.com/user-attachments/assets/b78d4e1c-e0d7-4c8a-b769-c5c73bcca798" />
+
 > [!NOTE]
 > If you want to use `dotnet test` you will have to add `GODOT_BIN` as a new environment variable.
 
