@@ -60,17 +60,24 @@ Replace `PATH\TO\GODOT_EXE` with the path to your Godot executable.
 ```
 
 ## Setup
+### Visual Studio
 1. In Visual Studio, go to `Test > Configure Run Settings` and browse to and select the `.runsettings` file.
 2. Restart Visual Studio.
 3. Click on `Test > Test Explorer` and you should be able to run all tests.
 
 <img width="846" height="200" alt="image" src="https://github.com/user-attachments/assets/b78d4e1c-e0d7-4c8a-b769-c5c73bcca798" />
 
-> [!NOTE]
-> If you want to use `dotnet test` you will have to add `GODOT_BIN` as a new environment variable.
+### VSCode
+1. In VSCode, go to `Extensions` and search for `C# Dev Kit by Microsoft` (do not install this just yet)
+2. On the `C# Dev Kit` extension page, click on the gear icon to the right and click on `Download Specific Version VSIX` and select `1.5.12`
+3. Move `ms-dotnettools.csdevkit-1.5.12-win32-x64.vsix` to the root of the project
+4. Run `code --install-extension ms-dotnettools.csdevkit-1.5.12-win32-x64.vsix --force` from within VSCode terminal
+5. Delete `ms-dotnettools.csdevkit-1.5.12-win32-x64.vsix`
+6. Restart VSCode
+7. Click on the `Testing` tab on left and you should be able to run all tests.
 
 > [!NOTE]
-> I was unable to get VSCode testing UI to work due to issues with installing the recommended C# Dev Kit v1.5.12 pre-release.
+> Running `dotnet test` requires the Godot executable path to be in an environment variable named `GODOT_BIN` on your system.
 
 ## Testing
 ```cs
