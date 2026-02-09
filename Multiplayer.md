@@ -84,7 +84,8 @@ public partial class NetControlPanel : NetControlPanelLow<GameClient, GameServer
 }
 ```
 
-Enabling packet logging is very useful for debugging.
+## Minimal Packet Data Sent
+Notice the `SPacketHello` packet has only 12 bytes. 10 for the characters in "What's up?", 1 to identify the opcode and 1 more because ENet has 1 byte of overhead. The data is not being serialized as a string, and the method name is not being added to the packet data either, only the raw data is being sent over in the most compact way.
 
 <img width="462" height="192" alt="image" src="https://github.com/user-attachments/assets/8cf2e996-f065-4fe0-b3a9-0c7f79c699a8" />
 
