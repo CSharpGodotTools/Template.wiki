@@ -1,5 +1,5 @@
 ### Q: I'm encountering errors when I first load the project?
-A: An internet connection is required when building the project for the first time.
+A: An internet connection is required when building the project for the **first** time.
 
 ### Q: My issue isn't listed here?
 A: Search for your issue in the repository's [issues](https://github.com/CSharpRedotTools/Template/issues). If it hasn't been reported yet, please open a new issue. You can also send me a message over Discord about it, my username is valky5.
