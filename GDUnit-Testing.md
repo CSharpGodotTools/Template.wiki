@@ -76,6 +76,8 @@ Replace `PATH\TO\GODOT_EXE` with the path to your Godot executable.
 6. Restart VSCode
 7. Click on the `Testing` tab on left and you should be able to run all tests.
 
+<img width="413" height="245" alt="image" src="https://github.com/user-attachments/assets/758e8f86-f440-42dd-89b8-7479489d9b90" />
+
 > [!NOTE]
 > Running `dotnet test` requires the Godot executable path to be in an environment variable named `GODOT_BIN`.
 
