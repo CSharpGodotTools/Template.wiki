@@ -1,6 +1,6 @@
 ### Prerequisites
 
-In order to run the game you will need the latest [Godot C#](https://godotengine.org/), [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and a [Custom Build of ENet](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) if you are a Linux or Mac user. *(If you are having troubles installing ENet, you can disable it entirely by removing the `NETCODE_ENABLED` define from the `.csproj` file)*
+In order to run the game you will need the latest [Godot C#](https://godotengine.org/), [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) and a [Custom Build of ENet](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) if you are a Linux or Mac user.
 
 You will need to setup an IDE, here are setup guides for [[Visual Studio 2022|Setup-VS2022]] (highly recommended) and [[Visual Studio Code|Configuring-VSCode]]. While not required, I highly recommend installing [[GitHub Desktop App|Working-with-GitHub-Desktop]] as it greatly simplifies interactions with git.
 
