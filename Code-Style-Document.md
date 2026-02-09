@@ -1,4 +1,4 @@
-> ![NOTE]
+> [!NOTE]
 > **If the following looks overwhelming to you, you can ignore it**, I will refactor your pull request to align with this style. And this style may be out of date because I'm always changing it!
 
 ### Formatting
