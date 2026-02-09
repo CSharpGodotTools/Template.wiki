@@ -77,7 +77,7 @@ Replace `PATH\TO\GODOT_EXE` with the path to your Godot executable.
 7. Click on the `Testing` tab on left and you should be able to run all tests.
 
 > [!NOTE]
-> Running `dotnet test` requires the Godot executable path to be in an environment variable named `GODOT_BIN` on your system.
+> Running `dotnet test` requires the Godot executable path to be in an environment variable named `GODOT_BIN`.
 
 ## Testing
 ```cs
