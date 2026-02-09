@@ -97,6 +97,8 @@ public class Tests
 }
 ```
 
+See the relevant links below for more complete examples.
+
 ## Notes
 The `.runsettings` must not be committed to the repo otherwise CI will use the path from that file and fail.
 
