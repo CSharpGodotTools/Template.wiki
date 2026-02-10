@@ -1,6 +1,9 @@
 > [!NOTE]
 > **If the following looks overwhelming to you, you can ignore it**, I will refactor your pull request to align with this style. And this style may be out of date because I'm always changing it!
 
+> [!IMPORTANT]
+> Please set your editor to use 4 spaces and LF line endings or git diffs will be very hard to read.
+
 ### Formatting
 - **Indentation:** 4 spaces.  
 - **Line Endings:** LF.  
