@@ -37,7 +37,7 @@ public void Init()
 </details>
 
 ### Naming
-- **Naming:** Prefer `PlayerHealthComponent` over `ComponentPlayerHealth`.
+- **Naming:** Prefer `PlayerHealthComponent` over `ComponentPlayerHealth` (should always read line an English sentence)
 - **PascalCase:** Types, methods, properties, constants, events, protected fields.
 - **camelCase:** Private fields, local variables, method args.
 - **Private fields:** Always prefix with an underscore.
