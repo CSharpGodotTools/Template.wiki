@@ -63,7 +63,8 @@ public event Action Deactivated;   // good
 </details>
 
 ### Language Features
-- **var Keyword:** Never use unless the type is more than 30 characters (which is quite long!)
+- **var:** Never use unless the type is more than 30 characters (which is quite long!)
+- **new():** Use where you can.
 - **C# Events:** Always use over Godot signals.
 - **Explicit Private Modifiers:** Always specify `private`.  
 - **File Scoped Namespaces:** Always use.
