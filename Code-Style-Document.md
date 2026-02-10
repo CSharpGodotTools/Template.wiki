@@ -7,7 +7,7 @@
 ### Formatting
 - **Indentation:** 4 spaces.  
 - **Line Endings:** LF.  
-- **Curly Braces:** Always expand unless it's just `return;`  
+- **Curly Braces:** Always expand unless it's just `return;` or something short like this.
 - **Using Directives:** Above namespace.  
 
 <details>
