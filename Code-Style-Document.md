@@ -43,12 +43,3 @@
 7. Private Functions
 8. Private Static Functions
 9. Classes and Enums
-
-### Principles
-Some coding principles you can look at if you want. Following them helped me become a better programmer.
-- [Composition](https://www.youtube.com/watch?v=74y6zWZfQKk) 
-- [Don't Repeat Yourself (DRY)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
-- [Encapsulation](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
-- [Separation of Concerns (SoC)](https://en.wikipedia.org/wiki/Separation_of_concerns)
-- [Single Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
-- [You Aren't Gonna Need It (YAGNI)](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it)
