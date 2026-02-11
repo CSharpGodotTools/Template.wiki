@@ -10,37 +10,8 @@
 - **Curly Braces:** Always expand unless it's just `return;` or something short like this.
 - **Using Directives:** Above namespace.  
 
-<details>
-<summary>Code Examples</summary>
-
-```cs
-// bad
-public void Init(){
-  if(_disabled)
-  {
-    return;
-  }
-
-  for(int x;x<3;x++){ GD.Print(x);} // Never inline blocks like this
-}
-
-// good
-public void Init()
-{
-    if (_disabled)
-        return; // Not much text between _disabled and return so removing {} is okay
-
-    for (int x; x < 3; x++) // A little bit more text here so we use {}
-    {
-        GD.Print(x);
-    }
-}
-```
-
-</details>
-
 ### Naming
-- **Naming:** Prefer `PlayerHealthComponent` over `ComponentPlayerHealth` (should always read line an English sentence)
+- **Naming:** Prefer `PlayerHealthComponent` over `ComponentPlayerHealth` (should always read like an English sentence)
 - **PascalCase:** Types, methods, properties, constants, events, protected fields.
 - **camelCase:** Private fields, local variables, method args.
 - **Private fields:** Always prefix with an underscore.
