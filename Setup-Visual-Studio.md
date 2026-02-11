@@ -1,12 +1,12 @@
-## Setup VS2022
-1. Install [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
+## Setup Visual Studio
+1. Install [Visual Studio](https://visualstudio.microsoft.com/vs/)
 2. In Godot `Editor > Editor Settings`
 3. Search for "external editor"
 4. Go to `Dotnet > Editor` and set `External Editor` to `Visual Studio`
 5. Double click on any script in the game engine to open that script in VS2022
 
 ## Setup Debugging
-1. In VS2022, navigate to `Debug > Template Debug Properties`
+1. In Visual Studio, navigate to `Debug > Template Debug Properties`
 2. Delete the only profile there
 3. Create a new "Executable" profile
 4. Set the executable path to where Godot_v4.3-stable_mono_win64.exe is located
