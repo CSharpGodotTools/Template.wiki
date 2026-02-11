@@ -23,7 +23,3 @@
 - [GDUnit Testing](GDUnit-Testing)
 - [Metrics Overlay](Metrics-Overlay)
 - [Visualize](Visualize)
-
-## Contributing
-- [Getting Started](Contributing)
-- [Code Style](Code-Style-Document)
