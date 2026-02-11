@@ -13,6 +13,7 @@
 5. Set the working directory to '.' without the ''
 6. Set a breakpoint somewhere where you want the code to pause
 7. Click the green arrow "Profile 1" to launch the game with debugging enabled
+8. Optionally add `--scene` path to the scene you want to launch from
 
 <img width="735" height="369" alt="image" src="https://github.com/user-attachments/assets/5e6f7af5-56f2-40d8-b5b6-c436b7bcc2eb" />
 
