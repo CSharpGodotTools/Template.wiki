@@ -5,8 +5,7 @@
 > Please set your editor to use 4 spaces and LF line endings or git diffs will be very hard to read.
 
 ### Formatting
-- **Indentation:** 4 spaces.  
-- **Line Endings:** LF.  
+- **Indentation:** 4 spaces with LF line endings.
 - **Curly Braces:** Always expand unless it's just `return;` or something short like this.
 - **Using Directives:** Above namespace.  
 
