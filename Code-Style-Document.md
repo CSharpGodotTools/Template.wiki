@@ -16,22 +16,7 @@
 - **camelCase:** Private fields, local variables, method args.
 - **Private fields:** Always prefix with an underscore.
 - **Events:** Avoid prefixing events with `On` as subscribers should use this instead.
-
-<details>
-<summary>Code Examples</summary>
-
-```cs
-private const int FPS_MAX; // hard to read
-private const int FPSMax;  // hard to read
-private const int FpsMax;  // good
-```
-
-```cs
-public event Action OnDeactivated; // can no longer use On prefix in subscribers, avoid
-public event Action Deactivated;   // good
-```
-
-</details>
+- **Consts:** PascalCase e.g. `FpsMax` (avoid `FPSMax`)
 
 ### Language Features
 - **var:** Never use unless the type is more than 30 characters (which is quite long!)
