@@ -1,5 +1,5 @@
 > [!NOTE]
-> **If the following looks overwhelming to you, you can ignore it**, I will refactor your pull request to align with this style. And this style may be out of date because I'm always changing it!
+> This style may be out of date because I'm always changing it so don't spend too much time looking at it!
 
 > [!IMPORTANT]
 > Please set your editor to use 4 spaces and LF line endings or git diffs will be very hard to read.
