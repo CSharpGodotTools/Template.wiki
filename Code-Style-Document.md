@@ -32,7 +32,7 @@
 - **Events:** Never use unless you set them to `null` in `_TreeExit()` or `Dispose()`. Improper use can lead to [random engine crashes](https://github.com/CSharpGodotTools/Template/issues/160).
 
 ### Order of Code Structure
-Godot exports being at the top of the script and private static functions near the bottom. **Do not worry too much about this.**
+**Do not worry too much about this.**
 
 1. Godot Exports
 2. Events
@@ -43,72 +43,6 @@ Godot exports being at the top of the script and private static functions near t
 7. Private Functions
 8. Private Static Functions
 9. Classes and Enums
-
-<details>
-<summary>Code Examples</summary>
-
-```cs
-namespace Template;
-
-public partial class EntityHealthComponent : Node
-{
-    // Exports
-    [Export] private int _health;
-
-    // Events
-    public event Action<int> HealthChanged;
-
-    // Properties
-    public int Health { get; private set; }
-
-    // Fields
-    private int _shield;
-
-    // Godot Overrides
-    public override void _Ready()
-    {
-        Setup();
-    }
-
-    // Public Functions
-    public void SetHealth(int health)
-    {
-        _health = health;
-    }
-
-    // Private Functions
-    private void Setup()
-    {
-        // ...
-    }
-
-    // Private Static Functions
-    private static void CalculateDamage(int damage, int health)
-    {
-        // ...
-    }
-
-    // Private Classes and Enums
-    private class HealthManager
-    {
-        // ...
-    }
-}
-
-// Small Public Classes
-public class DamageModifier 
-{
-    // ...
-}
-
-// Public Enums
-public enum HealthType 
-{
-    // ...
-}
-```
-
-</details>
 
 ### Principles
 Some coding principles you can look at if you want. Following them helped me become a better programmer.
