@@ -3,7 +3,7 @@
 2. In Godot `Editor > Editor Settings`
 3. Search for "external editor"
 4. Go to `Dotnet > Editor` and set `External Editor` to `Visual Studio`
-5. Double click on any script in the game engine to open that script in VS2022
+5. Double click on any script in the game engine to open that script in Visual Studio
 
 ## Setup Debugging
 1. In Visual Studio, navigate to `Debug > Template Debug Properties`
