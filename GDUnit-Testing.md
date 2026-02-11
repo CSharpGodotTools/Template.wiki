@@ -1,3 +1,6 @@
+> [!NOTE]
+> You can disable tests by setting `on: [push, pull_request]` to `on: []` in `.github\workflows\build_and_test.yml`. Also in this workflow you can change the path tests are found. By default it is set to `paths: 'res://Setup/Testing'`.
+
 ## Why should I use tests?
 
 Tests make sure your code does what it is suppose to do. Write tests first, then and only then add more features when all your tests pass.
