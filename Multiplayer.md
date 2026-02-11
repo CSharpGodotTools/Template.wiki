@@ -97,5 +97,6 @@ Notice the `SPacketHello` packet has only 12 bytes. 10 for the characters in "Wh
 - [Client API](Client-API)
 - [Server API](Server-API)
 - [Common Mistakes](Netcode-Common-Mistakes)
+- [ENet-CSharp Documentation](https://github.com/nxrighthere/ENet-CSharp?tab=readme-ov-file#api-reference)
 
 [https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561](https://github.com/user-attachments/assets/964ced37-4a20-4de8-87ee-550fe5ecb561)
