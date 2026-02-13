@@ -6,10 +6,9 @@
 ## Install  
 1. Click [here](https://github.com/new?template_name=Template) to create a new repository with this template.
 2. Clone your repository with `git clone --recursive <your-repo-url>`
-3. Open `project.godot` and press play (`F5`) to run the setup.
-4. Click apply changes and Godot will restart with your template ready to go.
+3. Open `project.godot` and complete the setup.
 
-![SetupPreview](https://github.com/user-attachments/assets/b43f59bb-34b4-414c-a979-705d9a31d91b)
+<img width="2547" height="1388" alt="Untitled" src="https://github.com/user-attachments/assets/88979e6a-338f-4fcf-a604-0a56b8748951" />
 
 ![MainScenePreview](https://github.com/user-attachments/assets/817f1cda-68ff-4d9c-bda5-6628e2d501b6)  
 
