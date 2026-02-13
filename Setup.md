@@ -14,6 +14,6 @@ If you do not see the setup window, you can add the dock back.
 
 <img width="598" height="367" alt="image" src="https://github.com/user-attachments/assets/b97c8d65-e5cd-4848-8861-371eb4c08bc8" />
 
-If all went well, your main scene should look like this.
+If all went well, Godot should have restarted and your main scene should look like this.
 
 ![MainScenePreview](https://github.com/user-attachments/assets/817f1cda-68ff-4d9c-bda5-6628e2d501b6)  
