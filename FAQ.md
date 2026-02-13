@@ -1,13 +1,13 @@
-### Q: I do not see the setup dock?
-A: You can add the setup dock back in `Editor > Editor Docks > Setup`.
-
-<img width="598" height="367" alt="image" src="https://github.com/user-attachments/assets/b97c8d65-e5cd-4848-8861-371eb4c08bc8" />
-
 ### Q: The plugin failed to load on startup?
 A: Build the game with the build icon
 <img width="27" height="25" alt="image" src="https://github.com/user-attachments/assets/ecb5dba4-22d7-4bef-8e86-726908390318" /> and then go to project settings and enable the `Setup Plugin`.
 
 <img width="602" height="212" alt="image" src="https://github.com/user-attachments/assets/8411cb31-7a15-4f16-a265-0ee28412f052" />
+
+### Q: I do not see the setup dock?
+A: You can add the setup dock back in `Editor > Editor Docks > Setup`.
+
+<img width="598" height="367" alt="image" src="https://github.com/user-attachments/assets/b97c8d65-e5cd-4848-8861-371eb4c08bc8" />
 
 ### Q: I'm encountering errors when I first load the project?
 A: An internet connection is required when building the project for the **first** time.
