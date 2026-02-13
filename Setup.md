@@ -20,4 +20,5 @@ If the plugin failed to load on startup, build the game with the build button.
 
 Go to project settings and enable the `Setup Plugin`.
 
-<img width="1211" height="206" alt="image" src="https://github.com/user-attachments/assets/91c7991f-6edb-447b-985e-716123b6bece" />
+<img width="602" height="212" alt="image" src="https://github.com/user-attachments/assets/8411cb31-7a15-4f16-a265-0ee28412f052" />
+
