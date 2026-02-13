@@ -14,3 +14,10 @@
 If you do not see setup dock, you can add it back.
 
 <img width="598" height="367" alt="image" src="https://github.com/user-attachments/assets/b97c8d65-e5cd-4848-8861-371eb4c08bc8" />
+
+If the plugin failed to load on startup, build the game with the build button. 
+<img width="27" height="25" alt="image" src="https://github.com/user-attachments/assets/ecb5dba4-22d7-4bef-8e86-726908390318" />
+
+Go to project settings and enable the `Setup Plugin`.
+
+<img width="1211" height="206" alt="image" src="https://github.com/user-attachments/assets/91c7991f-6edb-447b-985e-716123b6bece" />
