@@ -1,5 +1,5 @@
 ## Prerequisites
-- [.NET SDK](https://dotnet.microsoft.com/download) is at least `8.0.400`. Check with `dotnet --version`
+- [.NET SDK](https://dotnet.microsoft.com/download) is at least `10.0.103`. Check with `dotnet --version`
 - [Latest Godot C# Release](https://godotengine.org/)
 - [Custom ENet build](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) may be required if using Mac or Linux
 
