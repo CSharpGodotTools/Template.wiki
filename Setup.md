@@ -4,7 +4,7 @@
 - [Custom ENet build](https://github.com/CSharpGodotTools/Template/wiki/Custom-ENet-Builds) may be required if using Mac or Linux
 
 ## Install  
-Click [here](https://github.com/new?template_name=Template) to create a new repo with this template and clone it with `git clone --recursive <your-repo-url>`
+Click [here](https://github.com/new?template_name=Template) to create a new repository with this template and clone it with `git clone --recursive <your-repo-url>`
 
 <img width="602" height="212" alt="image" src="https://github.com/user-attachments/assets/8411cb31-7a15-4f16-a265-0ee28412f052" />
 
