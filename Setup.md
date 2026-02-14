@@ -6,7 +6,7 @@
 ## Install  
 1. Click [here](https://github.com/new?template_name=Template) to create a new repository with this template
 2. Clone your repository with `git clone --recursive <your-repo-url>`
-3. Open `project.godot`, build the game with
+3. Build the game with
 <img width="27" height="25" alt="image" src="https://github.com/user-attachments/assets/ecb5dba4-22d7-4bef-8e86-726908390318" /> and then enable the `Setup Plugin` in `Project > Project Settings > Plugins`
 
 <img width="602" height="212" alt="image" src="https://github.com/user-attachments/assets/8411cb31-7a15-4f16-a265-0ee28412f052" />
