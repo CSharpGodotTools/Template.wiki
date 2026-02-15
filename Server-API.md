@@ -1,16 +1,23 @@
 Everything below is what `GodotServer` exposes as an API to you.
 
+#### Properties
+`bool IsRunning` - Returns `true` while the server worker thread is running.
+
 #### Virtuals
-`virtual void OnPeerDisconnect(Event netEvent)` - Called when a client disconnects from the server.
+`virtual void OnPeerDisconnect(Event netEvent)` - Called when a client disconnects or times out.
 
 #### Methods
-`void Send(ServerPacket packet, Peer peer)` - Sent a packet to a client.
+`void Start(ushort port, int maxClients, ENetOptions options, params Type[] ignoredPackets)` - Start the server on a worker thread.
 
-`void Broadcast(ServerPacket packet, params Peer[] clients)` - Sent a packet to multiple clients.
+`void Stop()` - Stop the server.
 
-`void RegisterPacketHandler<TPacket>(Action<TPacket, Peer> handler)` - Register and do something when a `ClientPacket` is received by the server.
+`void Send(ServerPacket packet, Peer peer)` - Send a packet to a single client.
 
-`void Log(object message)` - Log a message as the server. _Using `GD.Print` may lead to crashes if printing from multiple threads so always use `Log`._
+`void Broadcast(ServerPacket packet, params Peer[] clients)` - Broadcast a packet. If `clients.Length == 0`, it broadcasts to everyone. If `clients.Length == 1`, it broadcasts to everyone except that peer. If `clients.Length > 1`, it broadcasts to only those peers.
+
+`void RegisterPacketHandler<TPacket>(Action<TPacket, Peer> handler)` - Register and handle a received `ClientPacket`. _(Protected method for server subclasses.)_
+
+`void Log(object message, BBColor color = BBColor.Gray)` - Log a message as the server. _Using `GD.Print` may lead to crashes if printing from multiple threads so always use `Log`._
 
 `void Ban(uint id)` - Ban someone.
 
