@@ -11,6 +11,6 @@ Click [here](https://github.com/new?template_name=Template) to create a new repo
 Build the game with
 <img width="27" height="25" alt="image" src="https://github.com/user-attachments/assets/ecb5dba4-22d7-4bef-8e86-726908390318" /> and then enable the `Setup Plugin` in `Project > Project Settings > Plugins`
 
-<img width="509" height="208" alt="image" src="https://github.com/user-attachments/assets/8e12fe27-623d-40c9-b73a-9b67d16dbb55" />
+<img width="507" height="319" alt="image" src="https://github.com/user-attachments/assets/ba51f58d-f1e2-49c4-8328-c1a9321f3f8c" />
 
-Click `Apply Setup` to restart Godot with your template ready to go.
+Click `Run Setup` to restart Godot with your template ready to go.
