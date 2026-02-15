@@ -1,33 +1,48 @@
 Everything below is what `GodotClient` exposes as an API to you.
 
 #### Config
-`uint PingIntervalMs` - Sets an interval at which pings will be sent to a peer. Pings are used both to monitor the liveness of the connection and also to dynamically adjust the throttle during periods of low traffic so that the throttle has reasonable responsiveness during traffic spikes.
+`uint PingIntervalMs` - Ping interval in ms. Default is `1000`. 
 
-`uint PeerTimeoutMs` – The maximum time the peer will wait (based on the average round‑trip time plus a tolerance) for a reliable packet to be acknowledged before it is considered timed‑out and the connection is closed.  
+`uint PeerTimeoutMs` - Peer timeout in ms. Default is `5000`.
 
-`uint PeerTimeoutMinimumMs` – The shortest period that must elapse after sending a reliable packet before a timeout can trigger; even if the calculated timeout hasn’t been reached, the peer won’t disconnect before this minimum has passed.  
+`uint PeerTimeoutMinimumMs` - Peer timeout minimum in ms. Default is `5000`. 
 
-`uint PeerTimeoutMaximumMs` – The absolute upper bound on waiting for acknowledgments; if a reliable packet remains unacknowledged for longer than this period, the peer disconnects regardless of any other timeout calculations.
+`uint PeerTimeoutMaximumMs` - Peer timeout maximum in ms. Default is `5000`.
+
+#### Properties
+`bool IsRunning` - Returns `true` while the client worker thread is running.
+
+`bool IsConnected` - Returns `true` if the client is connected to the server.
+
+`uint PeerId` - The assigned ENet peer id for this client connection.
+
+`bool HasLocalId` - Returns `true` after your game-level local id has been assigned.
+
+`uint LocalId` - The game-level local id assigned by server/game logic.
 
 #### Events
 `event Action Connected` - Client connected to the server.
 
-`event Action<DisconnectOpcode> Disconnected` - Client disconnected from the server.
+`event Action<DisconnectOpcode> Disconnected` - Client disconnected or timed out from the server.
 
 `event Action Timedout` - Client timed out from the server.
 
 #### Virtuals
-`virtual void OnConnect(Event netEvent)` - The client connects to the server.  
+`virtual void OnConnect(Event netEvent)` - The client connects to the server.
 
-`virtual void OnDisconnect(Event netEvent)` - The client disconnects from the server.  
+`virtual void OnDisconnect(Event netEvent)` - The client disconnects from the server.
 
-`virtual void OnTimeout(Event netEvent)` - The client timedout.  
+`virtual void OnTimeout(Event netEvent)` - The client timed out.
 
 #### Methods
-`bool IsConnected` - Returns `true` if the client is connected to the server and `false` otherwise.
+`Task Connect(string ip, ushort port, ENetOptions options = default, params Type[] ignoredPackets)` - Start and connect the client on a worker thread.
 
-`void RegisterPacketHandler<TPacket>(Action<TPacket> handler)` - Register and do something when a `ServerPacket` is received by the client.
+`void Stop()` - Stop the client.
+
+`void HandlePackets()` - Process queued packet and connection events on the Godot thread (call from `_Process` or `_PhysicsProcess`).
+
+`void RegisterPacketHandler<TPacket>(Action<TPacket> handler)` - Register and handle a received `ServerPacket`. _(Protected method for client subclasses.)_
 
 `void Send(ClientPacket packet)` - Send a packet from the client to the server.
 
-`void Log(object message)` - Logs a message as the client. _Using `GD.Print` may lead to crashes if printing from multiple threads so always use `Log`._
+`void Log(object message, BBColor color = BBColor.Gray)` - Log a message as the client. _Using `GD.Print` may lead to crashes if printing from multiple threads so always use `Log`._
