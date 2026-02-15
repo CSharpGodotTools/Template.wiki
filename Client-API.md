@@ -16,10 +16,6 @@ Everything below is what `GodotClient` exposes as an API to you.
 
 `uint PeerId` - The assigned ENet peer id for this client connection.
 
-`bool HasLocalId` - Returns `true` after your game-level local id has been assigned.
-
-`uint LocalId` - The game-level local id assigned by server/game logic.
-
 #### Events
 `event Action Connected` - Client connected to the server.
 
