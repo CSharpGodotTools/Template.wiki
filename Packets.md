@@ -36,9 +36,10 @@ If a type is not supported, you will need to manually override `Write` and `Read
 | ----------------- | --------- | ----------------------------------- | -------------------------------------------------------- |
 | Primitives        | ✅        | `int`, `bool`, `ulong`              |                                                          |
 | Vectors & byte[]  | ✅        | `Vector2`, `Vector3`, `byte[]`      |                                                          |
-| Generics          | ✅        | `List<List<int>>`, `Dictionary<string, List<char>>`      |                                      |
-| Arrays            | ✅        | `int[]`, `bool[]`                             |                                                          |
-| Classes & Structs | ❌        | `PlayerData`                        |                                                          |
+| Generics          | ✅        | `List<List<int>>`, `Dictionary<string, List<char>>`      |                                     |
+| Arrays            | ✅        | `int[]`, `bool[]`                             |                                                |
+| Classes & Structs | ✅        | `PlayerData`                        |                                                          |
+| Msc               | ❌        | `HashSet`, `PointLight2D`           | These types are too specific and will not be supported.  |
 
 You have full control over the order of which data gets sent when you override `Write` and `Read`.
 
