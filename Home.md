@@ -4,6 +4,9 @@
 - [Game.cs](Game.cs)
 - [FAQ](FAQ)
 
+## Templates
+- [FPS](FPS-Template)
+
 ## Multiplayer
 - [Getting Started](Multiplayer)
 - [Packets](Packets)
