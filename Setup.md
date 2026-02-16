@@ -6,6 +6,13 @@
 ## Install  
 Download the [latest release](https://github.com/CSharpGodotTools/Template/releases/latest) and open `project.godot`.
 
+> [!TIP]
+> After extracting the `.zip`, delete the `Framework` folder and run the following command.
+> ```
+> git init && git submodule add https://github.com/CSharpGodotTools/Framework Framework
+> ```
+> This will allow you to fetch updates without having to re-clone.
+
 <img width="602" height="212" alt="image" src="https://github.com/user-attachments/assets/8411cb31-7a15-4f16-a265-0ee28412f052" />
 
 Ignore the warning about an addon failing to load and build the game with
