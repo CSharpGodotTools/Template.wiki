@@ -7,9 +7,9 @@
 Download the [latest release](https://github.com/CSharpGodotTools/Template/releases/latest) and open `project.godot`.
 
 > [!TIP]
-> After extracting the `.zip`, delete the `Framework` folder and run the following command.
+> After extracting the `.zip`, delete the `Framework` and `addons/imgui-godot` folders and run the following command.
 > ```
-> git init && git submodule add https://github.com/CSharpGodotTools/Framework Framework
+> git init && git submodule add https://github.com/CSharpGodotTools/Framework Framework && git submodule add https://github.com/CSharpGodotTools/imgui-godot-csharp addons/imgui-godot
 > ```
 > This will allow you to fetch updates without having to re-clone.
 
