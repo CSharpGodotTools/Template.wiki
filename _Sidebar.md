@@ -22,4 +22,4 @@
 - [Custom Main Run Args](Custom-Main-Run-Args)
 - [GDUnit Testing](GDUnit-Testing)
 - [Metrics Overlay](Metrics-Overlay)
-- [Visualize](Visualize)
+- [Visualize](https://github.com/CSharpGodotTools/Template/blob/main/Template.Visualize/README.md)
