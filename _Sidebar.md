@@ -5,7 +5,7 @@
 - [FAQ](FAQ)
 
 ## Templates
-- [FPS](FPS Template)
+- [FPS](FPS-Template)
 
 ## Multiplayer
 - [Getting Started](Multiplayer)
